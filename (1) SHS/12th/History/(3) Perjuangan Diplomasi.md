@@ -20,7 +20,7 @@
 ### Latar Belakang
 - Agresi Militer Belanda I (21 Juli 1947)
 - PBB membentuk Komisi Tiga Negara (KTN) utk bantu selesaikan konflik
-- Bertempat di kapal USS Renville milik US
+- Bertempat di kapal USS Renville milik AS
 ### Tokoh
 | <center>Tokoh</center>       | <center>Peran</center>                 |
 | ---------------------------- | -------------------------------------- |
@@ -46,6 +46,20 @@
 - PBB mendesak Belanda menghentikan agresi
 - Perundingan utk mengakhiri konflik, memulihkan pemerintahan RI
 ### Tokoh
-| <center>Toko |     |
-| ------------ | --- |
-|              |     |
+| <center>Tokoh</center> | <center>Peran</center>                                                  |
+| ---------------------- | ----------------------------------------------------------------------- |
+| Mohammad Roem          | Wakil RI                                                                |
+| Herman van Roijen      | Wakil Belanda                                                           |
+| Merle Cochran          | Wakil AS dlm UNCI *(United Nations Commission for Indonesia)*, penengah |
+### Isi
+#### Pihak RI
+1. Menghentikan perang gerilya
+2. Bekerja sama memulihkan keamanan, ketertiban
+3. Menghadiri KMB
+#### Pihak Belanda
+1. Menghentikan operasi militer
+2. Membebaskan tahanan politik
+3. Mengembalikan pemerintahan RI ke Jogja
+4. Menyetujui adanya KMB
+## Konferensi Meja Bundar (23 Agu - 2 Nov 1949)
+### Latar Belakang
