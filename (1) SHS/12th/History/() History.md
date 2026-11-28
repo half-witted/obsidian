@@ -1,2 +1,5 @@
-- [[(0) Pra Materi]]
-- [[(1) Perjuangan Rakyat dalam Memproklamasikan Kemerdekaan]]
+- [[(1) Awal Kemerdekaan]]
+- [[(2) Perjuangan Bersenjata]]
+- [[(3) Perjuangan Diplomasi]]
+- [[(4) Demokrasi Liberal]]
+- [[(5) Tujuh Kabinet]]

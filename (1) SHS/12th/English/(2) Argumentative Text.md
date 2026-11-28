@@ -11,9 +11,9 @@
 | *Concession*             | Mengakui <mark style="background:#40a9ff">sebagian kebenaran</mark> pendapat lawan |
 | *Rebuttal*               | <mark style="background:#40a9ff">Membantah</mark> pendapat lawan                   |
 ## Logical Fallacies
-| <center>Jenis</center> | <center>Pengertian</center>                                 |
-| ---------------------- | ----------------------------------------------------------- |
-| *Hasty generalisation* | Membuat kesimpulan dr sedikit bukti                         |
-| *False cause*          | Menganggap 2 kejadian sebab-akibat tanpa bukti              |
-| *Slippery slope*       | Menganggap 1 kejadian pasti sebabkan rangkaian akibat buruk |
+| <center>Jenis</center> | <center>Pengertian</center>                                                                         |
+| ---------------------- | --------------------------------------------------------------------------------------------------- |
+| *Hasty generalisation* | Membuat <mark style="background:#40a9ff">kesimpulan dr sedikit bukti</mark>                         |
+| *False cause*          | Menganggap 2 kejadian <mark style="background:#40a9ff">sebab-akibat tanpa bukti</mark>              |
+| *Slippery slope*       | Menganggap 1 kejadian pasti sebabkan <mark style="background:#40a9ff">rangkaian akibat buruk</mark> |
 
