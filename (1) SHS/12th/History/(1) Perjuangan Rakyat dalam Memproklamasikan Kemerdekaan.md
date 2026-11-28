@@ -17,11 +17,6 @@
 | Teuku Mohammad Hasan           | Gubernur Sumatra                                                                                                                       |
 |                                |                                                                                                                                        |
 #### Kronologi
-| <center>Waktu</center> | <center>Peristiwa</center>                                                   |
-| ---------------------- | ---------------------------------------------------------------------------- |
-| 27 Agt 1945            | Medan baru tau kemerdekaan yg dibawa oleh Teuku Mohammad Hasan               |
-| 9 Okt 1945             | Sekutu (British Raj dan Belanda) di bawah Brigjen T.E.D. Kelly dtg ke medan  |
-
 - <mark style="background:#9254de">27 Agt 1945:</mark> <mark style="background:#9254de">Medan baru tahu kemerdekaan</mark> yg dibawa oleh <mark style="background:#9254de">Teuku Mohammad Hasan.</mark>
 - <mark style="background:#9254de">9 Okt 1945:</mark> pasukan sekutu (British Raj dan Belanda) di bawah [[#^tokoh|Brigjen T.E.D. Kelly]] dtg ke Medan utk <mark style="background:#9254de">melucuti Jepang dan mempersenjatai NICA.</mark>
 - <mark style="background:#9254de">13 Okt 1945:</mark> pemuda dgn <mark style="background:#9254de">perawakan tentara</mark> di <mark style="background:#9254de"><em>Pension Wilhelmina</em> dilucuti, lencara diinjak-injak</mark> yg memicu bentrokan di sana (96 tewas, mayoritas NICA).
