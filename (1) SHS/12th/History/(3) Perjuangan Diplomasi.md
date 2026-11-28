@@ -63,3 +63,14 @@
 4. Menyetujui adanya KMB
 ## Konferensi Meja Bundar (23 Agu - 2 Nov 1949)
 ### Latar Belakang
+- RI ingin kedaulatan penuh
+- Dilaksanakan di Den Haag, Belanda
+### Tokoh
+| <center>Tokoh</center> | <center>Peran</center>               |
+| ---------------------- | ------------------------------------ |
+| Mohammad Hatta         | Wakil RI                             |
+| J.H. van Maarseveen    | Wakil Belanda                        |
+| Sultan Hamid II        | Wakil negara2 bentukan Belanda (BFO) |
+| UNCI                   | Penengah                             |
+### Hasil
+1. 
