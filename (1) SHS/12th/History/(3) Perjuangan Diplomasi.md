@@ -22,9 +22,30 @@
 - PBB membentuk Komisi Tiga Negara (KTN) utk bantu selesaikan konflik
 - Bertempat di kapal USS Renville milik US
 ### Tokoh
-| <center>Tokoh</center>       | <center>Peran</center>         |
-| ---------------------------- | ------------------------------ |
-| Amir Sjarifuddin             | Wakil RI, memimpin perundingan |
-| R. Abdulkadir Widjojoatmodjo | Wakil Belanda                  |
-| Frank Graham                 | Wakil US, penengah             |
-| Richard Kirby                |                                |
+| <center>Tokoh</center>       | <center>Peran</center>                 |
+| ---------------------------- | -------------------------------------- |
+| Amir Sjarifuddin             | Wakil RI, memimpin perundingan         |
+| R. Abdulkadir Widjojoatmodjo | Wakil Belanda                          |
+| Frank Graham                 | Wakil US, penengah                     |
+| Richard Kirby                | Wakil Australia dlm KTN, membantu RI   |
+| Paul van Zeeland             | Wakil Belgia dlm KTN, membantu Belanda |
+### Isi
+1. RI, Belanda menyepakati Van Mook sbg batas wilayah
+2. Wilayah RI hanya yg ada di belakang Van Mook
+3. TNI diusir dr wilayah Belanda
+4. Akan diadakan pembentukan RIS
+### Dampak
+- Wilayah RI makin sempit
+- Kabinet Amir Sjarifuddin jatuh karena dianggap merugikan
+- Agresi Militer Belanda II (19 Des 1948)
+## Perjanjian Roem-Royen (17 Mei 1949)
+### Latar Belakang
+- Agresi Militer Belanda II (19 Des 1948)
+- Belanda menduduki Jogja
+- Soekarno, Hatta, etc ditangkap
+- PBB mendesak Belanda menghentikan agresi
+- Perundingan utk mengakhiri konflik, memulihkan pemerintahan RI
+### Tokoh
+| <center>Toko |     |
+| ------------ | --- |
+|              |     |
