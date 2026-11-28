@@ -1,5 +1,30 @@
 ## Perjanjian Linggarjati (15 Nov 1946)
 ### Latar Belakang
-- Belanda tk mengakui Indo sepenuhnya
-- Indo, Belanda ingin menyelesaikan konflik lwt perundingan
-### 
+- Belanda tk mengakui RI sepenuhnya
+- RI, Belanda ingin menyelesaikan konflik lwt perundingan
+### Tokoh
+| <center>Tokoh</center> | <center>Peran</center>  |
+| ---------------------- | ----------------------- |
+| Sutan Sjahrir          | Wakil RI                |
+| Wilm Schermerhorn      | Wakil Belanda           |
+| Lord Killearn          | Wakil Inggris, penengah |
+### Isi
+1. Belanda mengakui scr de facto wilayah: <mark style="background:#d4b106">Jawa, Madura, Sumatra</mark>
+2. RI, Belanda sepakat membentuk <mark style="background:#d4b106">RIS</mark>
+3. RIS, Belanda akan membentuk <mark style="background:#d4b106">Uni Indonesia-Belanda</mark> yg dipimpin Ratu Belanda
+### Dampak
+- Wilayah kekuasaan RI terbatas
+- Belanda ttp ingin <mark style="background:#d4b106">memperluas kekuasaan</mark>
+- <mark style="background:#d4b106">Agresi Militer Belanda I (21 Juli 1947)</mark>
+## Perjanjian Renville (17 Jan 1948)
+### Latar Belakang
+- Agresi Militer Belanda I (21 Juli 1947)
+- PBB membentuk Komisi Tiga Negara (KTN) utk bantu selesaikan konflik
+- Bertempat di kapal USS Renville milik US
+### Tokoh
+| <center>Tokoh</center>       | <center>Peran</center>         |
+| ---------------------------- | ------------------------------ |
+| Amir Sjarifuddin             | Wakil RI, memimpin perundingan |
+| R. Abdulkadir Widjojoatmodjo | Wakil Belanda                  |
+| Frank Graham                 | Wakil US, penengah             |
+| Richard Kirby                |                                |
