@@ -37,8 +37,8 @@
 ### Dampak
 - Wilayah Indonesia makin sempit
 - <mark style="background:#d4b106">Kabinet Amir Sjarifuddin jatuh</mark> karena dianggap merugikan
-- Divisi Siliwangi hijrah
-- Agresi Militer Belanda II (19 Des 1948)
+- <mark style="background:#d4b106">Divisi Siliwangi hijrah</mark>
+- <mark style="background:#d4b106">Agresi Militer Belanda II (19 Des 1948)</mark>
 ## Perjanjian Roem-Royen (17 Mei 1949)
 ### Latar Belakang
 - Agresi Militer Belanda II (19 Des 1948)
@@ -54,18 +54,18 @@
 | Merle Cochran          | Wakil AS dlm UNCI *(United Nations Commission for Indonesia)*, penengah |
 ### Isi
 #### Pihak RI
-1. Menghentikan perang gerilya
+1. Menghentikan <mark style="background:#d4b106">perang</mark> gerilya
 2. Bekerja sama memulihkan keamanan, ketertiban
-3. Menghadiri KMB
+3. Menghadiri <mark style="background:#d4b106">KMB</mark>
 #### Pihak Belanda
-1. Menghentikan operasi militer
-2. Membebaskan tahanan politik
-3. Mengembalikan pemerintahan Indonesia ke Jogja
-4. Menyetujui adanya KMB
+1. Menghentikan <mark style="background:#d4b106">operasi</mark> militer
+2. Membebaskan <mark style="background:#d4b106">tahanan</mark> politik
+3. Mengembalikan <mark style="background:#d4b106">pemerintahan Indonesia ke Jogja (6 Juli 1949)</mark>
+4. Menyetujui adanya <mark style="background:#d4b106">KMB</mark>
 ## Konferensi Meja Bundar (23 Agu - 2 Nov 1949)
 ### Latar Belakang
-- Indonesia ingin kedaulatan penuh
-- Dilaksanakan di Den Haag, Belanda
+- Indonesia ingin <mark style="background:#d4b106">kedaulatan penuh</mark>
+- Dilaksanakan di <mark style="background:#d4b106">Den Haag, Belanda</mark>
 ### Tokoh
 | <center>Tokoh</center> | <center>Peran</center>               |
 | ---------------------- | ------------------------------------ |
@@ -74,22 +74,23 @@
 | Sultan Hamid II        | Wakil negara2 bentukan Belanda (BFO) |
 | UNCI                   | Penengah                             |
 ### Hasil
-1. Belanda mengakui, menyerahkan kedaulatan ke RIS
-2. Penyerahan kedaulatan plg lambat 30 Des 1949
-3. Indonesia, Belanda membentuk Uni Indonesia-Belanda
-4. Masalah Irian Barat ditunda 1 thn
-5. RIS menanggung sebagian utang Hindia Belanda
-6. RIS berbentuk negara federal
+1. Belanda mengakui, menyerahkan <mark style="background:#d4b106">kedaulatan ke RIS plg lambat 30 Des 1949</mark>
+2. Indonesia, Belanda <mark style="background:#d4b106">membentuk Uni Indonesia-Belanda</mark>
+3. Masalah <mark style="background:#d4b106">Irian Barat ditunda 1 thn</mark>
+4. RIS menanggung <mark style="background:#d4b106">sebagian utang Hindia Belanda</mark>
+5. RIS berbentuk <mark style="background:#d4b106">negara federal</mark>
 ## Pengakuan Kedaulatan (27 Des 1949)
 ### Proses
-- Pd <mark style="background:#d4b106">27 Des 1949,</mark> Belanda resmi menyerahkan <mark style="background:#d4b106">kedaulatan kpd RIS</mark>
-- Dilakukan 2 tempat: <mark style="background:#d4b106">Amsterdam oleh Ratu Juliana kpd Mohammad Hatta, Jakarta</mark>
+- Belanda resmi menyerahkan <mark style="background:#d4b106">kedaulatan kpd RIS</mark>
+- Dilakukan 2 tempat: 
+	- <mark style="background:#d4b106">Amsterdam: Ratu Juliana kpd Mohammad Hatta</mark>
+	- <mark style="background:#d4b106">Jakarta: Sri Sultan Hamengkubuwono IX</mark>
 ### Akibat
 1. Bentuk negara Indonesia berubah jd RIS
 2. Soekarno jd Presiden RIS
 3. Mohammad Hatta jd Wakil Presiden, Perdana Menteri RIS
-4. Irian Barat msh dikuasai Belanda
+4. <mark style="background:#d4b106">Irian Barat msh dikuasai Belanda</mark>
 ### NKRI
-- Bentuk RIS dpt penolakan2 karena dianggap sbg cara Belanda memecah belah
+- Bentuk <mark style="background:#d4b106">RIS</mark> dpt penolakan2 karena <mark style="background:#d4b106">dianggap</mark> sbg cara Belanda <mark style="background:#d4b106">memecah belah</mark>
 - Negara2 bagian lalu gabung ke RI
-- Pd 17 Agu 1950, Indonesia jd NKRI
+- Pd <mark style="background:#d4b106">17 Agu 1950, Indonesia jd NKRI</mark>
