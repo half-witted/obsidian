@@ -10,7 +10,7 @@ abbr:
   - "BI: Bank Indonesia"
   - "AS: Amerika Serikat"
   - "MSA: Mutual Security Act"
-  - "TNI AD: Tentara Nasional Indonesia Angkatan Darat"
+  - "TKR: Tentara Keamanan Rakyat"
   - "KAA: Konferensi Asia-Afrika"
   - "HAM: Hak Asasi Manusia"
   - "KMB: Konferensi Meja Bundar"
@@ -21,5 +21,4 @@ abbr:
   - "NICA: Netherlands Indies Civil Administration"
   - "AFNEI: Allied Forces Netherlands East Indies"
   - "UNCI: United Nations Commission for Indonesia"
-  - "TKR: Tentara Keamanan Rakyat"
 ---
