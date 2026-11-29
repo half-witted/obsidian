@@ -18,9 +18,11 @@ Berusaha selesaikan lwt diplomasi dgn Belanda $\to$ blm berhasil
 ## Kabinet Sukiman Suwirjo - Masyumi (27 Apr 1951 - 3 Apr 1952)
 Koalisi Masyumi, PNI
 ### Proker
-Sama dgn [[#Proker|Kabinet Natsir]]
-- Ditambahkan: meningkatkan kesejahteraan
-- Dihilangkan: memperkuat persatuan
+1. Memperjuangkan keamanan, ketertiban
+2. Meningkatkan kesejahteraan
+3. Memperbaiki ekonomi
+4. Memperjuangkan Irian Barat
+5. Menyiapkan Pemilu
 ### Kebijakan, Peristiwa
 #### Mutual Security Act (MSA)
 - RI menerima bantuan ekonomi, militer dr AS
@@ -33,7 +35,11 @@ Sama dgn [[#Proker|Kabinet Natsir]]
 - Kritik dr parlemen, terutama dr PNI
 ## Kabinet Wilopo - PNI (3 Apr 1952 - 30 Juli 1953)
 ### Proker
-Sama dgn [[#Proker|Kabinet Sukiman Suwirjo]]
+1. Memperjuangkan keamanan, ketertiban
+2. Meningkatkan kesejahteraan
+3. Memperbaiki ekonomi
+4. Memperjuangkan Irian Barat
+5. Menyiapkan Pemilu
 ### Kebijakan, Peristiwa
 #### Peristiwa 17 Okt 1952
 Ketegangan antara TNI AD, parlemen
@@ -48,7 +54,42 @@ Ketegangan antara TNI AD, parlemen
 ## Kabinet Ali Sastroamidjojo I - PNI (30 Juli 1953 - 12 Agu 1955)
 Didukung PNI, NU, etc
 ### Proker
-Sama dgn [[#Proker|Kabinet Wilopo]]
-- Ditambahkan: meningkatkan kerja sama inter
-- Dihilangkan: menyelenggarakan Pemilu
+1. Memperjuangkan keamanan, ketertiban
+2. Meningkatkan kesejahteraan
+3. Memperbaiki ekonomi
+4. Memperjuangkan Irian Barat
+5. Meningkatkan kerjasama inter
 ### Kebijakan, Peristiwa
+#### Konferensi Asia-Afrika (KAA)
+18 - 24 Apr 1955 di Bandung
+##### Tujuan
+1. Mempererat hubungan Asia-Afrika
+2. Menentang kolonialisme, imperialisme
+3. Menjaga perdamaian
+4. Meningkatkan kerjasama
+5. Mengurangi ketegangan akibat Perang Dingin
+##### Negara Penggagas
+1. Indonesia (tuan rumah)
+2. India
+3. Pakistan
+4. Burma (Myanmar)
+5. Ceylon (Sri Lanka)
+##### Hasil (Dasasila Bandung)
+- Menghormati HAM, kedaulatan
+- Tk mencampuri urusan negara lain
+- Menyelesaikan perselisihan dgn damai
+- Mendorong kerja sama antarnegara
+##### Dampak
+- Meningkatkan posisi Indonesia di inter
+- Memperkuat solidaritas Asia-Afrika
+- Inspirasi lahirnya Gerakan Non-Blok
+### Kejatuhan (12 Agu 1955)
+- Konflik internal antara partai2 pendukung
+- Persoalan ekonomi, keamanan yg belum selesai
+## Kabinet Burhanuddin Harahap - Masyumi (12 Agu 1955 - 24 Mar 1956)
+### Proker
+1. Memperjuangkan keamanan, ketertiban
+2. Meningkatkan kesejahteraan
+3. Memperbaiki ekonomi
+4. Memperjuangkan Irian Barat
+5. Meningkatkan kerjasama inter
