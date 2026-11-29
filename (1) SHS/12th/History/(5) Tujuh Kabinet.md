@@ -6,15 +6,15 @@
 4. Memperjuangkan Irian Barat
 5. Menyiapkan <mark style="background:#d4b106">Pemilu</mark>
 ### Kebijakan, Peristiwa
-| <center>Kebijakan, Peristiwa</center> | <center>Waktu, Tempat</center> | <center>Penjelasan</center>                                                                                                                                     |
-| ------------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Mosi Integral Natsir                  | 3 Apr 1950                     | - Menyatukan <mark style="background:#d4b106">negara2 RIS jd NKRI</mark><br>- Jalan menuju <mark style="background:#d4b106">pembubaran RIS (17 Agu 1950)</mark> |
-| Masalah Irian Barat                   |                                | Berusaha lwt <mark style="background:#d4b106">diplomasi</mark> dgn Belanda $\to$ <mark style="background:#d4b106">gagal</mark>                                  |
+| <center>Kebijakan, Peristiwa</center> | <center>Latar</center> | <center>Penjelasan</center>                                                                                                                                     |
+| ------------------------------------- | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Mosi Integral Natsir                  | 3 Apr 1950             | - Menyatukan <mark style="background:#d4b106">negara2 RIS jd NKRI</mark><br>- Jalan menuju <mark style="background:#d4b106">pembubaran RIS (17 Agu 1950)</mark> |
+| Masalah Irian Barat                   |                        | Berusaha lwt <mark style="background:#d4b106">diplomasi</mark> dgn Belanda $\to$ <mark style="background:#d4b106">gagal</mark>                                  |
 ### Kejatuhan
 - Krg dukungan parlemen $\to$ hubungan politik Masyumi, PNI
 - PNI tk puas trhdp komposisi kabinet, kebijakan
 ## Kabinet Sukiman Suwirjo - Masyumi (27 Apr 1951 - 3 Apr 1952)
-Koalisi Masyumi, PNI
+<mark style="background:#40a9ff">Koalisi Masyumi, PNI</mark>
 ### Proker
 1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
 2. Meningkatkan kesejahteraan
@@ -39,15 +39,15 @@ Koalisi Masyumi, PNI
 4. Memperjuangkan Irian Barat
 5. Menyiapkan <mark style="background:#d4b106">Pemilu</mark>
 ### Kebijakan, Peristiwa
-| <center>Kebijakan, Peristiwa</center> | <center>Waktu, Tempat</center> | <center>Penjelasan</center>                                                                                                                                                                                                                                                                                                          |
-| ------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Peristiwa 17 Okt                      | 17 Okt 1952                    | <mark style="background:#d4b106">Ketegangan TNI AD, parlemen</mark><br>- Gk setuju dgn kebijakan yg dianggap terlalu <mark style="background:#d4b106">ikut campur militer</mark><br>- <mark style="background:#d4b106">Demonstran, militer ke Istana Negara</mark> serta menuntut <mark style="background:#d4b106">pembubaran</mark> |
-| Tanjung Morawa                        | 16 Mar 1953, Tanjung Morawa    | - <mark style="background:#d4b106">Penggusuran petani</mark> dr tanah perkebunan yg dikembalikan ke perusahaan asing<br>- <mark style="background:#d4b106">Bentrokan,</mark> korban jiwa                                                                                                                                             |
+| <center>Kebijakan, Peristiwa</center> | <center>Latar</center>      | <center>Penjelasan</center>                                                                                                                                                                                                                                                                                                          |
+| ------------------------------------- | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Peristiwa 17 Okt                      | 17 Okt 1952                 | <mark style="background:#d4b106">Ketegangan TNI AD, parlemen</mark><br>- Gk setuju dgn kebijakan yg dianggap terlalu <mark style="background:#d4b106">ikut campur militer</mark><br>- <mark style="background:#d4b106">Demonstran, militer ke Istana Negara</mark> serta menuntut <mark style="background:#d4b106">pembubaran</mark> |
+| Tanjung Morawa                        | 16 Mar 1953, Tanjung Morawa | - <mark style="background:#d4b106">Penggusuran petani</mark> dr tanah perkebunan yg dikembalikan ke perusahaan asing<br>- <mark style="background:#d4b106">Bentrokan,</mark> korban jiwa                                                                                                                                             |
 ### Kejatuhan
 - Penanganan <mark style="background:#d4b106">Peristiwa Tanjung Morawa</mark> yg buruk
 - <mark style="background:#d4b106">Ketegangan pemerintah, parlemen, militer</mark>
 ## Kabinet Ali Sastroamidjojo I - PNI (30 Juli 1953 - 12 Agu 1955)
-Didukung PNI, NU, etc
+<mark style="background:#40a9ff">Didukung PNI, NU, etc</mark>
 ### Proker
 1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
 2. Meningkatkan kesejahteraan
@@ -84,56 +84,50 @@ Didukung PNI, NU, etc
 ## Kabinet Burhanuddin Harahap - Masyumi (12 Agu 1955 - 24 Mar 1956)
 ### Proker
 1. Menyelenggarakan <mark style="background:#d4b106">Pemilu</mark>
-2. Memulihkan kewibawaan pemerintah
+2. Memulihkan <mark style="background:#d4b106">kewibawaan pemerintah</mark>
 3. Memperbaiki ekonomi
 4. Memperjuangkan Irian Barat
-5. Menjaga keamanan
+5. Menjaga <mark style="background:#d4b106">keamanan</mark>
 ### Kebijakan, Peristiwa
 #### Pemilu 1955 (Pemilu Pertama)
 1. Gel. I <mark style="background:#9254de">(29 Sep 1955):</mark> anggota <mark style="background:#9254de">DPR</mark>
 2. Gel. II <mark style="background:#9254de">(15 Des 1955):</mark> anggota <mark style="background:#9254de">Dewan Konstituante</mark> (bertugas menyusun UUD pengganti UUDS)
 3. Pemenang: <mark style="background:#9254de">PNI (57), Masyumi (57), NU (45), PKI (39)</mark>
 ### Kejatuhan
-- Tugas utama (Pemilu) udh selesai
+- Tugas utama <mark style="background:#d4b106">(Pemilu) udh selesai</mark>
 - Pergantian ke pemerintahan berdasarkan hasil Pemilu
 ## Kabinet Ali Sastroamidjojo II - PNI (24 Mar 1956 - 9 Apr 1957)
 ### Proker
 1. Memperjuangkan Irian Barat
-2. Membatalkan hasil KMB
+2. Membatalkan <mark style="background:#d4b106">hasil KMB</mark>
 3. Memperbaiki ekonomi
 4. Meningkatkan kesejahteraan
-5. Melanjutkan pembangunan nasional
+5. Melanjutkan <mark style="background:#d4b106">pembangunan nasional</mark>
 ### Kebijakan, Peristiwa
-#### Pembatalan Hasil KMB
-- Indonesia mulai melepaskan diri dr ketentuan KMB yg merugikan
-- Pd 3 Mei 1956, Soekarno mengumumkan pembatalan hubungan Uni Indonesia-Belanda
-#### Perjuangan Irian Barat
-Masih berusaha $\to$ Belanda msh gk mau
-#### Meningkatnya Ketidakpuasan Daerah
-- Daerah merasa pemerintah pusat terlalu mendominasi pemerintahan, ekonomi
-- Salah 1 latar munculnya PRRI, Permesta
+| <center>Kebijakan, Peristiwa</center> | <center>Latar</center> | <center>Penjelasan</center>                                                                                                                                                                                                                    |
+| ------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Pembatalan hasil KMB                  | 1956                   | - Indonesia mulai melepaskan diri dr <mark style="background:#d4b106">ketentuan KMB yg merugikan</mark><br>- <mark style="background:#d4b106">Soekarno membatalkan hubungan Uni Indonesia-Belanda (3 Mei 1956)</mark>                          |
+| Perjuangan Irian Barat                |                        | Masih berusaha $\to$ Belanda msh gk mau                                                                                                                                                                                                        |
+| Meningkatnya ketidakpuasan daerah     |                        | - Daerah merasa pemerintah <mark style="background:#d4b106">pusat</mark> terlalu <mark style="background:#d4b106">mendominasi pemerintahan, ekonomi</mark><br>- Salah 1 latar munculnya <mark style="background:#d4b106">PRRI, Permesta</mark> |
 ### Kejatuhan
-- Konflik koalisi partai
-- Ketidakpuasan daerah
-- Ketegangan politik, keamanan
-- Lemahnya dukungan
+- <mark style="background:#d4b106">Konflik koalisi partai</mark>
+- <mark style="background:#d4b106">Ketidakpuasan daerah</mark>
+- <mark style="background:#d4b106">Ketegangan politik, keamanan</mark>
 ## Kabinet Djuanda (9 Apr 1957 - 10 Juli 1959)
-Disebut Kabinet Karya karena melibatkan tenaga ahli
+Disebut <mark style="background:#40a9ff">Kabinet Karya</mark> karena melibatkan <mark style="background:#40a9ff">tenaga ahli</mark>
 ### Proker
 Panca Karya
-1. Membentuk Dewan Nasional
-2. Normalisasi keadaan RI
-3. Melaksanakan pembatalan hasil KMB
+1. Membentuk <mark style="background:#40a9ff">Dewan Nasional</mark>
+2. <mark style="background:#40a9ff">Normalisasi keadaan</mark> RI
+3. Melaksanakan <mark style="background:#40a9ff">pembatalan hasil KMB</mark>
 4. Memperjuangkan Irian Barat
 5. Mempercepat pembangunan
 ### Kebijakan, Peristiwa
-#### Deklarasi Djuanda (13 Des 1957)
-Isi:
-1. Indonesia negara kepulauan
-2. Laut di antara pulau2 Indonesia merupakan wilayah nasional
-3. Wilayah laut jd 1 kesatuan dgn wilayah daratan
-#### Pembentukan Dewan Nasional
-Utk menampung aspirasi, membantu pemerintah
-#### Perjuangan Irian Barat
-#### Nasionalisasi Perusahaan Belanda (1957)
-Mengambil alih perusahaan2 Belanda
+| <center>Kebijakan, Peristiwa</center> | <center>Latar</center> | <center>Penjelasan</center>                                                                                                                                                                            |
+| ------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Deklarasi Djuanda                     | 13 Des 1957            | 1. Indonesia <mark style="background:#d4b106">negara kepulauan</mark><br>2. <mark style="background:#d4b106">Laut</mark> antarpulau merupakan <mark style="background:#d4b106">wilayah nasional</mark> |
+| Pembentukan Dewan Nasional            |                        | Utk menampung <mark style="background:#d4b106">aspirasi, membantu pemerintah</mark>                                                                                                                    |
+| Perjuangan Irian Barat                |                        |                                                                                                                                                                                                        |
+| Nasionalisasi perusahaan Belanda      | 1957                   |                                                                                                                                                                                                        |
+### Kejatuhan
+Setelah <mark style="background:#d4b106">Dekret Presiden 5 Juli 1959</mark> $\to$ mengakhiri Demokrasi Liberal
