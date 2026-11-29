@@ -18,5 +18,7 @@ abbr:
   - "MPRS: Majelis Permusyawaratan Rakyat Sementara"
   - "DPAS: Dewan Pertimbangan Agung Sementara"
   - "KMB: Konferensi Meja Bundar"
+  - "NICA: Netherlands Indies Civil Administration"
+  - "AFNEI: Allied Forces Netherlands East Indies"
 ---
 
