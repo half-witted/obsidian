@@ -88,8 +88,33 @@ Didukung PNI, NU, etc
 - Persoalan ekonomi, keamanan yg belum selesai
 ## Kabinet Burhanuddin Harahap - Masyumi (12 Agu 1955 - 24 Mar 1956)
 ### Proker
-1. Memperjuangkan keamanan, ketertiban
-2. Meningkatkan kesejahteraan
+1. Menyelenggarakan Pemilu
+2. Memulihkan kewibawaan pemerintah
 3. Memperbaiki ekonomi
 4. Memperjuangkan Irian Barat
-5. Meningkatkan kerjasama inter
+5. Menjaga keamanan
+### Kebijakan, Peristiwa
+#### Pemilu 1955 (Pemilu Pertama)
+1. Gel. I <mark style="background:#9254de">(29 Sep 1955):</mark> anggota <mark style="background:#9254de">DPR</mark>
+2. Gel. II <mark style="background:#9254de">(15 Des 1955):</mark> anggota <mark style="background:#9254de">Dewan Konstituante</mark> (bertugas menyusun UUD pengganti UUDS)
+3. Pemenang: <mark style="background:#9254de">PNI (57), Masyumi (57), NU (45), PKI (39)</mark>
+### Kejatuhan (24 Mar 1956)
+- Tugas utama (Pemilu) udh selesai
+- Pergantian ke pemerintahan berdasarkan hasil Pemilu
+## Kabinet Ali Sastroamidjojo II - PNI (24 Mar 1956 - 9 Apr 1957)
+### Proker
+1. Memperjuangkan Irian Barat
+2. Membatalkan hasil KMB
+3. Memperbaiki ekonomi
+4. Meningkatkan kesejahteraan
+5. Melanjutkan pembangunan nasional
+### Kebijakan, Peristiwa
+#### Pembatalan Hasil KMB
+- Indonesia mulai melepaskan diri dr ketentuan KMB yg merugikan
+- Pd 3 Mei 1956, Soekarno mengumumkan pembatalan hubungan Uni Indonesia-Belanda
+#### Perjuangan Irian Barat
+Masih berusaha $\to$ Belanda msh gk mau
+#### Meningkatnya Ketidakpuasan Daerah
+- Daerah merasa pemerintah pusat terlalu mendominasi pemerintahan, ekonomi
+- Salah 1 latar munculnya PRRI, Permesta
+### Kejatuhan

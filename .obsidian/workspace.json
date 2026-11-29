@@ -187,6 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "(1) SHS/12th/History/(5) Tujuh Kabinet.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,8 +211,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {

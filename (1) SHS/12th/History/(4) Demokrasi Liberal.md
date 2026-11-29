@@ -14,7 +14,7 @@
 ### Pemilu Pertama 1955
 1. Gel. I <mark style="background:#d4b106">(29 Sep 1955):</mark> anggota <mark style="background:#d4b106">DPR</mark>
 2. Gel. II <mark style="background:#d4b106">(15 Des 1955):</mark> anggota <mark style="background:#d4b106">Dewan Konstituante</mark> (bertugas menyusun UUD pengganti UUDS)
-3. Pemenang: <mark style="background:#d4b106">PNI, Masyumi, NU, PKI</mark>
+3. Pemenang: <mark style="background:#d4b106">PNI (57), Masyumi (57), NU (45), PKI (39)</mark>
 ### Kebijakan Ekonomi
 | <center>Kebijakan</center>            | <center>Penjelasan</center>                                                                                                                                                                                                    |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
