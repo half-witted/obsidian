@@ -12,7 +12,7 @@
 - Jalan menuju pembubaran RIS pd 17 Agu 1950
 #### Masalah Irian Barat
 Berusaha selesaikan lwt diplomasi dgn Belanda $\to$ blm berhasil
-### Kejatuhan (21 Mar 1951)
+### Kejatuhan
 - Krg dukungan parlemen $\to$ hubungan politik Masyumi, PNI
 - PNI tk puas trhdp komposisi kabinet, kebijakan
 ## Kabinet Sukiman Suwirjo - Masyumi (27 Apr 1951 - 3 Apr 1952)
@@ -30,7 +30,7 @@ Koalisi Masyumi, PNI
 	- AS blok barat dlm Perang Dingin
 	- RI tk memihak blok, aktif memperjuangkan kedamaian
 	- Dinilai bisa buat RI terlalu dekat dgn Blok Barat
-### Kejatuhan (3 Apr 1952)
+### Kejatuhan
 - Dianggap melanggar politik luar negeri bebas aktif
 - Kritik dr parlemen, terutama dr PNI
 ## Kabinet Wilopo - PNI (3 Apr 1952 - 30 Juli 1953)
@@ -48,7 +48,7 @@ Ketegangan antara TNI AD, parlemen
 #### Peristiwa Tanjung Morawa (16 Mar 1953)
 - Penggusuran petani dr tanah perkebunan yg dikembalikan ke perusahaan asing
 - Bentrokan, korban jiwa
-### Kejatuhan (30 Juli 1953)
+### Kejatuhan
 - Penanganan Peristiwa Tanjung Morawa yg buruk
 - Ketegangan pemerintah, parlemen, militer
 ## Kabinet Ali Sastroamidjojo I - PNI (30 Juli 1953 - 12 Agu 1955)
@@ -83,7 +83,7 @@ Didukung PNI, NU, etc
 - Meningkatkan posisi Indonesia di inter
 - Memperkuat solidaritas Asia-Afrika
 - Inspirasi lahirnya Gerakan Non-Blok
-### Kejatuhan (12 Agu 1955)
+### Kejatuhan
 - Konflik internal antara partai2 pendukung
 - Persoalan ekonomi, keamanan yg belum selesai
 ## Kabinet Burhanuddin Harahap - Masyumi (12 Agu 1955 - 24 Mar 1956)
@@ -98,7 +98,7 @@ Didukung PNI, NU, etc
 1. Gel. I <mark style="background:#9254de">(29 Sep 1955):</mark> anggota <mark style="background:#9254de">DPR</mark>
 2. Gel. II <mark style="background:#9254de">(15 Des 1955):</mark> anggota <mark style="background:#9254de">Dewan Konstituante</mark> (bertugas menyusun UUD pengganti UUDS)
 3. Pemenang: <mark style="background:#9254de">PNI (57), Masyumi (57), NU (45), PKI (39)</mark>
-### Kejatuhan (24 Mar 1956)
+### Kejatuhan
 - Tugas utama (Pemilu) udh selesai
 - Pergantian ke pemerintahan berdasarkan hasil Pemilu
 ## Kabinet Ali Sastroamidjojo II - PNI (24 Mar 1956 - 9 Apr 1957)
@@ -118,3 +118,26 @@ Masih berusaha $\to$ Belanda msh gk mau
 - Daerah merasa pemerintah pusat terlalu mendominasi pemerintahan, ekonomi
 - Salah 1 latar munculnya PRRI, Permesta
 ### Kejatuhan
+- Konflik koalisi partai
+- Ketidakpuasan daerah
+- Ketegangan politik, keamanan
+- Lemahnya dukungan
+## Kabinet Djuanda (9 Apr 1957 - 10 Juli 1959)
+Disebut Kabinet Karya karena melibatkan tenaga ahli
+### Proker
+Panca Karya
+1. Membentuk Dewan Nasional
+2. Normalisasi keadaan RI
+3. Melaksanakan pembatalan hasil KMB
+4. Memperjuangkan Irian Barat
+5. Mempercepat pembangunan
+### Kebijakan, Peristiwa
+#### Deklarasi Djuanda (13 Des 1957)
+Isi:
+1. Indonesia negara kepulauan
+2. Laut di antara pulau2 Indonesia merupakan wilayah nasional
+3. Wilayah laut jd 1 kesatuan dgn wilayah daratan
+#### Pembentukan Dewan Nasional
+Utk menampung aspirasi, membantu pemerintah
+#### Perjuangan Irian Barat
+#### Nasionalisasi Perusahaan Belanda
