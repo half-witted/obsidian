@@ -2,7 +2,7 @@
 - Terjadi pd <mark style="background:#40a9ff">17 Agu 1950 - 5 Juli 1959</mark>
 - Juga disebut sbg <mark style="background:#40a9ff">Demokrasi Parlementer</mark>
 - Undang-Undang Dasar Sementara <mark style="background:#40a9ff">(UUDS 1950) sbg konstitusi</mark>
-- Kabinet <mark style="background:#40a9ff">dipimpin oleh Perdana Menteri</mark> dan harus <mark style="background:#40a9ff">melaporkan</mark> kerjanya ke <mark style="background:#40a9ff">DPR</mark>
+- Kabinet <mark style="background:#40a9ff">dipimpin oleh Perdana Menteri</mark>
 ## Karakteristik
 | <center>Karakteristik</center>  | <center>Penjelasan</center>                                                                                                                                                                                                                    |
 | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -10,18 +10,13 @@
 | Sistem multipartai              | Muncul <mark style="background:#d4b106">banyak partai</mark> gara2 <mark style="background:#d4b106">Maklumat Pemerintah 3 Nov 1945</mark>                                                                                                      |
 | Sering ganti kabinet            | Saling <mark style="background:#d4b106">menjatuhkan</mark> di parlemen lwt <mark style="background:#d4b106">mosi tk percaya</mark>                                                                                                             |
 | Kebebasan berpendapat yg tinggi |                                                                                                                                                                                                                                                |
-## Peristiwa
-### Pemilu Pertama 1955
-1. Gel. I <mark style="background:#d4b106">(29 Sep 1955):</mark> anggota <mark style="background:#d4b106">DPR</mark>
-2. Gel. II <mark style="background:#d4b106">(15 Des 1955):</mark> anggota <mark style="background:#d4b106">Dewan Konstituante</mark> (bertugas menyusun UUD pengganti UUDS)
-3. Pemenang: <mark style="background:#d4b106">PNI (57), Masyumi (57), NU (45), PKI (39)</mark>
-### Kebijakan Ekonomi
+## Kebijakan Ekonomi
 | <center>Kebijakan</center>            | <center>Penjelasan</center>                                                                                                                                                                                                    |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Gunting Syafruddin (1950)             | <mark style="background:#d4b106">Memotong</mark> nilai <mark style="background:#d4b106">Rp2.50 ke atas jadi setengahnya</mark> utk mengurangi <mark style="background:#d4b106">uang beredar, inflasi.</mark>                   |
-| Program Benteng                       | Bantuan <mark style="background:#d4b106">kredit, lisensi impor</mark> kpd <mark style="background:#d4b106">pengusaha pribumi</mark> agar mampu bersaing. Gagal karena <mark style="background:#d4b106">penyalahgunaan.</mark>  |
-| Nasionalisasi De Javasche Bank (1951) | Jadi <mark style="background:#d4b106">BI</mark>                                                                                                                                                                                |
-| Sistem Ekonomi Ali-Baba               | <mark style="background:#d4b106">Kerja sama pengusaha pribumi (Ali), Tionghoa (Baba).</mark> Gagal karena <mark style="background:#d4b106">pribumi dimanfaatkan</mark> utk dpt <mark style="background:#d4b106">kredit.</mark> |
+| Gunting Syafruddin (1950)             | <mark style="background:#40a9ff">Memotong</mark> nilai <mark style="background:#40a9ff">Rp2.50 ke atas jadi setengahnya</mark> utk mengurangi <mark style="background:#40a9ff">uang beredar, inflasi.</mark>                   |
+| Program Benteng                       | Bantuan <mark style="background:#40a9ff">kredit, lisensi impor</mark> kpd <mark style="background:#40a9ff">pengusaha pribumi</mark> agar mampu bersaing. Gagal karena <mark style="background:#40a9ff">penyalahgunaan.</mark>  |
+| Nasionalisasi De Javasche Bank (1951) | Jadi <mark style="background:#40a9ff">BI</mark>                                                                                                                                                                                |
+| Sistem Ekonomi Ali-Baba               | <mark style="background:#40a9ff">Kerja sama pengusaha pribumi (Ali), Tionghoa (Baba).</mark> Gagal karena <mark style="background:#40a9ff">pribumi dimanfaatkan</mark> utk dpt <mark style="background:#40a9ff">kredit.</mark> |
 ## Kabinet
 ### Kabinet Natsir - Masyumi (7 Sep 1950 - 21 Mar 1951)
 #### Proker
@@ -119,55 +114,54 @@
 2. Gel. II <mark style="background:#affad1">(15 Des 1955):</mark> anggota <mark style="background:#affad1">Dewan Konstituante</mark> (bertugas menyusun UUD pengganti UUDS)
 3. Pemenang: <mark style="background:#affad1">PNI (57), Masyumi (57), NU (45), PKI (39)</mark>
 #### Kejatuhan
-- Tugas utama <mark style="background:#d4b106">(Pemilu) udh selesai</mark>
+- Tugas utama <mark style="background:#9254de">(Pemilu) udh selesai</mark>
 - Pergantian ke pemerintahan berdasarkan hasil Pemilu
-## Kabinet Ali II - PNI (24 Mar 1956 - 9 Apr 1957)
-### Proker
+### Kabinet Ali II - PNI (24 Mar 1956 - 9 Apr 1957)
+#### Proker
 1. Memperjuangkan Irian Barat
-2. Membatalkan <mark style="background:#d4b106">hasil KMB</mark>
+2. Membatalkan <mark style="background:#9254de">hasil KMB</mark>
 3. Memperbaiki ekonomi
 4. Meningkatkan kesejahteraan
-5. Melanjutkan <mark style="background:#d4b106">pembangunan nasional</mark>
-### Kebijakan, Peristiwa
+5. Melanjutkan <mark style="background:#9254de">pembangunan nasional</mark>
+#### Kebijakan, Peristiwa
 | <center>Kebijakan, Peristiwa</center> | <center>Latar</center> | <center>Penjelasan</center>                                                                                                                                                                                                                    |
 | ------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Pembatalan hasil KMB                  | 1956                   | - Indonesia mulai melepaskan diri dr <mark style="background:#d4b106">ketentuan KMB yg merugikan</mark><br>- <mark style="background:#d4b106">Soekarno membatalkan hubungan Uni Indonesia-Belanda (3 Mei 1956)</mark>                          |
+| Pembatalan hasil KMB                  | 1956                   | - Indonesia mulai melepaskan diri dr <mark style="background:#9254de">ketentuan KMB yg merugikan</mark><br>- <mark style="background:#9254de">Soekarno membatalkan hubungan Uni Indonesia-Belanda (3 Mei 1956)</mark>                          |
 | Perjuangan Irian Barat                |                        | Masih berusaha $\to$ Belanda msh gk mau                                                                                                                                                                                                        |
-| Meningkatnya ketidakpuasan daerah     |                        | - Daerah merasa pemerintah <mark style="background:#d4b106">pusat</mark> terlalu <mark style="background:#d4b106">mendominasi pemerintahan, ekonomi</mark><br>- Salah 1 latar munculnya <mark style="background:#d4b106">PRRI, Permesta</mark> |
-### Kejatuhan
-- <mark style="background:#d4b106">Konflik koalisi partai</mark>
-- <mark style="background:#d4b106">Ketidakpuasan daerah</mark>
-- <mark style="background:#d4b106">Ketegangan politik, keamanan</mark>
-## Kabinet Djuanda (9 Apr 1957 - 10 Juli 1959)
-Disebut <mark style="background:#40a9ff">Kabinet Karya</mark> karena melibatkan <mark style="background:#40a9ff">tenaga ahli</mark>
-### Proker
-Panca Karya
-1. Membentuk <mark style="background:#40a9ff">Dewan Nasional</mark>
-2. <mark style="background:#40a9ff">Normalisasi keadaan</mark> RI
-3. Melaksanakan <mark style="background:#40a9ff">pembatalan hasil KMB</mark>
+| Meningkatnya ketidakpuasan daerah     |                        | - Daerah merasa pemerintah <mark style="background:#9254de">pusat</mark> terlalu <mark style="background:#9254de">mendominasi pemerintahan, ekonomi</mark><br>- Salah 1 latar munculnya <mark style="background:#9254de">PRRI, Permesta</mark> |
+#### Kejatuhan
+- <mark style="background:#9254de">Konflik koalisi partai</mark>
+- <mark style="background:#9254de">Ketegangan politik, keamanan</mark>
+### Kabinet Djuanda (9 Apr 1957 - 10 Juli 1959)
+Disebut <mark style="background:#d4b106">Kabinet Karya</mark> karena melibatkan <mark style="background:#d4b106">tenaga ahli</mark>
+#### Proker
+<mark style="background:#9254de">Panca Karya</mark>
+1. Membentuk <mark style="background:#9254de">Dewan Nasional</mark>
+2. <mark style="background:#9254de">Normalisasi keadaan</mark> RI
+3. Melaksanakan <mark style="background:#9254de">pembatalan hasil KMB</mark>
 4. Memperjuangkan Irian Barat
 5. Mempercepat pembangunan
-### Kebijakan, Peristiwa
+#### Kebijakan, Peristiwa
 | <center>Kebijakan, Peristiwa</center> | <center>Latar</center> | <center>Penjelasan</center>                                                                                                                                                                            |
 | ------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Deklarasi Djuanda                     | 13 Des 1957            | 1. Indonesia <mark style="background:#d4b106">negara kepulauan</mark><br>2. <mark style="background:#d4b106">Laut</mark> antarpulau merupakan <mark style="background:#d4b106">wilayah nasional</mark> |
-| Pembentukan Dewan Nasional            |                        | Utk menampung <mark style="background:#d4b106">aspirasi, membantu pemerintah</mark>                                                                                                                    |
+| Deklarasi Djuanda                     | 13 Des 1957            | 1. Indonesia <mark style="background:#9254de">negara kepulauan</mark><br>2. <mark style="background:#9254de">Laut</mark> antarpulau merupakan <mark style="background:#9254de">wilayah nasional</mark> |
+| Pembentukan Dewan Nasional            |                        | Utk menampung <mark style="background:#9254de">aspirasi, membantu pemerintah</mark>                                                                                                                    |
 | Perjuangan Irian Barat                |                        |                                                                                                                                                                                                        |
 | Nasionalisasi perusahaan Belanda      | 1957                   |                                                                                                                                                                                                        |
-### Kejatuhan
-Setelah <mark style="background:#d4b106">Dekret Presiden 5 Juli 1959</mark> $\to$ mengakhiri Demokrasi Liberal
+#### Kejatuhan
+Setelah [[#Akhir|Dekret Presiden 5 Juli 1959]]
 ## Akhir 
-Berakhir akibat Dekret Presiden 5 Juli 1959
+Berakhir akibat <mark style="background:#40a9ff">Dekret Presiden 5 Juli 1959</mark>
 ### Penyebab
-- Konstituante gagal menyusun UUD baru
-- Politik gk stabil
+- <mark style="background:#d4b106">Konstituante gagal</mark> menyusun UUD baru
+- <mark style="background:#d4b106">Politik gk stabil</mark>
 - Kabinet ganti2
-- Pergolakan, pemberontakan daerah
+- <mark style="background:#d4b106">Pergolakan, pemberontakan daerah</mark>
 ### Isi
-1. Membubarkan Konstituante
-2. Memberlakukan UUD 1945 pengganti UUDS 1950
-3. Membentuk MPRS dan DPAS
+1. <mark style="background:#d4b106">Membubarkan Konstituante</mark>
+2. Memberlakukan <mark style="background:#d4b106">UUD 1945</mark> pengganti UUDS 1950
+3. Membentuk <mark style="background:#d4b106">MPRS, DPAS</mark>
 ### Dampak
 - Demokrasi Liberal berakhir
 - Dimulainya Demokrasi Terpimpin
-- Kekuasan Presiden makin besar
+- <mark style="background:#d4b106">Kekuasan Presiden makin besar</mark>
