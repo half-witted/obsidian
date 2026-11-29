@@ -2,8 +2,8 @@
 ### Proker
 1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
 2. Memperkuat <mark style="background:#d4b106">persatuan</mark>
-3. Memperbaiki <mark style="background:#d4b106">ekonomi</mark>
-4. Memperjuangkan <mark style="background:#d4b106">Irian Barat</mark>
+3. Memperbaiki ekonomi
+4. Memperjuangkan Irian Barat
 5. Menyiapkan <mark style="background:#d4b106">Pemilu</mark>
 ### Kebijakan, Peristiwa
 | <center>Kebijakan, Peristiwa</center> | <center>Waktu, Tempat</center> | <center>Penjelasan</center>                                                                                                                                     |
@@ -17,9 +17,9 @@
 Koalisi Masyumi, PNI
 ### Proker
 1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
-2. Meningkatkan <mark style="background:#d4b106">kesejahteraan</mark>
-3. Memperbaiki <mark style="background:#d4b106">ekonomi</mark>
-4. Memperjuangkan <mark style="background:#d4b106">Irian Barat</mark>
+2. Meningkatkan kesejahteraan
+3. Memperbaiki ekonomi
+4. Memperjuangkan Irian Barat
 5. Menyiapkan <mark style="background:#d4b106">Pemilu</mark>
 ### Kebijakan, Peristiwa
 #### Mutual Security Act (MSA)
@@ -34,42 +34,35 @@ Koalisi Masyumi, PNI
 ## Kabinet Wilopo - PNI (3 Apr 1952 - 30 Juli 1953)
 ### Proker
 1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
-2. Meningkatkan <mark style="background:#d4b106">kesejahteraan</mark>
-3. Memperbaiki <mark style="background:#d4b106">ekonomi</mark>
-4. Memperjuangkan <mark style="background:#d4b106">Irian Barat</mark>
-5. Menyiapkan <mark style="background:#d4b106">Pemilu</mark>
-### Kebijakan, Peristiwa
-| <center>Kebijakan, Peristiwa</center> | <center>Waktu, Tempat</center> | <center>Penjelasan</center>                                                                            |
-| ------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------ |
-| Peristiwa 17 Okt                      | 17 Okt 1952                    | Ketegangan TNI AD, parlemen<br>- Gk setuju dgn kebijakan yg dianggap terlalu ikut campur militer<br>-  |
-
-#### Peristiwa 17 Okt 1952
-Ketegangan antara TNI AD, parlemen
-- Tk setuju dgn kebijakan yg dianggap terlalu ikut campur militer
-- 17 Okt 1952 $\to$ demonstran, militer ke Istana Negara serta menuntut pembubaran
-#### Peristiwa Tanjung Morawa (16 Mar 1953)
-- Penggusuran petani dr tanah perkebunan yg dikembalikan ke perusahaan asing
-- Bentrokan, korban jiwa
-### Kejatuhan
-- Penanganan Peristiwa Tanjung Morawa yg buruk
-- Ketegangan pemerintah, parlemen, militer
-## Kabinet Ali Sastroamidjojo I - PNI (30 Juli 1953 - 12 Agu 1955)
-Didukung PNI, NU, etc
-### Proker
-1. Memperjuangkan keamanan, ketertiban
 2. Meningkatkan kesejahteraan
 3. Memperbaiki ekonomi
 4. Memperjuangkan Irian Barat
-5. Meningkatkan kerjasama inter
+5. Menyiapkan <mark style="background:#d4b106">Pemilu</mark>
+### Kebijakan, Peristiwa
+| <center>Kebijakan, Peristiwa</center> | <center>Waktu, Tempat</center> | <center>Penjelasan</center>                                                                                                                                                                                                                                                                                                          |
+| ------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Peristiwa 17 Okt                      | 17 Okt 1952                    | <mark style="background:#d4b106">Ketegangan TNI AD, parlemen</mark><br>- Gk setuju dgn kebijakan yg dianggap terlalu <mark style="background:#d4b106">ikut campur militer</mark><br>- <mark style="background:#d4b106">Demonstran, militer ke Istana Negara</mark> serta menuntut <mark style="background:#d4b106">pembubaran</mark> |
+| Tanjung Morawa                        | 16 Mar 1953, Tanjung Morawa    | - <mark style="background:#d4b106">Penggusuran petani</mark> dr tanah perkebunan yg dikembalikan ke perusahaan asing<br>- <mark style="background:#d4b106">Bentrokan,</mark> korban jiwa                                                                                                                                             |
+### Kejatuhan
+- Penanganan <mark style="background:#d4b106">Peristiwa Tanjung Morawa</mark> yg buruk
+- <mark style="background:#d4b106">Ketegangan pemerintah, parlemen, militer</mark>
+## Kabinet Ali Sastroamidjojo I - PNI (30 Juli 1953 - 12 Agu 1955)
+Didukung PNI, NU, etc
+### Proker
+1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
+2. Meningkatkan kesejahteraan
+3. Memperbaiki ekonomi
+4. Memperjuangkan Irian Barat
+5. Meningkatkan <mark style="background:#d4b106">kerjasama inter</mark>
 ### Kebijakan, Peristiwa
 #### Konferensi Asia-Afrika (KAA)
-18 - 24 Apr 1955 di Bandung
+<mark style="background:#9254de">18 - 24 Apr 1955 di Bandung</mark>
 ##### Tujuan
 1. Mempererat hubungan Asia-Afrika
-2. Menentang kolonialisme, imperialisme
+2. Menentang <mark style="background:#affad1">kolonialisme, imperialisme</mark>
 3. Menjaga perdamaian
 4. Meningkatkan kerjasama
-5. Mengurangi ketegangan akibat Perang Dingin
+5. Mengurangi <mark style="background:#affad1">ketegangan akibat Perang Dingin</mark>
 ##### Negara Penggagas
 1. Indonesia (tuan rumah)
 2. India
@@ -77,20 +70,20 @@ Didukung PNI, NU, etc
 4. Burma (Myanmar)
 5. Ceylon (Sri Lanka)
 ##### Hasil (Dasasila Bandung)
-- Menghormati HAM, kedaulatan
-- Tk mencampuri urusan negara lain
-- Menyelesaikan perselisihan dgn damai
+- Menghormati <mark style="background:#affad1">HAM, kedaulatan</mark>
+- <mark style="background:#affad1">Tk mencampuri urusan</mark> negara lain
+- Menyelesaikan <mark style="background:#affad1">perselisihan dgn damai</mark>
 - Mendorong kerja sama antarnegara
 ##### Dampak
-- Meningkatkan posisi Indonesia di inter
+- Meningkatkan <mark style="background:#affad1">posisi Indonesia</mark> di inter
 - Memperkuat solidaritas Asia-Afrika
-- Inspirasi lahirnya Gerakan Non-Blok
+- Inspirasi lahirnya <mark style="background:#affad1">Gerakan Non-Blok</mark>
 ### Kejatuhan
-- Konflik internal antara partai2 pendukung
-- Persoalan ekonomi, keamanan yg belum selesai
+- <mark style="background:#d4b106">Konflik internal</mark> antara partai2 pendukung
+- <mark style="background:#d4b106">Persoalan ekonomi, keamanan</mark> yg belum selesai
 ## Kabinet Burhanuddin Harahap - Masyumi (12 Agu 1955 - 24 Mar 1956)
 ### Proker
-1. Menyelenggarakan Pemilu
+1. Menyelenggarakan <mark style="background:#d4b106">Pemilu</mark>
 2. Memulihkan kewibawaan pemerintah
 3. Memperbaiki ekonomi
 4. Memperjuangkan Irian Barat

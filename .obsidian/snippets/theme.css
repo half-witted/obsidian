@@ -81,3 +81,10 @@ mark em,
 mark i {
     font-style: italic !important;
 }
+
+/*table text size*/
+.markdown-rendered table,
+.markdown-rendered table th,
+.markdown-rendered table td {
+    font-size: 0.95em !important;
+}
