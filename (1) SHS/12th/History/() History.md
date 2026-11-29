@@ -2,4 +2,3 @@
 - [[(2) Perjuangan Bersenjata]]
 - [[(3) Perjuangan Diplomasi]]
 - [[(4) Demokrasi Liberal]]
-- [[(5) Demokrasi Liberal]]

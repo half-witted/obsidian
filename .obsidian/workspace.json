@@ -8,18 +8,15 @@
         "type": "tabs",
         "children": [
           {
-            "id": "2b9f69f6d8f54fa1",
+            "id": "9a59ff4af82acf75",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "(1) SHS/12th/Adv Math/(1) Vector.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
+                "file": "(1) SHS/12th/English/() Exercises/(1E) Exams.md"
               },
-              "icon": "lucide-file",
-              "title": "(1) Vector"
+              "icon": "excalidraw-icon",
+              "title": "(1E) Exams"
             }
           }
         ]
@@ -172,7 +169,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "(1) SHS/12th/Adv Math/(1) Vector.md",
+                "file": "(1) SHS/12th/English/() Exercises/(1E) Exams.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -214,35 +211,38 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "2b9f69f6d8f54fa1",
+  "active": "9a59ff4af82acf75",
   "lastOpenFiles": [
-    "(1) SHS/12th/Adv Math/(2) Limit (Lanjutan).md",
+    "(1) SHS/12th/English/() Exercises/() Attachments/Latihan Soal 1.pdf",
+    "(1) SHS/12th/English/() Exercises/() Attachments",
+    "(2) TKA/Bahasa Indonesia/() Bahasa Indonesia.md",
+    "(1) SHS/12th/History/() History.md",
+    "(1) SHS/12th/English/() English.md",
+    "(1) SHS/12th/English/() Exercises/(1E) Exams.md",
+    "(1) SHS/12th/English/() Exercises/() Exercises.md",
+    "(2) TKA/Comp Math/() Comp Math.md",
+    "(!) Admin/() Admin.md",
+    "(2) TKA/Adv Math/() Adv Math.md",
+    "(2) TKA/Adv Math/(9) Vector.md",
+    "(1) SHS/12th/Adv Math/(1) Vector.md",
+    "(1) SHS/12th/Bahasa Indonesia/() Exercises/() Exercises.md",
     "(1) SHS/() SHS.md",
+    "(1) SHS/12th/English/() Exercises",
+    "(!) Admin/(1) Abbreviations.md",
+    "(1) SHS/12th/Adv Math/(2) Limit (Lanjutan).md",
     "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
     "(1) SHS/12th/History/(2) Perjuangan Bersenjata.md",
     "(1) SHS/12th/History/(4) Demokrasi Liberal.md",
-    "(!) Admin/(1) Abbreviations.md",
     "(1) SHS/12th/History/(1) Awal Kemerdekaan.md",
-    "(!) Admin/() Admin.md",
     "(!) Admin",
     "(1) SHS/12th/History/(5) Demokrasi Liberal.md",
-    "(1) SHS/12th/History/() History.md",
     "(1) SHS/12th/English/(1) Narrative Text.md",
     "(1) SHS/12th/English/(2) Argumentative Text.md",
-    "(1) SHS/12th/English/() English.md",
     "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
     "(1) SHS/12th/() 12th.md",
     "(1) SHS/12th/Bahasa Indonesia/(1) Fundamental.md",
     "(1) SHS/() Attachments/Pasted image 20261125142233.png",
     "(6) Quick Notes/Another aftermovie.md",
-    "(2) TKA/Comp Math/(6.1) Peluang.md",
-    "(1) SHS/12th/Comp Math/(1) Transformasi.md",
-    "(1) SHS/12th/Geography/(1) Konsep Wilayah dan Tata Ruang.md",
-    "(1) SHS/12th/Geography/() Geography.md",
-    "(1) SHS/12th/Physics/(1.2) Potensial, Energi, dan Kapasitor.md",
-    "(1) SHS/12th/Physics/(1.1) Muatan dan Medan Listrik.md",
-    "(2) TKA/Comp Math/(12) Bangun Datar.md",
-    "(2) TKA/Comp Math/(11) Kekongruenan dan Kesebangunan.md",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105074941.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073429.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073409.png",
@@ -259,8 +259,6 @@
     "(2) TKA/Bahasa Indonesia/() Exercises",
     "(1) SHS/12th/Bahasa Indonesia/() Attachments",
     "(1) SHS/12th/Comp Math/() Attachments",
-    "(4) Tasks/() Attachments/Inti Kalimat.pdf",
-    "(4) Tasks/() Attachments/Argumentative Text.pdf",
     "Untitled.canvas",
     "(2) TKA/Bahasa Indonesia/Untitled.canvas",
     "SHS/11th/Bahasa Indonesia/Untitled.canvas",
