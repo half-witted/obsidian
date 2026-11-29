@@ -13,49 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "(1) SHS/12th/History/(2) Perjuangan Bersenjata.md",
+                "file": "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "(2) Perjuangan Bersenjata"
-            }
-          },
-          {
-            "id": "10853ae7f516633d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "(!) Admin/(1) Abbreviations.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "(1) Abbreviations"
-            }
-          }
-        ]
-      },
-      {
-        "id": "890661f65e672271",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "7bb84f97bf855dcf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "(1) SHS/12th/History/Perjuangan Bersenjata.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Perjuangan Bersenjata"
+              "title": "(3) Perjuangan Diplomasi"
             }
           }
         ]
@@ -120,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -209,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "(1) SHS/12th/History/Perjuangan Bersenjata.md",
+                "file": "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -251,14 +214,13 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "7bb84f97bf855dcf",
+  "active": "d95ad9845db6905a",
   "lastOpenFiles": [
     "(1) SHS/12th/History/(2) Perjuangan Bersenjata.md",
-    "(1) SHS/12th/History/Perjuangan Bersenjata.md",
-    "(!) Admin/(1) Abbreviations.md",
-    "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
-    "(1) SHS/12th/History/(1) Awal Kemerdekaan.md",
     "(1) SHS/12th/History/(4) Demokrasi Liberal.md",
+    "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
+    "(!) Admin/(1) Abbreviations.md",
+    "(1) SHS/12th/History/(1) Awal Kemerdekaan.md",
     "(!) Admin/() Admin.md",
     "(!) Admin",
     "(1) SHS/() SHS.md",
