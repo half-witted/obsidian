@@ -47,11 +47,11 @@
 - <mark style="background:#d4b106">PBB mendesak</mark> Belanda <mark style="background:#d4b106">menghentikan agresi</mark>
 - Perundingan utk mengakhiri konflik, memulihkan pemerintahan Indonesia
 ### Tokoh
-| <center>Tokoh</center> | <center>Peran</center>                                                  |
-| ---------------------- | ----------------------------------------------------------------------- |
-| Mohammad Roem          | Wakil Indonesia                                                         |
-| Herman van Roijen      | Wakil Belanda                                                           |
-| Merle Cochran          | Wakil AS dlm UNCI *(United Nations Commission for Indonesia)*, penengah |
+| <center>Tokoh</center> | <center>Peran</center>      |
+| ---------------------- | --------------------------- |
+| Mohammad Roem          | Wakil Indonesia             |
+| Herman van Roijen      | Wakil Belanda               |
+| Merle Cochran          | Wakil AS dlm UNCI, penengah |
 ### Isi
 #### Pihak RI
 1. Menghentikan <mark style="background:#9254de">perang</mark> gerilya

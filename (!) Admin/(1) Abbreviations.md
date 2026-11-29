@@ -20,5 +20,6 @@ abbr:
   - "KMB: Konferensi Meja Bundar"
   - "NICA: Netherlands Indies Civil Administration"
   - "AFNEI: Allied Forces Netherlands East Indies"
+  - "UNCI: United Nations Commission for Indonesia"
 ---
 
