@@ -13,7 +13,7 @@
 ### Kejatuhan
 - Krg dukungan parlemen $\to$ hubungan politik Masyumi, PNI
 - PNI tk puas trhdp komposisi kabinet, kebijakan
-## Kabinet Sukiman Suwirjo - Masyumi (27 Apr 1951 - 3 Apr 1952)
+## Kabinet Sukiman - Masyumi (27 Apr 1951 - 3 Apr 1952)
 <mark style="background:#40a9ff">Koalisi Masyumi, PNI</mark>
 ### Proker
 1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
@@ -46,7 +46,7 @@
 ### Kejatuhan
 - Penanganan <mark style="background:#d4b106">Peristiwa Tanjung Morawa</mark> yg buruk
 - <mark style="background:#d4b106">Ketegangan pemerintah, parlemen, militer</mark>
-## Kabinet Ali Sastroamidjojo I - PNI (30 Juli 1953 - 12 Agu 1955)
+## Kabinet Ali I - PNI (30 Juli 1953 - 12 Agu 1955)
 <mark style="background:#40a9ff">Didukung PNI, NU, etc</mark>
 ### Proker
 1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
@@ -81,7 +81,7 @@
 ### Kejatuhan
 - <mark style="background:#d4b106">Konflik internal</mark> antara partai2 pendukung
 - <mark style="background:#d4b106">Persoalan ekonomi, keamanan</mark> yg belum selesai
-## Kabinet Burhanuddin Harahap - Masyumi (12 Agu 1955 - 24 Mar 1956)
+## Kabinet Burhanuddin - Masyumi (12 Agu 1955 - 24 Mar 1956)
 ### Proker
 1. Menyelenggarakan <mark style="background:#d4b106">Pemilu</mark>
 2. Memulihkan <mark style="background:#d4b106">kewibawaan pemerintah</mark>
@@ -96,7 +96,7 @@
 ### Kejatuhan
 - Tugas utama <mark style="background:#d4b106">(Pemilu) udh selesai</mark>
 - Pergantian ke pemerintahan berdasarkan hasil Pemilu
-## Kabinet Ali Sastroamidjojo II - PNI (24 Mar 1956 - 9 Apr 1957)
+## Kabinet Ali II - PNI (24 Mar 1956 - 9 Apr 1957)
 ### Proker
 1. Memperjuangkan Irian Barat
 2. Membatalkan <mark style="background:#d4b106">hasil KMB</mark>

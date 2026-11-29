@@ -2,4 +2,4 @@
 - [[(2) Perjuangan Bersenjata]]
 - [[(3) Perjuangan Diplomasi]]
 - [[(4) Demokrasi Liberal]]
-- [[(5) Tujuh Kabinet]]
+- [[(5) Demokrasi Liberal]]
