@@ -35,16 +35,33 @@
 | A.W.S. Mallaby         | <mark style="background:#d4b106">Brigjen Inggris, pemimpin sekutu</mark>                      |
 ## Palagan Ambarawa
 ### Kronologi
-| <center>Latar</center> | <center>Peristiwa</center>                                                                              |
-| ---------------------- | ------------------------------------------------------------------------------------------------------- |
-| 20 Okt 1945            | Sekutu di bawah <mark style="background:#d4b106">Bethell</mark> ke Semarang utk mengurus tawanan perang |
-| 26 Okt 1945            | Sekutu malah mempersenjatai mantan tawanan NICA $\to$ bentrokan                                         |
-| 2 Nov 1945             | Gencatan senjata $\to$ sekutu melanggar                                                                 |
-| 12 Des 1945            | Kolonel Soedirman pake Supit Urang                                                                      |
-| 15 Des 1945            | TKR serentak menyerang $\to$ Sekutu mundur                                                              |
+| <center>Latar</center> | <center>Peristiwa</center>                                                                                                                      |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| 20 Okt 1945            | Sekutu di bawah <mark style="background:#d4b106">Bethell</mark> ke Semarang utk <mark style="background:#d4b106">mengurus tawanan</mark> perang |
+| 26 Okt 1945            | Sekutu malah <mark style="background:#d4b106">mempersenjatai mantan tawanan NICA</mark> $\to$ bentrokan                                         |
+| 2 Nov 1945             | <mark style="background:#d4b106">Gencatan</mark> senjata $\to$ sekutu <mark style="background:#d4b106">melanggar</mark>                         |
+| 12 Des 1945            | Kolonel <mark style="background:#d4b106">Soedirman pake Supit Urang</mark>                                                                      |
+| 15 Des 1945            | TKR serentak menyerang $\to$ <mark style="background:#d4b106">sekutu mundur</mark>                                                              |
 ### Tokoh
-| <center>Tokoh</center> | <center>Peran</center>             |
-| ---------------------- | ---------------------------------- |
-| Jenderal Soedirman     | Pemimpin, menerapkan Supit Urang   |
-| Letkol Isdiman         | Komandan TKR, gugur pd 16 Nov 1945 |
-| Brigjen Bethell        | Pemimpin Inggris                   |
+| <center>Tokoh</center> | <center>Peran</center>                                                     |
+| ---------------------- | -------------------------------------------------------------------------- |
+| Jenderal Soedirman     | <mark style="background:#d4b106">Pemimpin,</mark> menerapkan Supit Urang   |
+| Letkol Isdiman         | <mark style="background:#d4b106">Komandan TKR, gugur pd 16 Nov 1945</mark> |
+| Brigjen Bethell        | <mark style="background:#d4b106">Pemimpin Inggris</mark>                   |
+## Bandung Lautan Api
+### Kronologi
+| <center>Latar</center> | <center>Peristiwa</center>                                                                                                                                                                   |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 12 Okt 1945            | Sekutu ke Bandung utk <mark style="background:#d4b106">melucuti Jepang, membebaskan tawanan</mark>                                                                                           |
+|                        | Sekutu <mark style="background:#d4b106">minta</mark> utk menyerahkan <mark style="background:#d4b106">senjata</mark> $\to$ <mark style="background:#d4b106">sebagian Bandung dikuasai</mark> |
+| 21 Nov 1945            | Sekutu <mark style="background:#d4b106">mengultimatum</mark> utk <mark style="background:#d4b106">meninggalkan Bandung Utara</mark>                                                          |
+| 23 Mar 1946            | Sekutu <mark style="background:#d4b106">mengultimatum kembali</mark>                                                                                                                         |
+| 23 - 24 Mar 1946       | <mark style="background:#d4b106">Bandung dibumihanguskan</mark> agar tk dpt digunakan                                                                                                        |
+### Tokoh
+| <center>Tokoh</center> | <center>Peran</center>                                                                                                           |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| A.H. Nasution          | <mark style="background:#d4b106">Panglima Divisi III TKR</mark> dgn strategi <mark style="background:#d4b106">bumi hangus</mark> |
+| Mohammad Toha          | <mark style="background:#d4b106">Meledakkan gudang amunisi</mark> sekutu di Dayeuhkolot                                          |
+| Brigade MacDonald      | Komandan sekutu yg menuntut rakyat <mark style="background:#d4b106">menyerahkan senjata</mark>                                   |
+| Sutan Sjahrir          | <mark style="background:#d4b106">Perdana Menteri</mark> dlm keputusan politik ttg pengosongan                                    |
+## 
