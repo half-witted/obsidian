@@ -18,7 +18,9 @@ Berusaha selesaikan lwt diplomasi dgn Belanda $\to$ blm berhasil
 ## Kabinet Sukiman Suwirjo - Masyumi (27 Apr 1951 - 3 Apr 1952)
 Koalisi Masyumi, PNI
 ### Proker
-Sama dgn [[#Proker|Kabinet Natsir]], cuma ketambahan $\to$ meningkatkan kesejahteraan
+Sama dgn [[#Proker|Kabinet Natsir]]
+- Ditambahkan: meningkatkan kesejahteraan
+- Dihilangkan: memperkuat persatuan
 ### Kebijakan, Peristiwa
 #### Mutual Security Act (MSA)
 - RI menerima bantuan ekonomi, militer dr AS
@@ -31,11 +33,22 @@ Sama dgn [[#Proker|Kabinet Natsir]], cuma ketambahan $\to$ meningkatkan kesejaht
 - Kritik dr parlemen, terutama dr PNI
 ## Kabinet Wilopo - PNI (3 Apr 1952 - 30 Juli 1953)
 ### Proker
-Sama dgn [[#Proker|Kabinet Suwirjo]]
+Sama dgn [[#Proker|Kabinet Sukiman Suwirjo]]
 ### Kebijakan, Peristiwa
 #### Peristiwa 17 Okt 1952
 Ketegangan antara TNI AD, parlemen
 - Tk setuju dgn kebijakan yg dianggap terlalu ikut campur militer
 - 17 Okt 1952 $\to$ demonstran, militer ke Istana Negara serta menuntut pembubaran
 #### Peristiwa Tanjung Morawa (16 Mar 1953)
-Salah 1 penyebab utama j
+- Penggusuran petani dr tanah perkebunan yg dikembalikan ke perusahaan asing
+- Bentrokan, korban jiwa
+### Kejatuhan (30 Juli 1953)
+- Penanganan Peristiwa Tanjung Morawa yg buruk
+- Ketegangan pemerintah, parlemen, militer
+## Kabinet Ali Sastroamidjojo I - PNI (30 Juli 1953 - 12 Agu 1955)
+Didukung PNI, NU, etc
+### Proker
+Sama dgn [[#Proker|Kabinet Wilopo]]
+- Ditambahkan: meningkatkan kerja sama inter
+- Dihilangkan: menyelenggarakan Pemilu
+### Kebijakan, Peristiwa
