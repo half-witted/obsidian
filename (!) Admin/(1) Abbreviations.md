@@ -1,0 +1,22 @@
+---
+abbr:
+  - "UUDS: Undang-Undang Dasar Sementara"
+  - "DPR: Dewan Perwakilan Rakyat"
+  - "RIS: Republik Indonesia Serikat"
+  - "NKRI: Negara Kesatuan Republik Indonesia"
+  - "PNI: Partai Nasional Indonesia"
+  - "NU: Nahdlatul Ulama"
+  - "PKI: Partai Komunis Indonesia"
+  - "BI: Bank Indonesia"
+  - "AS: Amerika Serikat"
+  - "MSA: Mutual Security Act"
+  - "TNI AD: Tentara Nasional Indonesia Angkatan Darat"
+  - "KAA: Konferensi Asia-Afrika"
+  - "HAM: Hak Asasi Manusia"
+  - "KMB: Konferensi Meja Bundar"
+  - "PRRI: Pemerintahan Revolusioner Republik Indonesia"
+  - "MPRS: Majelis Permusyawaratan Rakyat Sementara"
+  - "DPAS: Dewan Pertimbangan Agung Sementara"
+  - "KMB: Konferensi Meja Bundar"
+---
+

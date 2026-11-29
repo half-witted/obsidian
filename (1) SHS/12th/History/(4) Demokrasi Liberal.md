@@ -32,7 +32,7 @@
 | Masalah Irian Barat                   |                        | Berusaha lwt <mark style="background:#9254de">diplomasi</mark> dgn Belanda $\to$ <mark style="background:#9254de">gagal</mark>                                  |
 #### Kejatuhan
 - <mark style="background:#9254de">Krg dukungan</mark> parlemen $\to$ hubungan politik Masyumi, PNI
-- <mark style="background:#9254de">PNI tk puas</mark> trhdp komposisi kabinet, kebijakan
+- PNI tk puas trhdp komposisi kabinet, kebijakan
 ### Kabinet Sukiman - Masyumi (27 Apr 1951 - 3 Apr 1952)
 <mark style="background:#d4b106">Koalisi Masyumi, PNI</mark>
 #### Proker
