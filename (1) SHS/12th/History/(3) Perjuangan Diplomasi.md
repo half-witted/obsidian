@@ -1,6 +1,6 @@
-## Perjanjian Linggarjati (10-13 Nov 1946)
+## Perjanjian Linggarjati (10 - 13 Nov 1946)
 ### Latar Belakang
-- Belanda tk mengakui Indonesia sepenuhnya
+- Belanda <mark style="background:#d4b106">tk mengakui</mark> Indonesia <mark style="background:#d4b106">sepenuhnya</mark>
 - Indonesia, Belanda ingin menyelesaikan konflik lwt perundingan
 ### Tokoh
 | <center>Tokoh</center> | <center>Peran</center>  |
@@ -19,7 +19,7 @@
 ## Perjanjian Renville (17 Jan 1948)
 ### Latar Belakang
 - <mark style="background:#d4b106">Agresi Militer Belanda I (21 Juli 1947)</mark>
-- PBB membentuk <mark style="background:#d4b106">Komisi Tiga Negara</mark> (KTN) utk <mark style="background:#d4b106">bantu</mark> selesaikan konflik
+- PBB membentuk Komisi Tiga Negara <mark style="background:#d4b106">(KTN)</mark> utk <mark style="background:#d4b106">bantu</mark> selesaikan konflik
 - Bertempat di <mark style="background:#d4b106">kapal USS Renville milik AS</mark>
 ### Tokoh
 | <center>Tokoh</center>       | <center>Peran</center>                |
@@ -39,12 +39,12 @@
 - <mark style="background:#d4b106">Kabinet Amir Sjarifuddin jatuh</mark> karena dianggap merugikan
 - <mark style="background:#d4b106">Divisi Siliwangi hijrah</mark>
 - <mark style="background:#d4b106">Agresi Militer Belanda II (19 Des 1948)</mark>
-## Perjanjian Roem-Royen (17 Mei 1949)
+## Perjanjian Roem-Royen (7 Mei 1949)
 ### Latar Belakang
-- Agresi Militer Belanda II (19 Des 1948)
-- Belanda menduduki Jogja
-- Soekarno, Hatta, etc ditangkap
-- PBB mendesak Belanda menghentikan agresi
+- <mark style="background:#d4b106">Agresi Militer Belanda II (19 Des 1948)</mark>
+- <mark style="background:#d4b106">Belanda menduduki Jogja</mark>
+- <mark style="background:#d4b106">Pemimpin ditangkap</mark>
+- <mark style="background:#d4b106">PBB mendesak</mark> Belanda <mark style="background:#d4b106">menghentikan agresi</mark>
 - Perundingan utk mengakhiri konflik, memulihkan pemerintahan Indonesia
 ### Tokoh
 | <center>Tokoh</center> | <center>Peran</center>                                                  |
@@ -54,14 +54,14 @@
 | Merle Cochran          | Wakil AS dlm UNCI *(United Nations Commission for Indonesia)*, penengah |
 ### Isi
 #### Pihak RI
-1. Menghentikan <mark style="background:#d4b106">perang</mark> gerilya
+1. Menghentikan <mark style="background:#9254de">perang</mark> gerilya
 2. Bekerja sama memulihkan keamanan, ketertiban
-3. Menghadiri <mark style="background:#d4b106">KMB</mark>
+3. Menghadiri <mark style="background:#9254de">KMB</mark>
 #### Pihak Belanda
-1. Menghentikan <mark style="background:#d4b106">operasi</mark> militer
-2. Membebaskan <mark style="background:#d4b106">tahanan</mark> politik
-3. Mengembalikan <mark style="background:#d4b106">pemerintahan Indonesia ke Jogja (6 Juli 1949)</mark>
-4. Menyetujui adanya <mark style="background:#d4b106">KMB</mark>
+1. Menghentikan <mark style="background:#9254de">operasi</mark> militer
+2. Membebaskan <mark style="background:#9254de">tahanan</mark> politik
+3. Mengembalikan <mark style="background:#9254de">pemerintahan Indonesia ke Jogja (6 Juli 1949)</mark>
+4. Menyetujui adanya <mark style="background:#9254de">KMB</mark>
 ## Konferensi Meja Bundar (23 Agu - 2 Nov 1949)
 ### Latar Belakang
 - Indonesia ingin <mark style="background:#d4b106">kedaulatan penuh</mark>

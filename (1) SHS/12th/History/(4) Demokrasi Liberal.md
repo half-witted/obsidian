@@ -31,8 +31,8 @@
 | Mosi Integral Natsir                  | 3 Apr 1950             | - Menyatukan <mark style="background:#9254de">negara2 RIS jd NKRI</mark><br>- Jalan menuju <mark style="background:#9254de">pembubaran RIS (17 Agu 1950)</mark> |
 | Masalah Irian Barat                   |                        | Berusaha lwt <mark style="background:#9254de">diplomasi</mark> dgn Belanda $\to$ <mark style="background:#9254de">gagal</mark>                                  |
 #### Kejatuhan
-- Krg dukungan parlemen $\to$ hubungan politik Masyumi, PNI
-- PNI tk puas trhdp komposisi kabinet, kebijakan
+- <mark style="background:#9254de">Krg dukungan</mark> parlemen $\to$ hubungan politik Masyumi, PNI
+- <mark style="background:#9254de">PNI tk puas</mark> trhdp komposisi kabinet, kebijakan
 ### Kabinet Sukiman - Masyumi (27 Apr 1951 - 3 Apr 1952)
 <mark style="background:#d4b106">Koalisi Masyumi, PNI</mark>
 #### Proker
