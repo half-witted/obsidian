@@ -7,28 +7,35 @@
 5. Menyiapkan Pemilu
 ### Kebijakan, Peristiwa
 #### Mosi Integral Natsir (3 Apr 1950)
-- Menyatukan negara2 RIS kembali ke NKRI
+- Menyatukan negara2 RIS jd NKRI
 - Dpt dukungan berbagai pihak $\to$ proses ke NKRI berlangsung scr konstitusional
-- Salah 1 jalan menuju pembubaran RIS pd 17 Agu 1950
+- Jalan menuju pembubaran RIS pd 17 Agu 1950
 #### Masalah Irian Barat
-- Berusaha menyelesaikan masalah lwt diplomasi dgn Belanda
-- Belanda blm bersedia menyerahkan
-### Kejatuhan
-- Sulit dpt dukungan parlemen $\to$ hubungan politik Masyumi, PNI
-- PNI ngerasa krg terwakili di parlemen, beda pendapat
-- Jatuh pd 21 Mar 1951
+Berusaha selesaikan lwt diplomasi dgn Belanda $\to$ blm berhasil
+### Kejatuhan (21 Mar 1951)
+- Krg dukungan parlemen $\to$ hubungan politik Masyumi, PNI
+- PNI tk puas trhdp komposisi kabinet, kebijakan
 ## Kabinet Sukiman Suwirjo - Masyumi (27 Apr 1951 - 3 Apr 1952)
 Koalisi Masyumi, PNI
 ### Proker
 Sama dgn [[#Proker|Kabinet Natsir]], cuma ketambahan $\to$ meningkatkan kesejahteraan
 ### Kebijakan, Peristiwa
 #### Mutual Security Act (MSA)
-- AS nawarin bantuan ekonomi, militer ke RI $\to$ diterima
-- Kontroversi karena dianggap bertentangan dgn politik luar negeri bebas aktif
+- RI menerima bantuan ekonomi, militer dr AS
+- Kontroversi:
 	- AS blok barat dlm Perang Dingin
 	- RI tk memihak blok, aktif memperjuangkan kedamaian
 	- Dinilai bisa buat RI terlalu dekat dgn Blok Barat
-### Kejatuhan
-- Dianggap melanggar prinsip politik luar negeri bebas aktif
+### Kejatuhan (3 Apr 1952)
+- Dianggap melanggar politik luar negeri bebas aktif
 - Kritik dr parlemen, terutama dr PNI
-- Jatuh pd 3 Apr 1952
+## Kabinet Wilopo - PNI (3 Apr 1952 - 30 Juli 1953)
+### Proker
+Sama dgn [[#Proker|Kabinet Suwirjo]]
+### Kebijakan, Peristiwa
+#### Peristiwa 17 Okt 1952
+Ketegangan antara TNI AD, parlemen
+- Tk setuju dgn kebijakan yg dianggap terlalu ikut campur militer
+- 17 Okt 1952 $\to$ demonstran, militer ke Istana Negara serta menuntut pembubaran
+#### Peristiwa Tanjung Morawa (16 Mar 1953)
+Salah 1 penyebab utama j
