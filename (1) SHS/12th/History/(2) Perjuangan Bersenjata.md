@@ -78,4 +78,4 @@
 | Sri Sultan Hamengkubuwono IX | <mark style="background:#d4b106">Penggagas</mark> serangan               |
 | Jenderal Soedirman           | <mark style="background:#d4b106">Menyetujui, mengarahkan </mark>serangan |
 | Letkol Soeharto              | <mark style="background:#d4b106">Memimpin</mark> pelaksanaan serangan    |
-## Additional Infos
+
