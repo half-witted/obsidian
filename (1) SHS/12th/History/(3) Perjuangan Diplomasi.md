@@ -1,19 +1,19 @@
 ## Perjanjian Linggarjati (15 Nov 1946)
 ### Latar Belakang
-- Belanda tk mengakui RI sepenuhnya
-- RI, Belanda ingin menyelesaikan konflik lwt perundingan
+- Belanda tk mengakui Indonesia sepenuhnya
+- Indonesia, Belanda ingin menyelesaikan konflik lwt perundingan
 ### Tokoh
 | <center>Tokoh</center> | <center>Peran</center>  |
 | ---------------------- | ----------------------- |
-| Sutan Sjahrir          | Wakil RI                |
+| Sutan Sjahrir          | Wakil Indonesia         |
 | Wilm Schermerhorn      | Wakil Belanda           |
 | Lord Killearn          | Wakil Inggris, penengah |
 ### Isi
 1. Belanda mengakui scr de facto wilayah: <mark style="background:#d4b106">Jawa, Madura, Sumatra</mark>
-2. RI, Belanda sepakat membentuk <mark style="background:#d4b106">RIS</mark>
+2. Indonesia, Belanda sepakat membentuk <mark style="background:#d4b106">RIS</mark>
 3. RIS, Belanda akan membentuk <mark style="background:#d4b106">Uni Indonesia-Belanda</mark> yg dipimpin Ratu Belanda
 ### Dampak
-- Wilayah kekuasaan RI terbatas
+- Wilayah kekuasaan Indonesia terbatas
 - Belanda ttp ingin <mark style="background:#d4b106">memperluas kekuasaan</mark>
 - <mark style="background:#d4b106">Agresi Militer Belanda I (21 Juli 1947)</mark>
 ## Perjanjian Renville (17 Jan 1948)
@@ -24,18 +24,18 @@
 ### Tokoh
 | <center>Tokoh</center>       | <center>Peran</center>                 |
 | ---------------------------- | -------------------------------------- |
-| Amir Sjarifuddin             | Wakil RI, memimpin perundingan         |
+| Amir Sjarifuddin             | Wakil Indonesia, memimpin perundingan  |
 | R. Abdulkadir Widjojoatmodjo | Wakil Belanda                          |
 | Frank Graham                 | Wakil US, penengah                     |
 | Richard Kirby                | Wakil Australia dlm KTN, membantu RI   |
 | Paul van Zeeland             | Wakil Belgia dlm KTN, membantu Belanda |
 ### Isi
-1. RI, Belanda menyepakati Van Mook sbg batas wilayah
-2. Wilayah RI hanya yg ada di belakang Van Mook
+1. Indonesia, Belanda dibatasi Van Mook
+2. Wilayah Indonesia hanya yg ada di belakang Van Mook
 3. TNI diusir dr wilayah Belanda
 4. Akan diadakan pembentukan RIS
 ### Dampak
-- Wilayah RI makin sempit
+- Wilayah Indonesia makin sempit
 - Kabinet Amir Sjarifuddin jatuh karena dianggap merugikan
 - Agresi Militer Belanda II (19 Des 1948)
 ## Perjanjian Roem-Royen (17 Mei 1949)
@@ -44,11 +44,11 @@
 - Belanda menduduki Jogja
 - Soekarno, Hatta, etc ditangkap
 - PBB mendesak Belanda menghentikan agresi
-- Perundingan utk mengakhiri konflik, memulihkan pemerintahan RI
+- Perundingan utk mengakhiri konflik, memulihkan pemerintahan Indonesia
 ### Tokoh
 | <center>Tokoh</center> | <center>Peran</center>                                                  |
 | ---------------------- | ----------------------------------------------------------------------- |
-| Mohammad Roem          | Wakil RI                                                                |
+| Mohammad Roem          | Wakil Indonesia                                                         |
 | Herman van Roijen      | Wakil Belanda                                                           |
 | Merle Cochran          | Wakil AS dlm UNCI *(United Nations Commission for Indonesia)*, penengah |
 ### Isi
@@ -59,18 +59,36 @@
 #### Pihak Belanda
 1. Menghentikan operasi militer
 2. Membebaskan tahanan politik
-3. Mengembalikan pemerintahan RI ke Jogja
+3. Mengembalikan pemerintahan Indonesia ke Jogja
 4. Menyetujui adanya KMB
 ## Konferensi Meja Bundar (23 Agu - 2 Nov 1949)
 ### Latar Belakang
-- RI ingin kedaulatan penuh
+- Indonesia ingin kedaulatan penuh
 - Dilaksanakan di Den Haag, Belanda
 ### Tokoh
 | <center>Tokoh</center> | <center>Peran</center>               |
 | ---------------------- | ------------------------------------ |
-| Mohammad Hatta         | Wakil RI                             |
+| Mohammad Hatta         | Wakil Indonesia                      |
 | J.H. van Maarseveen    | Wakil Belanda                        |
 | Sultan Hamid II        | Wakil negara2 bentukan Belanda (BFO) |
 | UNCI                   | Penengah                             |
 ### Hasil
-1. 
+1. Belanda mengakui, menyerahkan kedaulatan ke RIS
+2. Penyerahan kedaulatan plg lambat 30 Des 1949
+3. Indonesia, Belanda membentuk Uni Indonesia-Belanda
+4. Masalah Irian Barat ditunda 1 thn
+5. RIS menanggung sebagian utang Hindia Belanda
+6. RIS berbentuk negara federal
+## Pengakuan Kedaulatan (27 Des 1949)
+### Proses
+- Pd <mark style="background:#d4b106">27 Des 1949,</mark> Belanda resmi menyerahkan <mark style="background:#d4b106">kedaulatan kpd RIS</mark>
+- Dilakukan 2 tempat: <mark style="background:#d4b106">Amsterdam oleh Ratu Juliana kpd Mohammad Hatta, Jakarta</mark>
+### Akibat
+1. Bentuk negara Indonesia berubah jd RIS
+2. Soekarno jd Presiden RIS
+3. Mohammad Hatta jd Wakil Presiden, Perdana Menteri RIS
+4. Irian Barat msh dikuasai Belanda
+### NKRI
+- Bentuk RIS dpt penolakan2 karena dianggap sbg cara Belanda memecah belah
+- Negara2 bagian lalu gabung ke RI
+- Pd 17 Agu 1950, Indonesia jd NKRI
