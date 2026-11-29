@@ -11,10 +11,15 @@
             "id": "ca51fce2bcbf2615",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "(3) Perjuangan Diplomasi"
             }
           }
         ]
@@ -79,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -210,19 +214,19 @@
   },
   "active": "ca51fce2bcbf2615",
   "lastOpenFiles": [
+    "(1) SHS/12th/History/(4) Demokrasi Liberal.md",
+    "(1) SHS/12th/History/(5) Tujuh Kabinet.md",
+    "(1) SHS/() SHS.md",
     "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
     "(1) SHS/12th/History/(2) Perjuangan Bersenjata.md",
-    "(1) SHS/12th/History/(5) Tujuh Kabinet.md",
     "(1) SHS/12th/History/() History.md",
     "(1) SHS/12th/History/Untitled.md",
-    "(1) SHS/12th/History/(4) Demokrasi Liberal.md",
     "(1) SHS/12th/History/(1) Awal Kemerdekaan.md",
     "(1) SHS/12th/English/(1) Narrative Text.md",
     "(1) SHS/12th/English/(2) Argumentative Text.md",
     "(1) SHS/12th/English/() English.md",
     "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
     "(1) SHS/12th/() 12th.md",
-    "(1) SHS/() SHS.md",
     "(1) SHS/12th/Bahasa Indonesia/(1) Fundamental.md",
     "(1) SHS/() Attachments/Pasted image 20261125142233.png",
     "(6) Quick Notes/Another aftermovie.md",

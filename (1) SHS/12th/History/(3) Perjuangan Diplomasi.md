@@ -1,4 +1,4 @@
-## Perjanjian Linggarjati (15 Nov 1946)
+## Perjanjian Linggarjati (10-13 Nov 1946)
 ### Latar Belakang
 - Belanda tk mengakui Indonesia sepenuhnya
 - Indonesia, Belanda ingin menyelesaikan konflik lwt perundingan
@@ -18,25 +18,26 @@
 - <mark style="background:#d4b106">Agresi Militer Belanda I (21 Juli 1947)</mark>
 ## Perjanjian Renville (17 Jan 1948)
 ### Latar Belakang
-- Agresi Militer Belanda I (21 Juli 1947)
-- PBB membentuk Komisi Tiga Negara (KTN) utk bantu selesaikan konflik
-- Bertempat di kapal USS Renville milik AS
+- <mark style="background:#d4b106">Agresi Militer Belanda I (21 Juli 1947)</mark>
+- PBB membentuk <mark style="background:#d4b106">Komisi Tiga Negara</mark> (KTN) utk <mark style="background:#d4b106">bantu</mark> selesaikan konflik
+- Bertempat di <mark style="background:#d4b106">kapal USS Renville milik AS</mark>
 ### Tokoh
-| <center>Tokoh</center>       | <center>Peran</center>                 |
-| ---------------------------- | -------------------------------------- |
-| Amir Sjarifuddin             | Wakil Indonesia, memimpin perundingan  |
-| R. Abdulkadir Widjojoatmodjo | Wakil Belanda                          |
-| Frank Graham                 | Wakil US, penengah                     |
-| Richard Kirby                | Wakil Australia dlm KTN, membantu RI   |
-| Paul van Zeeland             | Wakil Belgia dlm KTN, membantu Belanda |
+| <center>Tokoh</center>       | <center>Peran</center>                |
+| ---------------------------- | ------------------------------------- |
+| Amir Sjarifuddin             | Wakil Indonesia, memimpin perundingan |
+| R. Abdulkadir Widjojoatmodjo | Wakil Belanda                         |
+| Frank Graham                 | Wakil AS, penengah                    |
+| Richard Kirby                | Wakil Australia (KTN), membantu RI    |
+| Paul van Zeeland             | Wakil Belgia (KTN), membantu Belanda  |
 ### Isi
-1. Indonesia, Belanda dibatasi Van Mook
+1. Indonesia, Belanda <mark style="background:#d4b106">dibatasi Van Mook</mark>
 2. Wilayah Indonesia hanya yg ada di belakang Van Mook
-3. TNI diusir dr wilayah Belanda
-4. Akan diadakan pembentukan RIS
+3. <mark style="background:#d4b106">TNI diusir</mark> dr wilayah Belanda
+4. Akan diadakan <mark style="background:#d4b106">pembentukan RIS</mark>
 ### Dampak
 - Wilayah Indonesia makin sempit
-- Kabinet Amir Sjarifuddin jatuh karena dianggap merugikan
+- <mark style="background:#d4b106">Kabinet Amir Sjarifuddin jatuh</mark> karena dianggap merugikan
+- Divisi Siliwangi hijrah
 - Agresi Militer Belanda II (19 Des 1948)
 ## Perjanjian Roem-Royen (17 Mei 1949)
 ### Latar Belakang
