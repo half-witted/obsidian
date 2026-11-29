@@ -1,46 +1,48 @@
 ## Kabinet Natsir - Masyumi (7 Sep 1950 - 21 Mar 1951)
 ### Proker
-1. Memperjuangkan keamanan, ketertiban
-2. Memperkuat persatuan
-3. Memperbaiki ekonomi
-4. Memperjuangkan Irian Barat
-5. Menyiapkan Pemilu
+1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
+2. Memperkuat <mark style="background:#d4b106">persatuan</mark>
+3. Memperbaiki <mark style="background:#d4b106">ekonomi</mark>
+4. Memperjuangkan <mark style="background:#d4b106">Irian Barat</mark>
+5. Menyiapkan <mark style="background:#d4b106">Pemilu</mark>
 ### Kebijakan, Peristiwa
-#### Mosi Integral Natsir (3 Apr 1950)
-- Menyatukan negara2 RIS jd NKRI
-- Dpt dukungan berbagai pihak $\to$ proses ke NKRI berlangsung scr konstitusional
-- Jalan menuju pembubaran RIS pd 17 Agu 1950
-#### Masalah Irian Barat
-Berusaha selesaikan lwt diplomasi dgn Belanda $\to$ blm berhasil
+| <center>Kebijakan, Peristiwa</center> | <center>Waktu, Tempat</center> | <center>Penjelasan</center>                                                                                                                                     |
+| ------------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Mosi Integral Natsir                  | 3 Apr 1950                     | - Menyatukan <mark style="background:#d4b106">negara2 RIS jd NKRI</mark><br>- Jalan menuju <mark style="background:#d4b106">pembubaran RIS (17 Agu 1950)</mark> |
+| Masalah Irian Barat                   |                                | Berusaha lwt <mark style="background:#d4b106">diplomasi</mark> dgn Belanda $\to$ <mark style="background:#d4b106">gagal</mark>                                  |
 ### Kejatuhan
 - Krg dukungan parlemen $\to$ hubungan politik Masyumi, PNI
 - PNI tk puas trhdp komposisi kabinet, kebijakan
 ## Kabinet Sukiman Suwirjo - Masyumi (27 Apr 1951 - 3 Apr 1952)
 Koalisi Masyumi, PNI
 ### Proker
-1. Memperjuangkan keamanan, ketertiban
-2. Meningkatkan kesejahteraan
-3. Memperbaiki ekonomi
-4. Memperjuangkan Irian Barat
-5. Menyiapkan Pemilu
+1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
+2. Meningkatkan <mark style="background:#d4b106">kesejahteraan</mark>
+3. Memperbaiki <mark style="background:#d4b106">ekonomi</mark>
+4. Memperjuangkan <mark style="background:#d4b106">Irian Barat</mark>
+5. Menyiapkan <mark style="background:#d4b106">Pemilu</mark>
 ### Kebijakan, Peristiwa
 #### Mutual Security Act (MSA)
-- RI menerima bantuan ekonomi, militer dr AS
+- RI menerima<mark style="background:#9254de"> bantuan ekonomi, militer dr AS</mark>
 - Kontroversi:
-	- AS blok barat dlm Perang Dingin
-	- RI tk memihak blok, aktif memperjuangkan kedamaian
+	- <mark style="background:#9254de">AS blok barat</mark> dlm Perang Dingin
+	- <mark style="background:#9254de">RI tk memihak blok,</mark> aktif memperjuangkan kedamaian
 	- Dinilai bisa buat RI terlalu dekat dgn Blok Barat
 ### Kejatuhan
-- Dianggap melanggar politik luar negeri bebas aktif
-- Kritik dr parlemen, terutama dr PNI
+- Dianggap <mark style="background:#d4b106">melanggar politik luar negeri bebas aktif</mark>
+- <mark style="background:#d4b106">Kritik</mark> dr parlemen, terutama dr <mark style="background:#d4b106">PNI</mark>
 ## Kabinet Wilopo - PNI (3 Apr 1952 - 30 Juli 1953)
 ### Proker
-1. Memperjuangkan keamanan, ketertiban
-2. Meningkatkan kesejahteraan
-3. Memperbaiki ekonomi
-4. Memperjuangkan Irian Barat
-5. Menyiapkan Pemilu
+1. Memperjuangkan <mark style="background:#d4b106">keamanan, ketertiban</mark>
+2. Meningkatkan <mark style="background:#d4b106">kesejahteraan</mark>
+3. Memperbaiki <mark style="background:#d4b106">ekonomi</mark>
+4. Memperjuangkan <mark style="background:#d4b106">Irian Barat</mark>
+5. Menyiapkan <mark style="background:#d4b106">Pemilu</mark>
 ### Kebijakan, Peristiwa
+| <center>Kebijakan, Peristiwa</center> | <center>Waktu, Tempat</center> | <center>Penjelasan</center>                                                                            |
+| ------------------------------------- | ------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| Peristiwa 17 Okt                      | 17 Okt 1952                    | Ketegangan TNI AD, parlemen<br>- Gk setuju dgn kebijakan yg dianggap terlalu ikut campur militer<br>-  |
+
 #### Peristiwa 17 Okt 1952
 Ketegangan antara TNI AD, parlemen
 - Tk setuju dgn kebijakan yg dianggap terlalu ikut campur militer
@@ -140,4 +142,5 @@ Isi:
 #### Pembentukan Dewan Nasional
 Utk menampung aspirasi, membantu pemerintah
 #### Perjuangan Irian Barat
-#### Nasionalisasi Perusahaan Belanda
+#### Nasionalisasi Perusahaan Belanda (1957)
+Mengambil alih perusahaan2 Belanda
