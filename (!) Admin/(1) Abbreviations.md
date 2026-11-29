@@ -21,5 +21,5 @@ abbr:
   - "NICA: Netherlands Indies Civil Administration"
   - "AFNEI: Allied Forces Netherlands East Indies"
   - "UNCI: United Nations Commission for Indonesia"
+  - "TKR: Tentara Keamanan Rakyat"
 ---
-
