@@ -1,6 +1,6 @@
 ## PPKI
 Semua sidang dilakukan di Gedung <mark style="background:#40a9ff">Chuo Sangi In/Pancasila</mark>
-### Sidang I (18  Agustus 1945)
+### Sidang I (18 Agustus 1945)
 1. Mengesahkan <mark style="background:#d4b106">UUD 1945 sbg dasar negara</mark>
 2. Menetapkan <mark style="background:#d4b106">Soekarno sbg presiden, Hatta sbg wapres (7 Agu 1945)</mark>
 3. Pekerjaan presiden, wapres dibantu [[#^komite|Komite Nasional]]
