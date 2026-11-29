@@ -3,7 +3,7 @@ Semua sidang dilakukan di Gedung <mark style="background:#40a9ff">Chuo Sangi In/
 ### Sidang I (18 Agustus 1945)
 1. Mengesahkan <mark style="background:#d4b106">UUD 1945 sbg dasar negara</mark>
 2. Menetapkan <mark style="background:#d4b106">Soekarno sbg presiden, Hatta sbg wapres (7 Agu 1945)</mark>
-3. Pekerjaan presiden, wapres dibantu [[#^komite|Komite Nasional]]
+3. Pekerjaan presiden, wapres dibantu Komite Nasional
 - 21 anggota + 6
 - Perubahan "Ketuhanan, dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya" jd <mark style="background:#d4b106">"Ketuhanan Yang Maha Esa"</mark>
 ### Sidang II (19 Agustus 1945)
