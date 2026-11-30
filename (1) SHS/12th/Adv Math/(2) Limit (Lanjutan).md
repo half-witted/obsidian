@@ -4,7 +4,7 @@
 | ------------------------------------------ | ------------------------------------------------------------------ |
 | Pembilang $>$ penyebut                     | $\displaystyle \lim_{ x \to \infty } \frac{x^3}{x^2}=\infty$       |
 | Pembilang $=$ penyebut                     | $\displaystyle\lim_{ x \to \infty } \frac{3x^2}{2x^2}=\frac{3}{2}$ |
-| Pembilang $<$ penyebut                     | $\displaystyle \lim_{ x \to \infty } \frac{x^2}{x^3}=DNE$          |
+| Pembilang $<$ penyebut                     | $\displaystyle \lim_{ x \to \infty } \frac{x^2}{x^3}=0$            |
 ### Bentuk Akar
 $\sqrt{ ax^2+bx+c }-\sqrt{ px^2+qx+r }$
 
