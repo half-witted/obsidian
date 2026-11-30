@@ -4,6 +4,27 @@
     "type": "split",
     "children": [
       {
+        "id": "a261e0e5af118f27",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d99f852095ec3360",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "(1) SHS/12th/Adv Math/(1) Vector.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "(1) Vector"
+            }
+          }
+        ]
+      },
+      {
         "id": "f3a499e1fffb2c29",
         "type": "tabs",
         "children": [
@@ -13,13 +34,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "(1) SHS/12th/Adv Math/(2) Limit (Lanjutan).md",
+                "file": "(1) SHS/12th/Adv Math/Vektor.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "(2) Limit (Lanjutan)"
+              "title": "Vektor"
             }
           }
         ]
@@ -84,7 +105,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -216,6 +238,8 @@
   "active": "ef5066067f8716d9",
   "lastOpenFiles": [
     "(1) SHS/12th/Adv Math/(1) Vector.md",
+    "(1) SHS/12th/Adv Math/Vektor.md",
+    "(1) SHS/12th/Adv Math/(2) Limit (Lanjutan).md",
     "(1) SHS/12th/PE/() Exercises/(1E) Exams.md",
     "(1) SHS/12th/PE/() Exercises/() Attachments/KISI KISI PJOK KELAS XII .pdf",
     "(1) SHS/12th/PE/() Exercises/() Attachments",
@@ -249,7 +273,6 @@
     "(1) SHS/12th/English/() English.md",
     "(2) TKA/Comp Math/() Comp Math.md",
     "(2) TKA/Adv Math/() Adv Math.md",
-    "(2) TKA/Adv Math/(9) Vector.md",
     "(1) SHS/() Attachments/Pasted image 20261125142233.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105074941.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073429.png",
