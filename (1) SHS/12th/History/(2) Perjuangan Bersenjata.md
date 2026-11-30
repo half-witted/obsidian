@@ -54,7 +54,7 @@
 | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 12 Okt 1945            | Sekutu ke Bandung utk <mark style="background:#d4b106">melucuti Jepang, membebaskan tawanan</mark>                                                                                           |
 |                        | Sekutu <mark style="background:#d4b106">minta</mark> utk menyerahkan <mark style="background:#d4b106">senjata</mark> $\to$ <mark style="background:#d4b106">sebagian Bandung dikuasai</mark> |
-| 21 Nov 1945            | Sekutu <mark style="background:#d4b106">mengultimatum</mark> utk <mark style="background:#d4b106">meninggalkan Bandung Utara</mark>                                                          |
+| 21 Nov 1945            | Sekutu <mark style="background:#d4b106">mengultimatum</mark> utk <mark style="background:#d4b106">meninggalkan Bandung Selatan</mark>                                                        |
 | 23 Mar 1946            | Sekutu <mark style="background:#d4b106">mengultimatum kembali</mark>                                                                                                                         |
 | 23 - 24 Mar 1946       | <mark style="background:#d4b106">Bandung dibumihanguskan</mark> agar tk dpt digunakan                                                                                                        |
 ### Tokoh
