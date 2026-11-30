@@ -46,4 +46,4 @@ Menghasilkan vektor <mark style="background:#40a9ff">tegak lurus trhdp 2 vektor 
 | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | $A(a_{1},a_{2},a_{3})$ dan $B(b_{1},b_{2},b_{3})$ | $\vec{a}\times \vec{b}=(a_{2}b_{3}-a_{3}b_{2},a_{3}b_{1}-a_{1}b_{3},a_{1}b_{2}-a_{2}b_{1})$                                           |
 | Sifat penting                                     | $\vec{a}\times \vec{b}=-(\vec{b}\times \vec{a})$<br>$\vert \vec{a}\times \vec{b}\vert=\vert \vec{a}\vert\vert \vec{b}\vert\sin\theta$ |
-| 2 vektor sejajar                                  | $\vec{a}\|\vec{n}$                                                                                                                    |
+| 2 vektor sejajar                                  | $\vec{a}\|\vec{b}\to\ \vec{a}\times \vec{b}=0$                                                                                        |
