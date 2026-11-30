@@ -1,2 +1,3 @@
 - [[(1) SHS/12th/Adv Math/() Exercises/() Exercises|() Exercises]]
-- [[(1) Vector]]
+- [[(1) Vektor]]
+- [[(2) Limit (Lanjutan)]]
