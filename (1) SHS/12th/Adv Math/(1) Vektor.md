@@ -7,7 +7,7 @@
 | ------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------- |
 | <center>1</center>  | 2 titik $A(x_{A},y_{A})$ dan $B(x_{B},y_{B})$                           | $\vec{AB}=\begin{bmatrix}x_{B}-x_{A}\\y_{B}-y_{A}\end{bmatrix}$ |
 | <Center>2</center>  | Vektor berlawanan                                                       | $\vec{AB}=-\vec{BA}$                                            |
-| <center>3</center>  | $p$ membagi $AB$<br>- Perbandingan $AP:PB=m:n$<br>- Posisi $A=a$, $B=b$ | $\vec{p}=\frac{n \vec{a}+m \vec{b}}{m+n}$                       |
+| <center>3</center>  | $p$ membagi $AB$<br>- Perbandingan $AP:PB=m:n$<br>- Posisi $A=a$, $B=b$ | $\displaystyle\vec{p}=\frac{n \vec{a}+m \vec{b}}{m+n}$          |
 ### Panjang Vektor (Magnitude)
 | <center>Kondisi</center> | <center>Rumus</center>                    |
 | ------------------------ | ----------------------------------------- |
@@ -21,7 +21,7 @@
 - Jika magnitude $PQ:QR=m:n$, maka panjang $PR=(m+n)$ bagian
 ## Vektor Satuan (Unit)
 Memiliki magnitude 1, menunjukkan arah suatu vektor
-$\hat{v}=\frac{1}{\vert \vec{v}\vert}\vec{v}$
+$\displaystyle \hat{v}=\frac{1}{\vert \vec{v}\vert}\vec{v}$
 ## Dot Product dan Sudut
 | <center>Rumus</center>                           | <center>Perumusan</center>                                        |
 | ------------------------------------------------ | ----------------------------------------------------------------- |
@@ -30,7 +30,20 @@ $\hat{v}=\frac{1}{\vert \vec{v}\vert}\vec{v}$
 | Dot product 2 vektor tegak lurus (perpendicular) | $\vec{a}*\vec{b}=0$                                               |
 Jika dot product <mark style="background:#40a9ff">positif</mark> $\to$ sudut <mark style="background:#40a9ff">lancip,</mark> <mark style="background:#40a9ff">negatif</mark> $\to$ <mark style="background:#40a9ff">tumpul,</mark> <mark style="background:#40a9ff">nol</mark> $\to{90}^{\circ}$
 ## Proyeksi
-|                             | <center>Proyeksi skalar</center>                                                                                                                                            | <center>Vektor satuan (unit)</center>         | <center>Proyeksi vektor</center>                                         |
-| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | ------------------------------------------------------------------------ |
-| **Penjelasan**              | Seberapa panjang                                                                                                                                                            | Arahnya ke mana                               | Seberapa panjang + arahnya ke mana                                       |
-| **Rumus**<br>**(a pada b)** | $comp_{\vec{b}}\vec{a} = \frac{\vec{a} * \vec{b}}{\|\vec{b}\|}$<br>Jika diminta panjang $\to comp_{\vec{b}}\vec{a} = \frac{\vert\vec{a} * \vec{b}\vert}{\vert\vec{b}\vert}$ | $\hat{v}=\frac{1}{\vert \vec{v}\vert}\vec{v}$ | $proj_{\vec{b}}\vec{a} = \frac{\vec{a} * \vec{b}}{\|\vec{b}\|^2}\vec{b}$ |
+|                             | <center>Proyeksi skalar</center>                                                                                                                                                                        | <center>Vektor satuan (unit)</center>                      | <center>Proyeksi vektor</center>                                                       |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| **Penjelasan**              | Seberapa panjang                                                                                                                                                                                        | Arahnya ke mana                                            | Seberapa panjang + arahnya ke mana                                                     |
+| **Rumus**<br>**(a pada b)** | $\displaystyle comp_{\vec{b}}\vec{a} = \frac{\vec{a} * \vec{b}}{\|\vec{b}\|}$<br>Jika diminta panjang $\displaystyle \to comp_{\vec{b}}\vec{a} = \frac{\vert\vec{a} * \vec{b}\vert}{\vert\vec{b}\vert}$ | $\displaystyle\hat{v}=\frac{1}{\vert \vec{v}\vert}\vec{v}$ | $\displaystyle proj_{\vec{b}}\vec{a} = \frac{\vec{a} * \vec{b}}{\|\vec{b}\|^2}\vec{b}$ |
+## Panjang Resultan 2 Vektor
+| <center>Rumus</center> | <center>Perumusan</center>                                                                                                      |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Penjumlahan            | $\vert \vec{a}+\vec{b}\vert=\sqrt{ \vert \vec{a}\vert^2+\vert \vec{b}\vert^2+2\vert \vec{a}\vert\vert \vec{b}\vert\cos\theta }$ |
+| Pengurangan            | $\vert \vec{a}-\vec{b}\vert=\sqrt{ \vert \vec{a}\vert^2+\vert \vec{b}\vert^2-2\vert \vec{a}\vert\vert \vec{b}\vert\cos\theta }$ |
+## Cross Product
+Menghasilkan vektor <mark style="background:#40a9ff">tegak lurus trhdp 2 vektor asal.</mark>
+
+| <center>Rumus</center>                            | <center>Perumusan</center>                                                                                                            |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| $A(a_{1},a_{2},a_{3})$ dan $B(b_{1},b_{2},b_{3})$ | $\vec{a}\times \vec{b}=(a_{2}b_{3}-a_{3}b_{2},a_{3}b_{1}-a_{1}b_{3},a_{1}b_{2}-a_{2}b_{1})$                                           |
+| Sifat penting                                     | $\vec{a}\times \vec{b}=-(\vec{b}\times \vec{a})$<br>$\vert \vec{a}\times \vec{b}\vert=\vert \vec{a}\vert\vert \vec{b}\vert\sin\theta$ |
+| 2 vektor sejajar                                  | $\vec{a}\|\vec{n}$                                                                                                                    |
