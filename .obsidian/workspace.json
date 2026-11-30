@@ -11,10 +11,15 @@
             "id": "ef5066067f8716d9",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "(1) SHS/12th/() 12th.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "() 12th"
             }
           }
         ]
@@ -210,6 +215,17 @@
   },
   "active": "ef5066067f8716d9",
   "lastOpenFiles": [
+    "(1) SHS/() SHS.md",
+    "(1) SHS/12th/PE/Exercises/(1E) Exams.md",
+    "(1) SHS/12th/PE/Exercises/() Attachments/KISI KISI PJOK KELAS XII .pdf",
+    "(1) SHS/12th/PE/Exercises/() Attachments",
+    "(1) SHS/12th/PE/Exercises/() Exercises.md",
+    "(1) SHS/12th/PE/() PE.md",
+    "(1) SHS/12th/PE/(1.md",
+    "(1) SHS/12th/PE/Exercises",
+    "(1) SHS/12th/() 12th.md",
+    "(1) SHS/12th/Untitled.md",
+    "(1) SHS/12th/PE",
     "(1) SHS/12th/History/(2) Perjuangan Bersenjata.md",
     "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
     "(1) SHS/12th/History/(1) Awal Kemerdekaan.md",
@@ -230,16 +246,9 @@
     "(2) TKA/Adv Math/(9) Vector.md",
     "(1) SHS/12th/Adv Math/(1) Vector.md",
     "(1) SHS/12th/Bahasa Indonesia/() Exercises/() Exercises.md",
-    "(1) SHS/() SHS.md",
     "(1) SHS/12th/English/() Exercises",
-    "(1) SHS/12th/Adv Math/(2) Limit (Lanjutan).md",
     "(!) Admin",
-    "(1) SHS/12th/History/(5) Demokrasi Liberal.md",
-    "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
-    "(1) SHS/12th/() 12th.md",
-    "(1) SHS/12th/Bahasa Indonesia/(1) Fundamental.md",
     "(1) SHS/() Attachments/Pasted image 20261125142233.png",
-    "(6) Quick Notes/Another aftermovie.md",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105074941.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073429.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073409.png",
@@ -251,10 +260,6 @@
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105072351.png",
     "(2) TKA/Comp Math/Untitled",
     "(2) TKA/Bahasa Indonesia/() Exercises/() Tryout/() Ruangguru/() Attachments",
-    "(2) TKA/Bahasa Indonesia/() Exercises/() Tryout/() Ruangguru",
-    "(2) TKA/Bahasa Indonesia/() Exercises/() Tryout",
-    "(2) TKA/Bahasa Indonesia/() Exercises",
-    "(1) SHS/12th/Bahasa Indonesia/() Attachments",
     "Untitled.canvas",
     "(2) TKA/Bahasa Indonesia/Untitled.canvas",
     "SHS/11th/Bahasa Indonesia/Untitled.canvas",
