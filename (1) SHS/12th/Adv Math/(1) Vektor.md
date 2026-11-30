@@ -42,8 +42,8 @@ Jika dot product <mark style="background:#40a9ff">positif</mark> $\to$ sudut <ma
 ## Cross Product
 Menghasilkan vektor <mark style="background:#40a9ff">tegak lurus trhdp 2 vektor asal.</mark>
 
-| <center>Rumus</center>                            | <center>Perumusan</center>                                                                                                            |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| $A(a_{1},a_{2},a_{3})$ dan $B(b_{1},b_{2},b_{3})$ | $\vec{a}\times \vec{b}=(a_{2}b_{3}-a_{3}b_{2},a_{3}b_{1}-a_{1}b_{3},a_{1}b_{2}-a_{2}b_{1})$                                           |
-| Sifat penting                                     | $\vec{a}\times \vec{b}=-(\vec{b}\times \vec{a})$<br>$\vert \vec{a}\times \vec{b}\vert=\vert \vec{a}\vert\vert \vec{b}\vert\sin\theta$ |
-| 2 vektor sejajar                                  | $\vec{a}\|\vec{b}\to\ \vec{a}\times \vec{b}=0$                                                                                        |
+| <center>Rumus</center>                            | <center>Perumusan</center>                                                                                                                                                                                                     |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| $A(a_{1},a_{2},a_{3})$ dan $B(b_{1},b_{2},b_{3})$ | ${ \vec a\times\vec b= \begin{vmatrix} i&j&k\\ a_1&a_2&a_3\\ b_1&b_2&b_3 \end{vmatrix} }$<br>Pola tanda $\to +,-,+$<br>$i=$ selain 1st baris, 1st kolom<br>$j=$ selain 1st baris, 2nd kolom<br>$k=$ selain 1st baris 3rd kolom |
+| Sifat penting                                     | $\vec{a}\times \vec{b}=-(\vec{b}\times \vec{a})$<br>$\vert \vec{a}\times \vec{b}\vert=\vert \vec{a}\vert\vert \vec{b}\vert\sin\theta$                                                                                          |
+| 2 vektor sejajar                                  | $\vec{a}\|\vec{b}\to\ \vec{a}\times \vec{b}=0$                                                                                                                                                                                 |
