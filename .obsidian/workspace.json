@@ -11,12 +11,15 @@
             "id": "ef5066067f8716d9",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "(1) SHS/12th/PE/() Exercises/Drawing 2026-11-30 16.39.53.excalidraw.md"
+                "file": "(1) SHS/12th/Adv Math/(1) Vector.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-11-30 16.39.53.excalidraw"
+              "icon": "lucide-file",
+              "title": "(1) Vector"
             }
           }
         ]
@@ -81,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -213,10 +215,10 @@
   },
   "active": "ef5066067f8716d9",
   "lastOpenFiles": [
+    "(1) SHS/12th/PE/() Exercises/(1E) Exams.md",
     "(1) SHS/12th/PE/() Exercises/() Attachments/KISI KISI PJOK KELAS XII .pdf",
     "(1) SHS/12th/PE/() Exercises/() Attachments",
     "(1) SHS/12th/PE/() Exercises/() Exercises.md",
-    "(1) SHS/12th/PE/() Exercises/Drawing 2026-11-30 16.39.53.excalidraw.md",
     "(1) SHS/12th/() 12th.md",
     "(1) SHS/() SHS.md",
     "(1) SHS/12th/PE/() PE.md",
@@ -248,7 +250,6 @@
     "(2) TKA/Adv Math/() Adv Math.md",
     "(2) TKA/Adv Math/(9) Vector.md",
     "(1) SHS/12th/Adv Math/(1) Vector.md",
-    "(1) SHS/12th/English/() Exercises",
     "(1) SHS/() Attachments/Pasted image 20261125142233.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105074941.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073429.png",
