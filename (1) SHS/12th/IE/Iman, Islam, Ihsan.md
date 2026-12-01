@@ -4,3 +4,14 @@
 ## Islam
 - Bentuk <mark style="background:#40a9ff">kepatuhan, ketundukan kpd Allah</mark> dgn menjalan segala <mark style="background:#40a9ff">perintah</mark> serta menjauhi segala <mark style="background:#40a9ff">larangan.</mark>
 - Dilaksanakan di rukun islam.
+## Ihsan
+![[Pasted image 20261201171804.png|463]]
+- Seakan2 melihat Allah dan Allah melihat kita.
+- Mencerminkan iman, islam melalui kesungguhan keimanan, ketaatan.
+### Penerapan
+| <center>Jenis</center> | <center>Penerapan</center>                                           |
+| ---------------------- | -------------------------------------------------------------------- |
+| Kpd Allah              | Beribadah dgn khusyuk                                                |
+| Kpd manusia            | - Membantu orang kesulitan<br>- Menghormati ortu<br>- Berkata baik   |
+| Kpd lingkungan         | - Menjaga kebersihan<br>- Merawat tanaman<br>- Gk merusak lingkungan |
+### Ketauhidan dan Kesalehan Sosial
