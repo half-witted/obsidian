@@ -5,7 +5,7 @@
 | Muwaris                  | Org yg <mark style="background:#40a9ff">meninggal</mark> dan meninggalkan warisan    |
 | Tirkah                   | Seluruh harta warisan                                                                |
 | Ahli waris               |                                                                                      |
-| Hajib                    | <mark style="background:#40a9ff">Penghalang</mark> yg menyebabkan org gk dpt warisan |
+| Hijab                    | <mark style="background:#40a9ff">Penghalang</mark> yg menyebabkan org gk dpt warisan |
 | Mahjub                   | Ahli waris yg <mark style="background:#40a9ff">terhalang</mark>                      |
 ## Kewajiban
 Sebelum pembagian warisan
@@ -25,4 +25,46 @@ Sebelum pembagian warisan
 2. Pembunuh
 3. Murtad/agama lain
 4. Angkat (anak, ortu, saudara)
-## Golongan Ahli Waris
+## Golongan Ahli Waris dan Aturan Hijab
+### Golongan Ahli Waris
+15 laki2 dan 10 perempuan
+#### Ahli Waris Laki-Laki
+1. Anak laki2
+2. Cucu laki2 dari anak laki2
+3. Ayah
+4. Kakek dari ayah
+5. Saudara laki2 sekandung
+6. Saudara laki2 sebapak
+7. Saudara laki2 seibu
+8. Anak laki2 dari saudara laki2 sekandung
+9. Anak laki2 dari saudara laki2 sebapak
+10. Paman sekandung dari ayah
+11. Paman sebapak dari ayah
+12. Anak laki2 dari paman sekandung
+13. Anak laki2 dari paman sebapak
+14. Suami
+15. Laki2 yg memerdekakan budak
+#### Ahli Waris Perempuan
+1. Anak perempuan
+2. Cucu perempuan dari anak laki2
+3. Ibu
+4. Nenek dari ibu
+5. Nenek dari ayah
+6. Saudara perempuan sekandung
+7. Saudara perempuan sebapak
+8. Saudara perempuan seibu
+9. Istri
+10. Perempuan yg memerdekakan budak
+#### Ahli Waris dengan Kondisi
+Bbrp ahli waris ttp dpt warisan.
+
+| <center>Kondisi</center>        | <center>Ahli waris</center>                                                                                    |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| 15 laki2 msh hidup              | 1. Ayah<br>2. Anak laki2<br>3. Suami                                                                           |
+| 10 perempuan msh hidup          | 1. Istri<br>2. Anak perempuan<br>3. Cucu perempuan dari anak laki2<br>4. Saudara perempuan sekandung<br>5. Ibu |
+| Seluruh 25 ahli waris msh hidup | 1. Suami/istri<br>2. Ayah<br>3. Ibu<br>4. Anak laki2<br>5. Anak perempuan                                      |
+### Jenis Hijab
+| <center>Hijab</center> | <center>Contoh</center>                                                                                                                              |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hijab hirman           | - Cucu laki2 terhalang oleh anak laki2<br>- Kakek terhalang oleh ayah<br>- Nenek terhalang oleh ibu<br>- Saudara terhalang oleh ayah atau anak laki2 |
+| Hijab nuqshan          |                                                                                                                                                      |
