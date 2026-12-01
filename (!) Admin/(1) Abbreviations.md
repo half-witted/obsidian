@@ -33,5 +33,4 @@ abbr:
   - "TNI: Tentara Nasional Indonesia"
   - "KAA: Konferensi Asia-Afrika"
   - "KMB: Konferensi Meja Bundar"
-  - "kemusyrikan: Menyekutukan Allah"
 ---

@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "(1) SHS/12th/IE/(3) Munafik dan Keras Hati.md",
+                "file": "(1) SHS/12th/IE/(4) Mawaris (Kewarisan).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "(3) Munafik dan Keras Hati"
+              "title": "(4) Mawaris (Kewarisan)"
             }
           }
         ]
@@ -84,7 +84,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -215,14 +216,15 @@
   },
   "active": "ddc05519f3398fa5",
   "lastOpenFiles": [
-    "(1) SHS/12th/IE/(4) Warisan.md",
-    "(!) Admin/(1) Abbreviations.md",
+    "(1) SHS/12th/IE/() IE.md",
+    "(1) SHS/12th/IE/(4) Mawaris (Kewarisan).md",
     "(1) SHS/12th/IE/(3) Munafik dan Keras Hati.md",
+    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201181946.png",
+    "(!) Admin/(1) Abbreviations.md",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201180503.png",
     "(1) SHS/12th/IE/(1) Sabar.md",
     "(1) SHS/12th/IE/(2) Iman, Islam, Ihsan.md",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201180149.png",
-    "(1) SHS/12th/IE/() IE.md",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201175003.png",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201174058.png",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201173953.png",
@@ -230,7 +232,6 @@
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201162739.png",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201164011.png",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201172112.png",
-    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201162715.png",
     "(1) SHS/12th/IE/() Attachments",
     "(1) SHS/() SHS.md",
     "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
@@ -259,7 +260,6 @@
     "(1) SHS/12th/History/(4) Demokrasi Liberal.md",
     "(1) SHS/12th/English/(2) Argumentative Text.md",
     "(1) SHS/12th/English/(1) Narrative Text.md",
-    "(1) SHS/12th/English/() Exercises/() Exercises.md",
     "(1) SHS/12th/English/() Exercises/() Attachments/Latihan Soal 1.pdf",
     "Untitled.canvas",
     "(2) TKA/Bahasa Indonesia/Untitled.canvas",
