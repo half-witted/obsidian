@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "39835ee87750d5e8",
+        "id": "0496ac904309cd82",
         "type": "tabs",
         "children": [
           {
-            "id": "e488b94898953593",
+            "id": "10ddb25106ab37ec",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -208,10 +208,11 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "e488b94898953593",
+  "active": "10ddb25106ab37ec",
   "lastOpenFiles": [
-    "(1) SHS/12th/Adv Math/(1) Vektor.md",
     "(1) SHS/12th/Adv Math/(2) Limit (Lanjutan).md",
+    "(1) SHS/() SHS.md",
+    "(1) SHS/12th/Adv Math/(1) Vektor.md",
     "(1) SHS/12th/Adv Math/() Adv Math.md",
     "(1) SHS/12th/PE/() Exercises/(1E) Exams.md",
     "(2) TKA/Comp Math/(10) Trigonometri.md",
@@ -220,7 +221,6 @@
     "(1) SHS/12th/PE/() Exercises/() Attachments/KISI KISI PJOK KELAS XII .pdf",
     "(1) SHS/12th/PE/() Exercises/() Attachments",
     "(1) SHS/12th/() 12th.md",
-    "(1) SHS/() SHS.md",
     "(1) SHS/12th/PE/() Exercises",
     "(1) SHS/12th/PE",
     "(1) SHS/12th/PE/Exercises/(1E) Exams.md",
