@@ -5,7 +5,7 @@
 | Muwaris                  | Org yg <mark style="background:#40a9ff">meninggal</mark> dan meninggalkan warisan    |
 | Tirkah                   | Seluruh harta warisan                                                                |
 | Ahli waris               |                                                                                      |
-| Hijab                    | <mark style="background:#40a9ff">Penghalang</mark> yg menyebabkan org gk dpt warisan |
+| Hajib                    | <mark style="background:#40a9ff">Penghalang</mark> yg menyebabkan org gk dpt warisan |
 | Mahjub                   | Ahli waris yg <mark style="background:#40a9ff">terhalang</mark>                      |
 ## Kewajiban
 Sebelum pembagian warisan
@@ -25,3 +25,4 @@ Sebelum pembagian warisan
 2. Pembunuh
 3. Murtad/agama lain
 4. Angkat (anak, ortu, saudara)
+## Golongan Ahli Waris
