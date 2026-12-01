@@ -20,4 +20,8 @@ Sebelum pembagian warisan
 2. Perkawinan sah
 3. Wala': memerdekakan budak
 4. Sesama muslim (jika gk ada ahli waris samsek, diserahkan ke Baitul Mal)
-### 
+### Tidak Berhak
+1. Hamba sahaya (budak): gk cakap punya harta
+2. Pembunuh
+3. Murtad/agama lain
+4. Angkat (anak, ortu, saudara)
