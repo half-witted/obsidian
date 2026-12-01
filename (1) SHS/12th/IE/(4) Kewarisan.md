@@ -11,20 +11,20 @@
 | Zawil furud              | Ahli waris yg dpt bagian tertentu                                                    |
 | Ashabah                  | Ahli waris yg dpt sisa dari zawil furud                                              |
 ## Kewajiban
-Sebelum pembagian warisan
-1. Biaya pewaris saat sakit (rumah sakit, etc)
-2. Biaya jenazah (pemakaman, etc)
-3. Melunasi utang, nazar, sewa
-4. Hak yg melekat pd harta (zakat blm dibayar)
-5. Pelaksanaan wasiat (jika ada) maks $\frac{1}{3}$ harta bersih
+<mark style="background:#40a9ff">Sebelum</mark> pembagian warisan
+1. Biaya <mark style="background:#40a9ff">pewaris</mark> saat <mark style="background:#40a9ff">sakit</mark> (rumah sakit, etc)
+2. Biaya <mark style="background:#40a9ff">jenazah</mark> (pemakaman, etc)
+3. Melunasi <mark style="background:#40a9ff">utang, nazar, sewa</mark>
+4. Hak yg <mark style="background:#40a9ff">melekat</mark> pd harta (zakat blm dibayar)
+5. Pelaksanaan <mark style="background:#40a9ff">wasiat</mark> (jika ada) maks $\frac{1}{3}$ harta bersih
 ## Sebab
 ### Berhak
-1. Nasab (keturunan)
-2. Perkawinan sah
-3. Wala': memerdekakan budak
-4. Sesama muslim (jika gk ada ahli waris samsek, diserahkan ke Baitul Mal)
+1. <mark style="background:#d4b106">Nasab</mark> (keturunan)
+2. <mark style="background:#d4b106">Perkawinan</mark> sah
+3. Wala': memerdekakan <mark style="background:#d4b106">budak</mark>
+4. <mark style="background:#d4b106">Sesama muslim</mark> (jika gk ada ahli waris <mark style="background:#d4b106">samsek,</mark> diserahkan ke Baitul Mal)
 ### Tidak Berhak
-1. Hamba sahaya (budak): gk cakap punya harta
+1. Hamba <mark style="background:#d4b106">sahaya</mark> (budak): gk cakap punya harta
 2. Pembunuh
 3. Murtad/agama lain
 4. Angkat (anak, ortu, saudara)
@@ -78,4 +78,17 @@ Bbrp ahli waris ttp dpt warisan.
 | $\displaystyle \frac{1}{4}$ | 1. Suami jika pewaris punya anak<br>2. Istri jika pewaris gk punya anak                                                                                                                                            |
 | $\displaystyle \frac{1}{8}$ | Istri jika pewaris punya anak/cucu (dari anak laki2)                                                                                                                                                               |
 | $\displaystyle \frac{2}{3}$ | 1. $>1$ anak perempuan (tanpa anak laki2)<br>2. $>1$ cucu perempuan<br>3. $>1$ saudara perempuan sekandung/sebapak                                                                                                 |
-| $\displaystyle \frac{1}{3}$ | 1. Ibu jika pewaris gk punya anak                                                                                                                                                                                  |
+| $\displaystyle \frac{1}{3}$ | 1. Ibu jika pewaris gk punya anak dan gk punya $>1$ saudara<br>2. $>1$ saudara seibu                                                                                                                               |
+| $\displaystyle \frac{1}{6}$ | 1. Ibu jika pewaris punya anak/cucu<br>2. Ayah jika pewaris punya anak/cucu<br>3. Nenek jika ibu gk ada<br>4. Saudara seibu tunggal                                                                                |
+### Ashabah
+| <center>Jenis</center> | <center>Penjelasan</center>                  | <center>Contoh</center>                      |
+| ---------------------- | -------------------------------------------- | -------------------------------------------- |
+| Ashabah binafsihi      | Karena diri sendiri                          | Yang ada di [[#Golongan Ahli Waris\|sini]]   |
+| Ashabah bighairihi     | Karena bersama ahli waris lain               | Anak perempuan jika bersama anak laki2 (2:1) |
+| Ashabah maal ghair     | Karena bersama ahli waris perempuan tertentu | Saudara perempuan bersama anak perempuan     |
+## Hikmah
+1. Menghindari sifat <mark style="background:#40a9ff">serakah</mark>
+2. Menjalin <mark style="background:#40a9ff">persaudaraan</mark> keluarga
+3. Menjauhkan <mark style="background:#40a9ff">fitnah, kecurigaan, konflik</mark>
+4. Menjaga <mark style="background:#40a9ff">kemaslahatan</mark>
+5. Menunjukkan <mark style="background:#40a9ff">ketaatan</mark>

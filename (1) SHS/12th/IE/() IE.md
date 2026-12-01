@@ -1,4 +1,5 @@
 - [[(1) Sabar]]
 - [[(2) Iman, Islam, Ihsan]]
 - [[(3) Munafik dan Keras Hati]]
-- [[(4) Mawaris (Kewarisan)]]
+- [[(4) Kewarisan]]
+- [[(5) Peradaban Islam]]

@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "(1) SHS/12th/IE/(4) Mawaris (Kewarisan).md",
+                "file": "(1) SHS/12th/IE/(5) Peradaban Islam.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "(4) Mawaris (Kewarisan)"
+              "title": "(5) Peradaban Islam"
             }
           }
         ]
@@ -84,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -173,6 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "(1) SHS/12th/IE/(5) Peradaban Islam.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -216,10 +216,11 @@
   },
   "active": "acedd289e2311899",
   "lastOpenFiles": [
-    "(1) SHS/12th/IE/(4) Mawaris (Kewarisan).md",
+    "(1) SHS/12th/IE/() IE.md",
+    "(1) SHS/12th/IE/(5) Peradaban Islam.md",
+    "(1) SHS/12th/IE/(4) Kewarisan.md",
     "(1) SHS/12th/IE/(3) Munafik dan Keras Hati.md",
     "(1) SHS/12th/IE/(1) Sabar.md",
-    "(1) SHS/12th/IE/() IE.md",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201181946.png",
     "(!) Admin/(1) Abbreviations.md",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201180503.png",
