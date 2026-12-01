@@ -1,3 +1,4 @@
 - [[(1) Sabar]]
 - [[(2) Iman, Islam, Ihsan]]
+- [[(3) Munafik dan Keras Hati]]
 - [[(4) Warisan]]

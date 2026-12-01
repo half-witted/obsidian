@@ -4,7 +4,7 @@
 - Sabar: menahan diri
 - Tawakal: berserah diri stlh melakukan usaha scr maksimal
 ## Dalil
-![[Pasted image 20261201175003.png|Al Baqarah 155-156]]
+![[Pasted image 20261201175003.png|Al Baqarah: 155-156]]
 
 | <center>Ujian</center>     | <center>Penjelasan</center>           |
 | -------------------------- | ------------------------------------- |
