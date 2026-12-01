@@ -21,9 +21,16 @@ Berkembang pesat di Indonesia, Malaysia, Brunei Darussalam, Pakistan, Bangladesh
 	4. Kerajaan Taglak (Tughlaq)
 ## Benua Eropa
 ### Periode
-| <center>No</center> | <center>Periode</center> | <center>Penjelasan</center>                                                                                                                                                                        |
-| ------------------- | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <center>1</center>  | Andalusia (Spanyol)      | - Islam berkembang selama $\pm\space 8$ abad<br>- Cordoba jd pusat perkembangan IP, kebudayaan Islam<br>- Berakhir pd 1492 M melalui Reconquista (khalifah terakhir Bani Umayyah II: Abu Abdillah) |
-| <center>2</center>  |                          |                                                                                                                                                                                                    |
-| <center>3</center>  |                          |                                                                                                                                                                                                    |
-| <center>4</center>  |                          |                                                                                                                                                                                                    |
+| <center>No</center> | <center>Periode</center>                | <center>Penjelasan</center>                                                                                                                                                                                                                                                                                                                                        |
+| ------------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| <center>1</center>  | Andalusia (Spanyol)                     | - Islam berkembang selama $\pm\space 8$ abad<br>- <mark style="background:#d4b106">Cordoba</mark> jd <mark style="background:#d4b106">pusat</mark> perkembangan IP, kebudayaan Islam<br>- Berakhir pd <mark style="background:#d4b106">1492 M melalui Reconquista</mark> (khalifah terakhir Bani Umayyah II: <mark style="background:#d4b106">Abu Abdillah</mark>) |
+| <center>2</center>  | Penyebaran bangsa Mongol (abad ke-13)   | Penduduk muslim suku Tartar di sekitar Sungai Volga, Kaukasus, Krimea $\to$ menyebar ke Rusia, Polandia, Finlandia, Ukraina, wilayah Eropa lain                                                                                                                                                                                                                    |
+| <center>3</center>  | Ekspansi Turki Utsmani (abad ke-14, 15) | - Turki Utsmani ekspansi ke Yugoslavia, Rumania, Yunani, Bosnia, <mark style="background:#d4b106">Albania (Balkan)</mark>                                                                                                                                                                                                                                          |
+| <center>4</center>  | Imigran muslim PD II                    | Masuk ke negara2 industri Eropa spt Prancis, Jerman, Inggris, Belanda, Belgia                                                                                                                                                                                                                                                                                      |
+### Prancis
+Muslim mencapai kurleb 7% dr wilayah spt Aljazair, Maroko, Tunisia, Afrika, TimTeng, etc
+#### Bukti Islam
+1. Organisasi Islam: $\pm 1300$ organisasi pd 1992 yg dikoordinasi oleh FNMF, UDIF, CORIF
+2. Banyak didirikan masjid, pemukiman muslim, sekolah islam
+3. Semakin banyak wanita berhijab
+4. S

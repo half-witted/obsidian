@@ -34,4 +34,8 @@ abbr:
   - "KAA: Konferensi Asia-Afrika"
   - "KMB: Konferensi Meja Bundar"
   - "IP: Ilmu Pengetahuan"
+  - "PD: Perang Dunia"
+  - "FNMF: Fédération Nationale des Musulmans de France"
+  - "UDIF: Union des Organisations Islamiques de France"
+  - "CORIF: Conseil de Réflexion sur l'Islam en France"
 ---
