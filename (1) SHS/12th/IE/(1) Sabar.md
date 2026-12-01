@@ -6,13 +6,13 @@
 ## Dalil
 ![[Pasted image 20261201175003.png|Al Baqarah: 155-156]]
 
-| <center>Ujian</center>     | <center>Penjelasan</center>           |
-| -------------------------- | ------------------------------------- |
-| Al khauf (ketakutan)       | Rasa takut trhdp sesuatu yg mengancam |
-| Al ju (kelaparan)          | Kekurangan makanan                    |
-| Naqsun minal-amwal (harta) | Kehilangan harta benda                |
-| Al anfus (jiwa)            | Kehilangan org yg dicintai            |
-| Ats tsamarat (buah-buahan) | Gagal panen                           |
+| <center>Ujian</center>                                             | <center>Penjelasan</center>           |
+| ------------------------------------------------------------------ | ------------------------------------- |
+| <mark style="background:#40a9ff">Al khauf</mark> (ketakutan)       | Rasa takut trhdp sesuatu yg mengancam |
+| <mark style="background:#40a9ff">Al ju</mark> (kelaparan)          | Kekurangan makanan                    |
+| <mark style="background:#40a9ff">Naqsun minal-amwal</mark> (harta) | Kehilangan harta benda                |
+| <mark style="background:#40a9ff">Al anfus</mark> (jiwa)            | Kehilangan org yg dicintai            |
+| <mark style="background:#40a9ff">Ats tsamarat</mark> (buah-buahan) | Gagal panen                           |
 - Sikap org ketika dpt musibah:
 	- Bersabar, gk putus asa
 	- Ttp berprasangka baik kpd Allah
@@ -27,11 +27,11 @@
 	- <mark style="background:#d4b106">Kehidupan</mark> manusia akan <mark style="background:#d4b106">kembali kpd Allah</mark>
 	- Musibah harus diterima dgn <mark style="background:#d4b106">sabar, ikhlas</mark>
 ## Kesabaran
-| <center>Jenis</center>         | <center>Penjelasan</center>                                |
-| ------------------------------ | ---------------------------------------------------------- |
-| Sabar dlm ketaatan             | Agar ttp menjalani perintah Allah                          |
-| Sabar dlm menjauhi kemaksiatan | Agar gk berbuat maksiat                                    |
-| Sabar dlm menerima takdir      | Menerima ketentuan Allah dgn ikhlas tanpa tinggalkan usaha |
+| <center>Jenis</center>                                                 | <center>Penjelasan</center>                                |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Sabar dlm <mark style="background:#40a9ff">ketaatan</mark>             | Agar ttp menjalani perintah Allah                          |
+| Sabar dlm menjauhi <mark style="background:#40a9ff">kemaksiatan</mark> | Agar gk berbuat maksiat                                    |
+| Sabar dlm menerima <mark style="background:#40a9ff">takdir</mark>      | Menerima ketentuan Allah dgn ikhlas tanpa tinggalkan usaha |
 ## Hikmah
 - Meningkatkan keimanan, ketakwaan
 - Melatih kesabaran, ketabahan
