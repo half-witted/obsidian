@@ -35,3 +35,8 @@ Muslim mencapai kurleb 7% dr wilayah spt Aljazair, Maroko, Tunisia, Afrika, TimT
 3. Wanita berhijab
 4. Toko halal
 5. Pameran buku2 Islam
+## Benua Amerika
+- Mulai masuk sekitar 1875 M
+- Dari Suriah, Lebanon, Y
+### Amerika Serikat
+
