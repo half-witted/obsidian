@@ -3,9 +3,8 @@
 - Ujian: cobaan utk menguji kualitas manusia
 - Sabar: menahan diri
 - Tawakal: berserah diri stlh melakukan usaha scr maksimal
-## Al Baqarah 155-156
-| ![[Pasted image 20261201162717.png\|483]] | ![[Pasted image 20261201162739.png\|524]] |
-| ----------------------------------------- | ----------------------------------------- |
+## Dalil
+![[Pasted image 20261201175003.png|Al Baqarah 155-156]]
 
 | <center>Ujian</center>     | <center>Penjelasan</center>           |
 | -------------------------- | ------------------------------------- |
