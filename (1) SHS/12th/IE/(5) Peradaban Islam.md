@@ -37,6 +37,16 @@ Muslim mencapai kurleb 7% dr wilayah spt Aljazair, Maroko, Tunisia, Afrika, TimT
 5. Pameran buku2 Islam
 ## Benua Amerika
 - Mulai masuk sekitar 1875 M
-- Dari Suriah, Lebanon, Y
+- Dari Suriah, Lebanon, Yordania, Mesir, Indonesia
 ### Amerika Serikat
-
+Terdapat bbrp organisasi: NOI, IMS/FIA, MSA, etc
+#### Tokoh-Tokoh
+| <center>Tokoh</center>                                              | <center>Peran atau bidang</center>                                                                                                                                                                    |
+| ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Wallace Fard Muhammad (1930-1934)                                   | - Pendiri NOI di Detroit<br>- Mengajarkan kebangkitan, kemandirian *nigger*                                                                                                                           |
+| <mark style="background:#9254de">Elijah Muhammad (1934-1975)</mark> | - Penerus Wallace Fard Muhammad<br>- Mengembangkan NOI lwt pembangunan sekolah, tempat ibadah, usaha ekonomi<br>- Membuka markas besar di Chicago<br>- Muhammad Ali, Malcolm X masuk Islam di masanya |
+| Warith Deen Muhammad                                                | - Putra, penerus Elijah Muhammad<br>- Mengubah arah NOI ke Sunni, lbh terbuka trhdp persatuan umat Islam                                                                                              |
+## Benua Afrika
+- Perkembangan di Mesir dimulau pd masa Umar
+- Setelah Mesir dibebaskan, Islam berkembang ke Afrika Utara
+- 
