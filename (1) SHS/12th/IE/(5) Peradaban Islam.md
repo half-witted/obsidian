@@ -4,7 +4,7 @@ Berkembang pesat di Indonesia, Malaysia, Brunei Darussalam, Pakistan, Bangladesh
 - Republik Islam Pakistan dgn ibukota Islamabad (97% muslim)
 - Berperan penting dlm perkembangan ilmu pengetahuan, filsafat, pemikiran islam.
 #### Tokoh-Tokoh
-| <center>Tokoh</center>            | <center>Peran atau bidang</center>                                                                               |
+| <center>Tokoh</center>            | <center>Peran</center>                                                                                           |
 | --------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | Muhammad Iqbal (1873 - 1938)      | Penyair, filsuf, pembaharu pemikiran Islam                                                                       |
 | Abu A'la al-Maududi (1903 - 1979) | Tokoh pemikir Islam ortodoks/tradisional                                                                         |
@@ -41,7 +41,7 @@ Muslim mencapai kurleb 7% dr wilayah spt Aljazair, Maroko, Tunisia, Afrika, TimT
 ### Amerika Serikat
 Terdapat bbrp organisasi: NOI, IMS/FIA, MSA, etc
 #### Tokoh-Tokoh
-| <center>Tokoh</center>                                              | <center>Peran atau bidang</center>                                                                                                                                                                    |
+| <center>Tokoh</center>                                              | <center>Peran</center>                                                                                                                                                                                |
 | ------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Wallace Fard Muhammad (1930-1934)                                   | - Pendiri NOI di Detroit<br>- Mengajarkan kebangkitan, kemandirian *nigger*                                                                                                                           |
 | <mark style="background:#9254de">Elijah Muhammad (1934-1975)</mark> | - Penerus Wallace Fard Muhammad<br>- Mengembangkan NOI lwt pembangunan sekolah, tempat ibadah, usaha ekonomi<br>- Membuka markas besar di Chicago<br>- Muhammad Ali, Malcolm X masuk Islam di masanya |
@@ -49,4 +49,13 @@ Terdapat bbrp organisasi: NOI, IMS/FIA, MSA, etc
 ## Benua Afrika
 - Perkembangan di Mesir dimulau pd masa Umar
 - Setelah Mesir dibebaskan, Islam berkembang ke Afrika Utara
-- 
+- Negara: Mesir, Libya, Tunisia, Libya, Tunisia, etc
+### Tokoh-Tokoh
+| <center>Tokoh</center> | <center>Peran</center>                        |
+| ---------------------- | --------------------------------------------- |
+| Umar bin Khattab       | Khalifah pd masa ekspedisi pembebasan Mesir   |
+| Amr bin Ash            | Panglima pemimpin ekspedisi pembebasan Mesir  |
+| Muqauqis               | Gubernur Mesir yg diangkat oleh Kaisar Romawi |
+## Benua Australia dan Pasifik
+- Dibawa oleh imigran Muslim dr Turki, Mesir, TimTeng, Balkan, Pakista, India, Indonesia
+- Pd 1976, dibentuk AFIC yg mengoordinasikan kegiatan dakwah di Australia

@@ -39,4 +39,5 @@ abbr:
   - "UDIF: Union des Organisations Islamiques de France"
   - "CORIF: Conseil de Réflexion sur l'Islam en France"
   - "NOI: Nation of Islam"
+  - "AFIC: Australian Federation of Islamic Council"
 ---
