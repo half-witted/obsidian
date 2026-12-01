@@ -11,8 +11,6 @@
 | Ummu Salamah (HR. Muslim: 918)              | Kena <mark style="background:#d4b106">musibah lalu doa</mark> $\to$ dpt <mark style="background:#d4b106">pahala, pengganti</mark>                                               |
 | Fatimah binti Husain (HR. Ahmad: 1/20)      | <mark style="background:#d4b106">Mengingat</mark> musibah lalu baca <mark style="background:#d4b106">istirja</mark> $\to$ dpt <mark style="background:#d4b106">pahala</mark>    |
 | Abu Sinan (HR. Ahmad, Tirmidzi, Ibnu Majah) | <mark style="background:#d4b106">Kehilangan anak</mark> harus <mark style="background:#d4b106">sabar, menerima</mark> $\to$ <mark style="background:#d4b106">rumah surga</mark> |
-|                                             |                                                                                                                                                                                 |
-
 ## Hakikat
 ### Pengertian
 - Menahan diri dlm melakukan, meninggalkan sesuatu demi <mark style="background:#d4b106">ridha Allah</mark>
