@@ -7,6 +7,9 @@
 | Ahli waris               |                                                                                      |
 | Hijab                    | <mark style="background:#40a9ff">Penghalang</mark> yg menyebabkan org gk dpt warisan |
 | Mahjub                   | Ahli waris yg <mark style="background:#40a9ff">terhalang</mark>                      |
+| Hajib                    | Ahli waris yg <mark style="background:#40a9ff">menghalang</mark>                     |
+| Zawil furud              | Ahli waris yg dpt bagian tertentu                                                    |
+| Ashabah                  | Ahli waris yg dpt sisa dari zawil furud                                              |
 ## Kewajiban
 Sebelum pembagian warisan
 1. Biaya pewaris saat sakit (rumah sakit, etc)
@@ -64,7 +67,15 @@ Bbrp ahli waris ttp dpt warisan.
 | 10 perempuan msh hidup          | 1. Istri<br>2. Anak perempuan<br>3. Cucu perempuan dari anak laki2<br>4. Saudara perempuan sekandung<br>5. Ibu |
 | Seluruh 25 ahli waris msh hidup | 1. Suami/istri<br>2. Ayah<br>3. Ibu<br>4. Anak laki2<br>5. Anak perempuan                                      |
 ### Jenis Hijab
-| <center>Hijab</center> | <center>Contoh</center>                                                                                                                              |
-| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Hijab hirman           | - Cucu laki2 terhalang oleh anak laki2<br>- Kakek terhalang oleh ayah<br>- Nenek terhalang oleh ibu<br>- Saudara terhalang oleh ayah atau anak laki2 |
-| Hijab nuqshan          |                                                                                                                                                      |
+| <center>Hijab</center>   | <center>Contoh</center>                                                                                                                                                                                                                                                                                                            |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hijab hirman (mutlak)    | - Cucu laki2 terhalang oleh anak laki2<br>- Kakek terhalang oleh ayah<br>- Nenek terhalang oleh ibu<br>- Saudara terhalang oleh ayah atau anak laki2                                                                                                                                                                               |
+| Hijab nuqshan (sebagian) | - Suami: dari $\displaystyle\frac{1}{2}$ jadi $\displaystyle\frac{1}{4}$ karena pewaris punya anak<br>- Istri: dari $\displaystyle \frac{1}{4}$ jadi $\displaystyle \frac{1}{8}$ karena pewaris punya anak<br>- Ibu: dari $\displaystyle \frac{1}{3}$ jadi $\displaystyle \frac{1}{6}$ karena pewaris punya anak atau $>1$ saudara |
+## Bagian Ahli Waris (Furudul Muqadarah)
+| <center>Bagian</center>     | <center>Ahli waris dan ketentuannya</center>                                                                                                                                                                       |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| $\displaystyle \frac{1}{2}$ | 1. Anak perempuan tunggal (tanpa anak laki2)<br>2. Cucu perempuan tunggal dari anak laki2<br>3. Saudara perempuan sekandung tunggal<br>4. Saudara perempuan sebapak tunggal<br>5. Suami jika pewaris gk punya anak |
+| $\displaystyle \frac{1}{4}$ | 1. Suami jika pewaris punya anak<br>2. Istri jika pewaris gk punya anak                                                                                                                                            |
+| $\displaystyle \frac{1}{8}$ | Istri jika pewaris punya anak/cucu (dari anak laki2)                                                                                                                                                               |
+| $\displaystyle \frac{2}{3}$ | 1. $>1$ anak perempuan (tanpa anak laki2)<br>2. $>1$ cucu perempuan<br>3. $>1$ saudara perempuan sekandung/sebapak                                                                                                 |
+| $\displaystyle \frac{1}{3}$ | 1. Ibu jika pewaris gk punya anak                                                                                                                                                                                  |
