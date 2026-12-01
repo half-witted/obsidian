@@ -4,32 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "effa53691b6e5032",
+        "id": "c3020a67f0746957",
         "type": "tabs",
         "children": [
           {
-            "id": "93e17c9663e78e20",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "(1) SHS/12th/IE/(2) Iman, Islam, Ihsan.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "(2) Iman, Islam, Ihsan"
-            }
-          }
-        ]
-      },
-      {
-        "id": "7b6b63baaabfbb35",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "0597478882ded29a",
+            "id": "11fc8a01ecc2cee0",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -105,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -235,11 +213,12 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "0597478882ded29a",
+  "active": "11fc8a01ecc2cee0",
   "lastOpenFiles": [
-    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201171804.png",
-    "(1) SHS/12th/IE/(2) Iman, Islam, Ihsan.md",
     "(1) SHS/12th/IE/Iman, Islam, Ihsan.md",
+    "(1) SHS/12th/IE/(2) Iman, Islam, Ihsan.md",
+    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201172112.png",
+    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201171804.png",
     "(1) SHS/12th/IE/(1) Sabar.md",
     "(1) SHS/12th/IE/() IE.md",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201164011.png",
@@ -281,8 +260,6 @@
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105074941.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073429.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073409.png",
-    "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073306.png",
-    "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073242.png",
     "Untitled.canvas",
     "(2) TKA/Bahasa Indonesia/Untitled.canvas",
     "SHS/11th/Bahasa Indonesia/Untitled.canvas",
