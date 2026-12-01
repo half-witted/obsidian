@@ -5,10 +5,7 @@
 - Bentuk <mark style="background:#40a9ff">kepatuhan, ketundukan kpd Allah</mark> dgn menjalan segala <mark style="background:#40a9ff">perintah</mark> serta menjauhi segala <mark style="background:#40a9ff">larangan.</mark>
 - Dilaksanakan di rukun islam.
 ## Ihsan
-<img src="Attachments/Pasted image 20261201171804.png"
-     alt=""
-     title="QS. Al-Baqarah (2): 83"
-     width="500">
+![[Pasted image 20261201173953.png|Hadis Jibril]]
 - Seakan2 melihat Allah dan Allah melihat kita.
 - Mencerminkan iman, islam melalui kesungguhan keimanan, ketaatan.
 ### Penerapan
@@ -18,7 +15,6 @@
 | Kpd manusia            | - Membantu orang kesulitan<br>- Menghormati ortu<br>- Berkata baik   |
 | Kpd lingkungan         | - Menjaga kebersihan<br>- Merawat tanaman<br>- Gk merusak lingkungan |
 ### Ketauhidan dan Kesalehan Sosial
-<img src="Attachments/Pasted image 20261201172112.png"
-     alt=""
-     title="QS. Al-Baqarah (2): 83"
-     width="500">
+![[Pasted image 20261201174058.png|Al Baqarah: 83|542]]
+#### Ketauhidan
+Keyakinan bahwa hanya <mark style="background:#9254de">Allah</mark> yg wajib <mark style="background:#9254de">disembah.</mark>

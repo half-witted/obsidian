@@ -22,7 +22,7 @@
 	- Bertawakal stlh usaha
 	- Gk nyalahkan Allah
 ### Kalimat Istirja
-![[Pasted image 20261201164011.png]]
+![[Pasted image 20261201164011.png|Kalimat Istirja]]
 - Maknanya:
 	- Manusia dan seluruh yg dimiliknya adalah <mark style="background:#d4b106">milik Allah</mark>
 	- <mark style="background:#d4b106">Kehidupan</mark> manusia akan <mark style="background:#d4b106">kembali kpd Allah</mark>

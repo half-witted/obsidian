@@ -11,10 +11,15 @@
             "id": "bd746e03f186b9b4",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "(1) SHS/12th/IE/Iman, Islam, Ihsan.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Iman, Islam, Ihsan"
             }
           }
         ]
@@ -210,16 +215,18 @@
   },
   "active": "bd746e03f186b9b4",
   "lastOpenFiles": [
+    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201174058.png",
     "(1) SHS/12th/IE/Iman, Islam, Ihsan.md",
+    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201173953.png",
     "(1) SHS/12th/IE/(2) Iman, Islam, Ihsan.md",
-    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201172112.png",
-    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201171804.png",
     "(1) SHS/12th/IE/(1) Sabar.md",
-    "(1) SHS/12th/IE/() IE.md",
-    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201164011.png",
-    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201162739.png",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201162717.png",
+    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201162739.png",
+    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201164011.png",
+    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201172112.png",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201162715.png",
+    "(1) SHS/12th/IE/() IE.md",
+    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201171804.png",
     "(1) SHS/12th/IE/() Attachments",
     "(1) SHS/() SHS.md",
     "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
@@ -254,7 +261,6 @@
     "(1) SHS/() Attachments/Pasted image 20261125142233.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105074941.png",
     "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073429.png",
-    "(2) TKA/Adv Math/() Attachments/Pasted image 20261105073409.png",
     "Untitled.canvas",
     "(2) TKA/Bahasa Indonesia/Untitled.canvas",
     "SHS/11th/Bahasa Indonesia/Untitled.canvas",
