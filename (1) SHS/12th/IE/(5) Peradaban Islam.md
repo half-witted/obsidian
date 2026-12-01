@@ -31,6 +31,7 @@ Berkembang pesat di Indonesia, Malaysia, Brunei Darussalam, Pakistan, Bangladesh
 Muslim mencapai kurleb 7% dr wilayah spt Aljazair, Maroko, Tunisia, Afrika, TimTeng, etc
 #### Bukti Islam
 1. Organisasi Islam: $\pm 1300$ organisasi pd 1992 yg dikoordinasi oleh FNMF, UDIF, CORIF
-2. Banyak didirikan masjid, pemukiman muslim, sekolah islam
-3. Semakin banyak wanita berhijab
-4. S
+2. Masjid, pemukiman muslim, sekolah islam
+3. Wanita berhijab
+4. Toko halal
+5. Pameran buku2 Islam
