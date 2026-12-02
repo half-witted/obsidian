@@ -21,8 +21,21 @@
               "icon": "lucide-file",
               "title": "(2) Exams"
             }
+          },
+          {
+            "id": "9c85620638f817da",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "(6) Quick Notes/Another aftermovie.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Another aftermovie"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,10 +226,10 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "df0c011561d0e0a1",
+  "active": "9c85620638f817da",
   "lastOpenFiles": [
-    "(1) SHS/12th/Arabic/() Arabic.md",
     "(1) SHS/12th/Arabic/(2) Exams.md",
+    "(1) SHS/12th/Arabic/() Arabic.md",
     "(1) SHS/12th/IE/(6) Cinta Tanah Air dan Moderasi Beragama.md",
     "(1) SHS/12th/IE/(5) Peradaban Islam.md",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261202114849.png",
