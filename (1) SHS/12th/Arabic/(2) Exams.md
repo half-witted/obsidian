@@ -19,15 +19,16 @@
 ![[(2) Exams-1796195452389.png|Ayat 18]]
 ![[(2) Exams-1796195477261.png|Ayat 19]]
 ## Al Maun
-### Jenis Kata
-![[(2) Exams-1796195583803.png|Ayat 1]]
-![[(2) Exams-1796195609573.png|Ayat 2]]
-![[(2) Exams-1796195642272.png|Ayat 3]]
-![[(2) Exams-1796195658595.png|Ayat 4]]
-![[(2) Exams-1796195680748.png|Ayat 5]]
-![[(2) Exams-1796195692715.png|Ayat 6]]
-![[(2) Exams-1796195710818.png|Ayat 7]]
-### 
+| ![[(2) Exams-1796195583803.png\|Ayat 1]] | ![[(2) Exams-1796196407728.png\|Ayat 1]] |
+| ---------------------------------------- | ---------------------------------------- |
+| ![[(2) Exams-1796195609573.png\|Ayat 2]] | ![[(2) Exams-1796196422682.png\|Ayat 2]] |
+| ![[(2) Exams-1796195642272.png\|Ayat 3]] | ![[(2) Exams-1796196438774.png\|Ayat 3]] |
+| ![[(2) Exams-1796195658595.png\|Ayat 4]] | ![[(2) Exams-1796196459620.png\|Ayat 4]] |
+| ![[(2) Exams-1796195680748.png\|Ayat 5]] | ![[(2) Exams-1796196477036.png\|Ayat 5]] |
+| ![[(2) Exams-1796195692715.png\|Ayat 6]] | ![[(2) Exams-1796196512847.png\|Ayat 6]] |
+| ![[(2) Exams-1796195710818.png\|Ayat 7]] | ![[(2) Exams-1796196526991.png\|Ayat 7]] |
+## At Tin
+
 ## Asbabun Nuzul
 ### Al Ikhlas
 1. Muhammad <mark style="background:#d4b106">mengajak</mark> masyarakat <mark style="background:#d4b106">Quraisy</mark> utk menyembah <mark style="background:#d4b106">Allah.</mark>
