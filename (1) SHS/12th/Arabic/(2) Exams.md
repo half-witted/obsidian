@@ -17,3 +17,5 @@
 2. <mark style="background:#d4b106">2 kabilah</mark> slg membanggakan <mark style="background:#d4b106">jumlah anggota.</mark>
 3. Akibatnya, mereka <mark style="background:#d4b106">lalai</mark> mengingat <mark style="background:#d4b106">Allah, akhirat.</mark>
 4. Surat ini mengingatkan klo kenikmatan <mark style="background:#d4b106">dunia sementara.</mark>
+## Pemahaman Surat
+### At Takatsur
