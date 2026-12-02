@@ -21,18 +21,6 @@
               "icon": "lucide-file",
               "title": "(2) Exams"
             }
-          },
-          {
-            "id": "9c85620638f817da",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "(6) Quick Notes/Another aftermovie.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Another aftermovie"
-            }
           }
         ]
       }
@@ -146,7 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "(3) UTBK/PBM/(1) Konjungsi.md",
+                "file": "(1) SHS/12th/Arabic/(2) Exams.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -184,6 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "(1) SHS/12th/Arabic/(2) Exams.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,12 +192,11 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -225,8 +213,10 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "df0c011561d0e0a1",
+  "active": "f5d2c126b0a3f8e3",
   "lastOpenFiles": [
+    "(1) SHS/12th/Arabic/() Attachments/Pasted image 20261202133638.png",
+    "(1) SHS/12th/Arabic/() Attachments/Pasted image 20261202133521.png",
     "(6) Quick Notes/Another aftermovie.md",
     "(1) SHS/12th/Arabic/(2) Exams.md",
     "(1) SHS/12th/Arabic/() Arabic.md",
@@ -247,7 +237,6 @@
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201175003.png",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201174058.png",
     "(1) SHS/12th/IE/() Attachments/Pasted image 20261201173953.png",
-    "(1) SHS/12th/IE/() Attachments/Pasted image 20261201162717.png",
     "(1) SHS/12th/IE/() Attachments",
     "(1) SHS/() SHS.md",
     "(1) SHS/12th/History/(3) Perjuangan Diplomasi.md",
@@ -270,7 +259,6 @@
     "(1) SHS/12th/PE/Exercises/() Attachments",
     "(1) SHS/12th/PE/(1.md",
     "(1) SHS/12th/PE/() Exercises",
-    "(1) SHS/12th/Untitled.md",
     "(1) SHS/12th/PE",
     "(1) SHS/12th/English/() Exercises/() Attachments/Latihan Soal 1.pdf",
     "Untitled.canvas",
