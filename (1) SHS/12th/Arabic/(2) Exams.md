@@ -28,6 +28,39 @@
 | ![[(2) Exams-1796195692715.png\|Ayat 6]] | ![[(2) Exams-1796196512847.png\|Ayat 6]] |
 | ![[(2) Exams-1796195710818.png\|Ayat 7]] | ![[(2) Exams-1796196526991.png\|Ayat 7]] |
 ## At Tin
+### Asbabun Nuzul
+- Menurut Ibnu Abbas, ada umat Rasul yg sgt tua sampe pikun.
+- Sahabat2 bertanya ttg nasib pahala org yg udh gk bisa beribadah spt sebelumnya.
+- Allah menurunkan ayat 5-6 utk menjelaskan bahwa manusia dpt kembali ke kondisi plg rendah *(Asfala Safilin).*
+- Org yg beriman, beramal saleh ttp dpt pahala yg gk terputus *(Ajrun Ghairu Mamn*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Asbabun Nuzul
 ### Al Ikhlas
