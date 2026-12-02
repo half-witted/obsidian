@@ -1,3 +1,9 @@
+![[(2) Exams-1796201192479.png|Tabel Irob|462]]
+
+| <center>I'rob<center> | <center>Huruf</center>                    |
+| --------------------- | ----------------------------------------- |
+| Jar                   | ![[Pasted image 20260918034422.png\|187]] |
+| Jazm                  | ![[Pasted image 20260918034439.png\|204]] |
 ## Al Alaq
 ![[(2) Exams-1796195144892.png|Ayat 1]]
 ![[(2) Exams-1796195093311.png|Ayat 2]]
