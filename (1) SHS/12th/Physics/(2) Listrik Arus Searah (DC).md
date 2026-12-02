@@ -29,8 +29,8 @@ Mengalir kalo ada <mark style="background:#d4b106">perbedaan potensial</mark>
 - Muatan <mark style="background:#d4b106">negatif: potensial tinggi (negatif lbh dikit) ke rendah (lbh byk)</mark>
 - Kebalikan arah elektron
 ### Kuat
-| $I=\frac{Q}{t}$ | $I=$ arus $(A)$<br>$Q=$ muatan $(C)$<br>$t=$ waktu $(s)$ |
-| --------------- | -------------------------------------------------------- |
+| $\displaystyle I=\frac{Q}{t}$ | $I=$ arus $(A)$<br>$Q=$ muatan $(C)$<br>$t=$ waktu $(s)$ |
+| ----------------------------- | -------------------------------------------------------- |
 ### Hubungan dengan Elektron
 | $Q=ne$ | $Q=$ muatan<br>$n=$ jumlah elektron<br>$e=-1,6*10^{-19}\space C=$ muatan yg dibawa 1 elektron |
 | ------ | --------------------------------------------------------------------------------------------- |
@@ -38,12 +38,12 @@ Mengalir kalo ada <mark style="background:#d4b106">perbedaan potensial</mark>
 - Kuat arus: amperemeter dgn pemasangan seri
 - Tegangan: voltmeter dgn pemasangan paralel
 ## Hambatan
-| $R=\frac{V}{I}$ | $R=$ hambatan$(\ohm)$<br>$V=$ tegangan $(V)$<br>$I=$ [[#Arus\|arus]] $(A)$ |
-| --------------- | -------------------------------------------------------------------------- |
+| $\displaystyle R=\frac{V}{I}$ | $R=$ hambatan$(\ohm)$<br>$V=$ tegangan $(V)$<br>$I=$ [[#Arus\|arus]] $(A)$ |
+| ----------------------------- | -------------------------------------------------------------------------- |
 <mark style="background:#40a9ff">Dlm kondisi ideal, hambatan tk berubah.</mark> $\to$ kalo tegangan dikali 2, kuat arus otomatis dikali 2 jg
 ### Faktor Pemengaruh
-| $R=\frac{\rho l}{A}$ | $R=$ hambatan $(\ohm)$<br>$\rho=$ hambat jenis $(\ohm m)$<br>$l=$ panjang penghantar $(m)$<br>$A=$ luas penampang $(m^2)$ |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| $\displaystyle R=\frac{\rho l}{A}$ | $R=$ hambatan $(\ohm)$<br>$\rho=$ hambat jenis $(\ohm m)$<br>$l=$ panjang penghantar $(m)$<br>$A=$ luas penampang $(m^2)$ |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
 ### Pengaruh Suhu
 | <center>Rumus</center>                                                             | <center>Keterangan</center>                                                                                                                                                                              |
 | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -62,26 +62,26 @@ Mengalir kalo ada <mark style="background:#d4b106">perbedaan potensial</mark>
 Dipasang scr <mark style="background:#9254de">berdampingan</mark>
 ![[Pasted image 20261010141526.png|232]]
 
-| <center>Rumus</center>                                        | <center>Keterangan</center>                    |
-| ------------------------------------------------------------- | ---------------------------------------------- |
-| $I_{s}=I_{1}=I_{2}=\dots=I_{n}$                               | $I_{s}=$ [[#Arus\|arus seri]] $(A)$            |
-| $R_{s}=R_{1}+R_{2}+\dots +R_{n}$                              | $R_{s}=$ [[#Hambatan\|hambatan seri]] $(\ohm)$ |
-| $V_{s}=V_{1}+V_{2}+\dots+V_{n}$                               | $V_{s}=$ tegangan seri $(V)$                   |
-| $\frac{V_{1}}{V_{2}}=\frac{R_{1}}{R_{2}}=\frac{I_{2}}{I_{1}}$ |                                                |
-| $V_{n}=\frac{R_{n}}{R_{s}}V_{s}$                              |                                                |
+| <center>Rumus</center>                                                     | <center>Keterangan</center>                    |
+| -------------------------------------------------------------------------- | ---------------------------------------------- |
+| $I_{s}=I_{1}=I_{2}=\dots=I_{n}$                                            | $I_{s}=$ [[#Arus\|arus seri]] $(A)$            |
+| $R_{s}=R_{1}+R_{2}+\dots +R_{n}$                                           | $R_{s}=$ [[#Hambatan\|hambatan seri]] $(\ohm)$ |
+| $V_{s}=V_{1}+V_{2}+\dots+V_{n}$                                            | $V_{s}=$ tegangan seri $(V)$                   |
+| $\displaystyle\frac{V_{1}}{V_{2}}=\frac{R_{1}}{R_{2}}=\frac{I_{2}}{I_{1}}$ |                                                |
+| $\displaystyle V_{n}=\frac{R_{n}}{R_{s}}V_{s}$                             |                                                |
 - Kelemahan: jika 1 lampu putus, seluruh lampu padam
 - Manfaat: arus ttp sama meskipun hambatan beda, kabel lbh dikit
 #### Paralel
 Dipasang scr <mark style="background:#9254de">bercabang</mark>
 ![[Pasted image 20261010143904.png|179]]
 
-| <center>Rumus</center>                                                  | <center>Keterangan</center>                        |
-| ----------------------------------------------------------------------- | -------------------------------------------------- |
-| $I_{p}=I_{1}+I_{2}+\dots+I_{n}$                                         | $I_{p}=$ [[#Arus\|arus paralel]] $(A)$             |
-| $\frac{1}{R_{p}}=\frac{1}{R_{1}}+\frac{1}{R_{2}}+\dots+\frac{1}{R_{n}}$ | $R_{p}=$ [[#^hambatan\|hambatan paralel]] $(\ohm)$ |
-| $V_{p}=V_{1}=V_{2}=\dots=V_{n}$                                         | $V_{p}=$ tegangan paralel $(V)$                    |
-| $\frac{V_{1}}{V_{2}}=\frac{R_{2}}{R_{1}}=\frac{I_{2}}{I_{1}}$           |                                                    |
-| $I_{n}=\frac{R_{p}}{R_{n}}I_{p}$                                        |                                                    |
+| <center>Rumus</center>                                                               | <center>Keterangan</center>                        |
+| ------------------------------------------------------------------------------------ | -------------------------------------------------- |
+| $I_{p}=I_{1}+I_{2}+\dots+I_{n}$                                                      | $I_{p}=$ [[#Arus\|arus paralel]] $(A)$             |
+| $\displaystyle\frac{1}{R_{p}}=\frac{1}{R_{1}}+\frac{1}{R_{2}}+\dots+\frac{1}{R_{n}}$ | $R_{p}=$ [[#^hambatan\|hambatan paralel]] $(\ohm)$ |
+| $V_{p}=V_{1}=V_{2}=\dots=V_{n}$                                                      | $V_{p}=$ tegangan paralel $(V)$                    |
+| $\displaystyle\frac{V_{1}}{V_{2}}=\frac{R_{2}}{R_{1}}=\frac{I_{2}}{I_{1}}$           |                                                    |
+| $\displaystyle I_{n}=\frac{R_{p}}{R_{n}}I_{p}$                                       |                                                    |
 - Kelemahan: kabel lbh banyak, arus tk sama 
 - Manfaat: seluruh lampu nyala, jika 1 rusak yg lain aman
 ## Hukum Kirkchoff
@@ -107,9 +107,9 @@ $\sum I_{masuk}=\sum I_{keluar}$
 - Pake [[#Langkah|langkah]] di 1 *loop* cuman 2 kali
 - Pake rumus
 
-| $I_{1}+I_{2}+\dots+I_{n}=0$                                                                                     |
-| --------------------------------------------------------------------------------------------------------------- |
-| $\frac{V_{AB}-\epsilon_{1}}{R_{1}}+\frac{V_{AB}-\epsilon_{2}}{R_{2}}+\dots+\frac{V_{AB}-\epsilon_{n}}{R_{n}}=0$ |
+| $I_{1}+I_{2}+\dots+I_{n}=0$                                                                                                  |
+| ---------------------------------------------------------------------------------------------------------------------------- |
+| $\displaystyle\frac{V_{AB}-\epsilon_{1}}{R_{1}}+\frac{V_{AB}-\epsilon_{2}}{R_{2}}+\dots+\frac{V_{AB}-\epsilon_{n}}{R_{n}}=0$ |
 1. Pake 2 titik dgn cabang plg banyak
 2. Pilih salah 1 jd acuan
 3. Jadikan semua arus keluar dr acuan
@@ -118,14 +118,14 @@ $\sum I_{masuk}=\sum I_{keluar}$
 | $W=VIt$ | $W=$ energi $(J)$<br>$I=$ [[#Arus\|arus]] $(A)$<br>$t=$ waktu $(s)$ |
 | ------- | ------------------------------------------------------------------- |
 ## Daya
-| $P=\frac{W}{t}$ | $P=$ daya $(W)$<br>$W=$ [[#Energi\|energi]] $(J)$<br>$t=$ waktu $(s)$ |
-| --------------- | --------------------------------------------------------------------- |
+| $\displaystyle P=\frac{W}{t}$ | $P=$ daya $(W)$<br>$W=$ [[#Energi\|energi]] $(J)$<br>$t=$ waktu $(s)$ |
+| ----------------------------- | --------------------------------------------------------------------- |
 ## Transformasi Energi
 - Tk bs diciptakan, dimusnahkan
 - Cuma bs berubah dr 1 bentuk ke lain
 ### Listrik ke Kalor
-| <center>Rumus</center> | <center>Keterangan</center>                                                                                                                                                      |
-| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| $Q=W$                  | $Q=$ kalor $(J)$<br>$W=$ [[#Energi\|energi]] $(J)$                                                                                                                               |
-| $mc\triangle T=Pt$     | $m=$ massa zat $(kg)$<br>$c=$ kalor jenis $(J/kg^{\circ}C)$<br>$\triangle T=$ [[#Pengaruh Suhu\|perubahan suhu]] $(^{\circ}C)$<br>$P=$ [[#Daya\|daya]] $(W)$<br>$t=$ waktu $(s)$ |
-| $\eta=\frac{W}{Q}$     | $\eta=$ efisiensi (biasanya dikali dgn 100%)                                                                                                                                     |
+| <center>Rumus</center>          | <center>Keterangan</center>                                                                                                                                                      |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| $Q=W$                           | $Q=$ kalor $(J)$<br>$W=$ [[#Energi\|energi]] $(J)$                                                                                                                               |
+| $mc\triangle T=Pt$              | $m=$ massa zat $(kg)$<br>$c=$ kalor jenis $(J/kg^{\circ}C)$<br>$\triangle T=$ [[#Pengaruh Suhu\|perubahan suhu]] $(^{\circ}C)$<br>$P=$ [[#Daya\|daya]] $(W)$<br>$t=$ waktu $(s)$ |
+| $\displaystyle\eta=\frac{W}{Q}$ | $\eta=$ efisiensi (biasanya dikali dgn 100%)                                                                                                                                     |
