@@ -39,12 +39,12 @@ Surat ke-95 (makkiyah)
 - Ayat 5-6: manusia dpt <mark style="background:#d4b106">jatuh</mark> ke derajat <mark style="background:#d4b106">terendah <em>(Asfala Safilin),</em></mark> tp org <mark style="background:#d4b106">beriman, beramal saleh</mark> dpt <mark style="background:#d4b106">pahala gk terputus.</mark>
 - Ayat 7-8: hari pembalasan pasti terjadi, Allah adalah hakim plg adil.
 ## Al Ikhlas
-### Asa
-1. Muhammad <mark style="background:#40a9ff">mengajak</mark> masyarakat <mark style="background:#40a9ff">Quraisy</mark> utk menyembah <mark style="background:#40a9ff">Allah.</mark>
-2. Mereka <mark style="background:#40a9ff">menolak</mark> karena msh menyembah <mark style="background:#40a9ff">berhala.</mark>
-3. Bbrp org diutus utk <mark style="background:#40a9ff">mempertanyakan sifat, wujud Allah.</mark>
-4. Bahkan mempertanyakan Allah terbuat dr <mark style="background:#40a9ff">emas atau perak.</mark>
-5. Sbg <mark style="background:#40a9ff">jawaban, Al Ikhlas turun.</mark>
+### Asbabun Nuzul
+1. Muhammad <mark style="background:#d4b106">mengajak</mark> masyarakat <mark style="background:#d4b106">Quraisy</mark> utk menyembah <mark style="background:#d4b106">Allah.</mark>
+2. Mereka <mark style="background:#d4b106">menolak</mark> karena msh menyembah <mark style="background:#d4b106">berhala.</mark>
+3. Bbrp org diutus utk <mark style="background:#d4b106">mempertanyakan sifat, wujud Allah.</mark>
+4. Bahkan mempertanyakan Allah terbuat dr <mark style="background:#d4b106">emas atau perak.</mark>
+5. Sbg <mark style="background:#d4b106">jawaban, Al Ikhlas turun.</mark>
 ### Kandungan
 | <center>Ayat</center> | <center>Kandungan</center>                      |
 | --------------------- | ----------------------------------------------- |
@@ -58,3 +58,13 @@ Surat ke-95 (makkiyah)
 2. <mark style="background:#d4b106">2 kabilah</mark> slg membanggakan <mark style="background:#d4b106">jumlah anggota.</mark>
 3. Akibatnya, mereka <mark style="background:#d4b106">lalai</mark> mengingat <mark style="background:#d4b106">Allah, akhirat.</mark>
 4. Surat ini mengingatkan klo kenikmatan <mark style="background:#d4b106">dunia sementara.</mark>
+### Terjemah
+![[(2) Exams-1796198482922.png|Ayat 1|542]]
+![[(2) Exams-1796198542821.png|Ayat 2|583]]
+![[(2) Exams-1796198595680.png|Ayat 3|625]]
+![[(2) Exams-1796198626479.png|Ayat 4|679]]
+![[(2) Exams-1796198650988.png|Ayat 5|639]]
+![[(2) Exams-1796198705786.png|Ayat 5|405]]
+![[(2) Exams-1796198766823.png|Ayat 6|460]]
+![[(2) Exams-1796198807766.png|Ayat 7|630]]
+![[(2) Exams-1796198829410.png]]
