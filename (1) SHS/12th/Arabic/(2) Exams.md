@@ -1,5 +1,18 @@
 ## Al Alaq
-![[Pasted image 20261202135416.png]]
+![[(2) Exams-1796195144892.png|Ayat 1]]
+![[(2) Exams-1796195093311.png|Ayat 2]]
+![[(2) Exams-1796195175541.png|Ayat 3]]
+![[(2) Exams-1796195199804.png|Ayat 4]]
+![[(2) Exams-1796195217421.png|Ayat 5]]
+![[(2) Exams-1796195237583.png|Ayat 6]]
+![[(2) Exams-1796195253103.png|Ayat 7]]
+![[(2) Exams-1796195278763.png|Ayat 8]]
+![[(2) Exams-1796195292983.png|Ayat 9]]
+![[(2) Exams-1796195311038.png|Ayat 10]]
+![[(2) Exams-1796195326771.png|Ayat 11]]
+![[(2) Exams-1796195343886.png|Ayat 12]]
+![[(2) Exams-1796195362981.png|Ayat 13]]
+
 ## Asbabun Nuzul
 ### Al Ikhlas
 1. Muhammad <mark style="background:#d4b106">mengajak</mark> masyarakat <mark style="background:#d4b106">Quraisy</mark> utk menyembah <mark style="background:#d4b106">Allah.</mark>
