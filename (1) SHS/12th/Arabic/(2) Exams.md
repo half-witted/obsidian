@@ -58,6 +58,12 @@ Surat ke-95 (makkiyah)
 2. <mark style="background:#d4b106">2 kabilah</mark> slg membanggakan <mark style="background:#d4b106">jumlah anggota.</mark>
 3. Akibatnya, mereka <mark style="background:#d4b106">lalai</mark> mengingat <mark style="background:#d4b106">Allah, akhirat.</mark>
 4. Surat ini mengingatkan klo kenikmatan <mark style="background:#d4b106">dunia sementara.</mark>
+### Pemahaman Surat
+1. Larangan bermegah2an
+2. Jangan lalai dr ibadah
+3. Mengingat kematian
+4. Peringatan ttg akhirat
+5. Pertanggungjawaban nikmat
 ### Terjemah
 ![[(2) Exams-1796199828904.png|Ayat 1|900]]
 ![[(2) Exams-1796199852884.png|Ayat 2|900]]

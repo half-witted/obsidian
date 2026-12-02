@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "(1) SHS/12th/Arabic/(2) Exams.md",
+                "file": "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "(2) Exams"
+              "title": "(2) Listrik Arus Searah (DC)"
             }
           }
         ]
@@ -134,7 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "(1) SHS/12th/Arabic/(2) Exams.md",
+                "file": "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -172,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "(1) SHS/12th/Arabic/(2) Exams.md",
+                "file": "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -215,6 +215,9 @@
   },
   "active": "df0c011561d0e0a1",
   "lastOpenFiles": [
+    "(1) SHS/12th/Physics/(1.2) Potensial, Energi, dan Kapasitor.md",
+    "(1) SHS/12th/Physics/(1.1) Muatan dan Medan Listrik.md",
+    "(1) SHS/12th/Arabic/(2) Exams.md",
     "(1) SHS/12th/Arabic/() Attachments/(2) Exams-1796199974812.png",
     "(1) SHS/12th/Arabic/() Attachments/(2) Exams-1796199954818.png",
     "(1) SHS/12th/Arabic/() Attachments/(2) Exams-1796199930883.png",
@@ -225,9 +228,7 @@
     "(1) SHS/12th/Arabic/() Attachments/(2) Exams-1796199828904.png",
     "(1) SHS/12th/Arabic/() Attachments/(2) Exams-1796199449166.png",
     "(1) SHS/12th/Arabic/() Attachments/(2) Exams-1796198829410.png",
-    "(1) SHS/12th/Arabic/() Attachments/(2) Exams-1796198807766.png",
     "(1) SHS/12th/Arabic/(1) I'rob dan Surat.md",
-    "(1) SHS/12th/Arabic/(2) Exams.md",
     "(6) Quick Notes/Another aftermovie.md",
     "(1) SHS/12th/Arabic/() Arabic.md",
     "(1) SHS/12th/IE/(6) Cinta Tanah Air dan Moderasi Beragama.md",
@@ -255,7 +256,6 @@
     "(1) SHS/12th/() 12th.md",
     "(1) SHS/12th/PE/() Exercises",
     "(1) SHS/12th/PE",
-    "(1) SHS/12th/PE/Exercises/(1E) Exams.md",
     "(1) SHS/12th/PE/Exercises/() Attachments/KISI KISI PJOK KELAS XII .pdf",
     "(1) SHS/12th/PE/Exercises/() Attachments",
     "(1) SHS/12th/PE/() Exercises",
