@@ -41,11 +41,6 @@ Mengalir kalo ada <mark style="background:#d4b106">perbedaan potensial</mark>
 ### Faktor Pemengaruh
 | $\displaystyle R=\frac{\rho l}{A}$ | $R=$ hambatan $(\ohm)$<br>$\rho=$ hambat jenis $(\ohm m)$<br>$l=$ panjang penghantar $(m)$<br>$A=$ luas penampang $(m^2)$ |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-### Pengaruh Suhu
-| <center>Rumus</center>                                                             | <center>Keterangan</center>                                                                                                                                                                              |
-| ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| $\triangle T=T'-T_{0}$                                                             | $\triangle T=$ perubahan suhu $(^{\circ}C)$<br>$T'=$ suku akhir $(^{\circ}C)$<br>$T_{0}=$ suhu awal $(^{\circ}C)$                                                                                        |
-
 ![[Pasted image 20261010155215.png]]
 ### Rangkaian
 #### Simbol
