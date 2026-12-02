@@ -29,57 +29,32 @@
 | ![[(2) Exams-1796195710818.png\|Ayat 7]] | ![[(2) Exams-1796196526991.png\|Ayat 7]] |
 ## At Tin
 ### Asbabun Nuzul
-- Menurut Ibnu Abbas, ada umat Rasul yg sgt tua sampe pikun.
-- Sahabat2 bertanya ttg nasib pahala org yg udh gk bisa beribadah spt sebelumnya.
-- Allah menurunkan ayat 5-6 utk menjelaskan bahwa manusia dpt kembali ke kondisi plg rendah *(Asfala Safilin).*
-- Org yg beriman, beramal saleh ttp dpt pahala yg gk terputus *(Ajrun Ghairu Mamn*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Asbabun Nuzul
-### Al Ikhlas
-1. Muhammad <mark style="background:#d4b106">mengajak</mark> masyarakat <mark style="background:#d4b106">Quraisy</mark> utk menyembah <mark style="background:#d4b106">Allah.</mark>
-2. Mereka <mark style="background:#d4b106">menolak</mark> karena msh menyembah <mark style="background:#d4b106">berhala.</mark>
-3. Bbrp org diutus utk <mark style="background:#d4b106">mempertanyakan sifat, wujud Allah.</mark>
-4. Bahkan mempertanyakan Allah terbuat dr <mark style="background:#d4b106">emas atau perak.</mark>
-5. Sbg <mark style="background:#d4b106">jawaban, Al Ikhlas turun.</mark>
-#### Kandungan
+- Menurut Ibnu Abbas, ada umat Rasul yg sgt <mark style="background:#d4b106">tua sampe pikun.</mark>
+- Sahabat2 bertanya ttg nasib pahala org yg udh <mark style="background:#d4b106">gk bisa beribadah spt sebelumnya.</mark>
+- Dijawab di [[#Pemahaman Surat|sini]]
+### Pemahaman Surat
+Surat ke-95 (makkiyah)
+- Ayat 1-3: Allah bersumpah atas buah Tin, Zaitun, Gunung Sinai, negeri Mekah yg aman.
+- Ayat 4: manusia diciptakan dlm bentuk <mark style="background:#d4b106">sebaik2nya <em>(Ahsani Taqwim).</em></mark>
+- Ayat 5-6: manusia dpt <mark style="background:#d4b106">jatuh</mark> ke derajat <mark style="background:#d4b106">terendah <em>(Asfala Safilin),</em></mark> tp org <mark style="background:#d4b106">beriman, beramal saleh</mark> dpt <mark style="background:#d4b106">pahala gk terputus.</mark>
+- Ayat 7-8: hari pembalasan pasti terjadi, Allah adalah hakim plg adil.
+## Al Ikhlas
+### Asa
+1. Muhammad <mark style="background:#40a9ff">mengajak</mark> masyarakat <mark style="background:#40a9ff">Quraisy</mark> utk menyembah <mark style="background:#40a9ff">Allah.</mark>
+2. Mereka <mark style="background:#40a9ff">menolak</mark> karena msh menyembah <mark style="background:#40a9ff">berhala.</mark>
+3. Bbrp org diutus utk <mark style="background:#40a9ff">mempertanyakan sifat, wujud Allah.</mark>
+4. Bahkan mempertanyakan Allah terbuat dr <mark style="background:#40a9ff">emas atau perak.</mark>
+5. Sbg <mark style="background:#40a9ff">jawaban, Al Ikhlas turun.</mark>
+### Kandungan
 | <center>Ayat</center> | <center>Kandungan</center>                      |
 | --------------------- | ----------------------------------------------- |
 | <center>1</center>    | Allah Maha Esa                                  |
 | <center>2</center>    | Allah tmpt bergantung segala sesuatu (As Samad) |
 | <center>3</center>    | Allah gk beranah, gk diberanakkan               |
 | <center>4</center>    | Gk ada yg setara dgn Allah                      |
-### At Takatsur
+## At Takatsur
+### Asbabun Nuzul
 1. Kaum <mark style="background:#d4b106">Arab berlomba2</mark> mengumpulkan <mark style="background:#d4b106">harta,</mark> memperbanyak <mark style="background:#d4b106">pengikut,</mark> membanggakan <mark style="background:#d4b106">kedudukan.</mark>
 2. <mark style="background:#d4b106">2 kabilah</mark> slg membanggakan <mark style="background:#d4b106">jumlah anggota.</mark>
 3. Akibatnya, mereka <mark style="background:#d4b106">lalai</mark> mengingat <mark style="background:#d4b106">Allah, akhirat.</mark>
 4. Surat ini mengingatkan klo kenikmatan <mark style="background:#d4b106">dunia sementara.</mark>
-## Pemahaman Surat
-### At Takatsur
