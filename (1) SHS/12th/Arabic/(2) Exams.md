@@ -1,8 +1,5 @@
 ## Al Alaq
-| ![[Pasted image 20261202133922.png\|Ayat 1]] | ![[Pasted image 20261202134000.png\|Ayat 2]] | ![[Pasted image 20261202134028.png]] |
-| -------------------------------------------- | -------------------------------------------- | ------------------------------------ |
-|                                              |                                              |                                      |
-
+![[Pasted image 20261202135416.png]]
 ## Asbabun Nuzul
 ### Al Ikhlas
 1. Muhammad <mark style="background:#d4b106">mengajak</mark> masyarakat <mark style="background:#d4b106">Quraisy</mark> utk menyembah <mark style="background:#d4b106">Allah.</mark>

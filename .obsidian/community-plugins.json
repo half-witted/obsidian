@@ -4,9 +4,10 @@
   "obsidian-kanban",
   "editing-toolbar",
   "obsidian-minimal-settings",
-  "obsidian-image-toolkit",
   "excalidraw-extras",
   "obsidian-latex-suite",
   "abbreviations-mark",
-  "image-captions"
+  "image-captions",
+  "image-converter",
+  "oz-clear-unused-images"
 ]
