@@ -82,22 +82,6 @@ $\sum I_{masuk}=\sum I_{keluar}$
 ### Hukum II
 | $\sum\epsilon+\sum IR=0$ | $\epsilon=$ gaya gerak $(J/C$ atau $V)$ |
 | ------------------------ | --------------------------------------- |
-#### Aturan
-1. Pilih *loop* (bebas)
-	- Searah dgn kuat arus $\to$ penurunan tegangan $(IR)$ positif
-	- Berlawanan $\to$ negatif
-2. Pas ikut *loop*
-	- Ketemu kutub positif dulu $\to$ ggl $(\epsilon)$ positif
-	- Negatif dulu $\to$ negatif
-#### 1 *Loop*
-##### Langkah
-1. Tentukan *loop*
-2. Tentukan arah
-3. Tentukan $\epsilon$ dan $IR$ tiap cabang
-4. Masukan ke rumus
-#### 2 *Loop*
-- Pake [[#Langkah|langkah]] di 1 *loop* cuman 2 kali
-- Pake rumus
 
 | $I_{1}+I_{2}+\dots+I_{n}=0$                                                                                                  |
 | ---------------------------------------------------------------------------------------------------------------------------- |
