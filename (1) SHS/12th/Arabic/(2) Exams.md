@@ -59,12 +59,4 @@ Surat ke-95 (makkiyah)
 3. Akibatnya, mereka <mark style="background:#d4b106">lalai</mark> mengingat <mark style="background:#d4b106">Allah, akhirat.</mark>
 4. Surat ini mengingatkan klo kenikmatan <mark style="background:#d4b106">dunia sementara.</mark>
 ### Terjemah
-![[(2) Exams-1796198482922.png|Ayat 1|542]]
-![[(2) Exams-1796198542821.png|Ayat 2|583]]
-![[(2) Exams-1796198595680.png|Ayat 3|625]]
-![[(2) Exams-1796198626479.png|Ayat 4|679]]
-![[(2) Exams-1796198650988.png|Ayat 5|639]]
-![[(2) Exams-1796198705786.png|Ayat 5|405]]
-![[(2) Exams-1796198766823.png|Ayat 6|460]]
-![[(2) Exams-1796198807766.png|Ayat 7|630]]
-![[(2) Exams-1796198829410.png]]
+![[(2) Exams-1796199449166.png|Ayat 1|900]]
