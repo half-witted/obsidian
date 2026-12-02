@@ -4,24 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "a8cbaef988efcab2",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "df0c011561d0e0a1",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "(1) SHS/12th/Physics/() Exercises/(2E) Listrik Arus Searah.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "(2E) Listrik Arus Searah"
-            }
-          }
-        ]
-      },
-      {
         "id": "985f02131bbc57f6",
         "type": "tabs",
         "children": [
@@ -102,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -153,7 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "(1) SHS/12th/Physics/() Exercises/(2E) Listrik Arus Searah.md",
+                "file": "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -191,7 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "(1) SHS/12th/Physics/() Exercises/(2E) Listrik Arus Searah.md",
+                "file": "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -233,12 +214,12 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "df0c011561d0e0a1",
+  "active": "a3e2d57ba6ea7679",
   "lastOpenFiles": [
+    "(1) SHS/12th/Physics/(1.1) Muatan dan Medan Listrik.md",
+    "(1) SHS/12th/Physics/(1.2) Potensial, Energi, dan Kapasitor.md",
     "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
     "(1) SHS/12th/Physics/() Exercises/(2E) Listrik Arus Searah.md",
-    "(1) SHS/12th/Physics/(1.2) Potensial, Energi, dan Kapasitor.md",
-    "(1) SHS/12th/Physics/(1.1) Muatan dan Medan Listrik.md",
     "(1) SHS/12th/Physics/() Attachments/(1.1) Muatan dan Medan Listrik-1796202720691.png",
     "(1) SHS/12th/Arabic/(2) Exams.md",
     "(1) SHS/12th/Arabic/(1) I'rob dan Surat.md",
