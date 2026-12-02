@@ -31,9 +31,6 @@ Mengalir kalo ada <mark style="background:#d4b106">perbedaan potensial</mark>
 ### Kuat
 | $\displaystyle I=\frac{Q}{t}$ | $I=$ arus $(A)$<br>$Q=$ muatan $(C)$<br>$t=$ waktu $(s)$ |
 | ----------------------------- | -------------------------------------------------------- |
-### Hubungan dengan Elektron
-| $Q=ne$ | $Q=$ muatan<br>$n=$ jumlah elektron<br>$e=-1,6*10^{-19}\space C=$ muatan yg dibawa 1 elektron |
-| ------ | --------------------------------------------------------------------------------------------- |
 ### Alat Ukur
 - Kuat arus: amperemeter dgn pemasangan seri
 - Tegangan: voltmeter dgn pemasangan paralel
@@ -48,7 +45,7 @@ Mengalir kalo ada <mark style="background:#d4b106">perbedaan potensial</mark>
 | <center>Rumus</center>                                                             | <center>Keterangan</center>                                                                                                                                                                              |
 | ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $\triangle T=T'-T_{0}$                                                             | $\triangle T=$ perubahan suhu $(^{\circ}C)$<br>$T'=$ suku akhir $(^{\circ}C)$<br>$T_{0}=$ suhu awal $(^{\circ}C)$                                                                                        |
-| $\begin{aligned}\triangle R &= R_{0}\alpha\triangle T \\ &= R'-R_{0}\end{aligned}$ | $\triangle R=$ perubahan hambatan $(\ohm)$<br>$R_{0}=$ hambatan awal $(\ohm)$<br>$\alpha=$ koefisien muai $(/^{\circ}C)$<br>$\triangle T=$ perubahan suhu $(^{\circ}C)$<br>$R'=$ hambatan akhir $(\ohm)$ |
+
 ![[Pasted image 20261010155215.png]]
 ### Rangkaian
 #### Simbol
@@ -127,5 +124,5 @@ $\sum I_{masuk}=\sum I_{keluar}$
 | <center>Rumus</center>          | <center>Keterangan</center>                                                                                                                                                      |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | $Q=W$                           | $Q=$ kalor $(J)$<br>$W=$ [[#Energi\|energi]] $(J)$                                                                                                                               |
-| $mc\triangle T=Pt$              | $m=$ massa zat $(kg)$<br>$c=$ kalor jenis $(J/kg^{\circ}C)$<br>$\triangle T=$ [[#Pengaruh Suhu\|perubahan suhu]] $(^{\circ}C)$<br>$P=$ [[#Daya\|daya]] $(W)$<br>$t=$ waktu $(s)$ |
+| $W=mc\triangle T=Pt$            | $m=$ massa zat $(kg)$<br>$c=$ kalor jenis $(J/kg^{\circ}C)$<br>$\triangle T=$ [[#Pengaruh Suhu\|perubahan suhu]] $(^{\circ}C)$<br>$P=$ [[#Daya\|daya]] $(W)$<br>$t=$ waktu $(s)$ |
 | $\displaystyle\eta=\frac{W}{Q}$ | $\eta=$ efisiensi (biasanya dikali dgn 100%)                                                                                                                                     |
