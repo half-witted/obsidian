@@ -18,6 +18,6 @@ Leitstar berarti <mark style="background:#40a9ff">pedoman utama</mark> dlm mengh
 | Solusi masalah global   | - Dpt dipake utk masalah dunia<br>- Solusinya lwt gotong royong, keadilan sosial, perikemanusiaan |                         |
 | Sikap internasionalisme | - Menghormati HAM<br>- Ttp mempertahankan identitas, kearifan lokal<br>- Anti-chauvinisme         |                         |
 ## Tantangan Global
-| <center>Tantangan</center> | <center>Penjelasan</center> |     |
-| -------------------------- | --------------------------- | --- |
-|                            |                             |     |
+| <center>Tantangan</center> | <center>Penjelasan</center> | <center>Dampak</center> |
+| -------------------------- | --------------------------- | ----------------------- |
+|                            |                             |                         |
