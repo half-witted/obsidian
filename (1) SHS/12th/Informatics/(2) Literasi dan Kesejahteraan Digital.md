@@ -22,5 +22,9 @@
 - Di Indo, dikelola oleh <mark style="background:#d4b106">LIPI</mark> di Bandung dan Cibinong yg <mark style="background:#d4b106">terbuka gratis utk riset.</mark>
 ## Penalaran Umum
 ### Pernyataan Implikasi
-- Hubungan sebab-akibat 2 pernyataan.
-- 1 kondisi memicu kondisi lain.
+Hubungan sebab-akibat 2 pernyataan.
+$A\to B$ (Jika A terjadi, maka B terjadi)
+#### Makna
+| <center>Makna</center> | <center>Pengertian</center>     | <center>Penanda</center>                                                                   |
+| ---------------------- | ------------------------------- | ------------------------------------------------------------------------------------------ |
+| *Rules*                | Aturan yg menghubungkan A dgn B | - Jika A terjadi, maka B terjadi.<br>- B terjadi ketika A terjadi.<br>- Kapanpun A terjadi |
