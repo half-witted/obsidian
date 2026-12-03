@@ -39,8 +39,13 @@ $A\to B$ (Jika A terjadi, maka B terjadi)
 ![[(2) Literasi dan Kesejahteraan Digital-1796305997478.png|837]]
 ![[(2) Literasi dan Kesejahteraan Digital-1796306005318.png|838]]
 ![[(2) Literasi dan Kesejahteraan Digital-1796306022086.png|838]]
+![[(2) Literasi dan Kesejahteraan Digital-1796307367619.png|504]]
 ### Kontrapositif
 Diperoleh dgn <mark style="background:#d4b106">membalik</mark> posisi A dan B, <mark style="background:#d4b106">menegasikan</mark> kedua pernyataan.
 $A\to B$ jadi $\neg B \rightarrow \neg A$
 - Punya nilai <mark style="background:#d4b106">kebenaran yg sama</mark> dgn pernyatan awal.
 - Contoh: jika hujan turun $(A)$, maka jalanan basah $(B)\to$ jika jalanan tidak basah $(\neg B)$, maka hujan tidak turun $(\neg A)$
+#### Aturan Negasi
+| <center>Pernyataan</center> | <center> |
+| --------------------------- | -------- |
+|                             |          |
