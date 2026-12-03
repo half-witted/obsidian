@@ -16,4 +16,5 @@
 4. Memperkuat perlindungan <mark style="background:#d4b106">HAM</mark>
 5. Memperkuat <mark style="background:#d4b106">demokrasi, kedaulatan</mark> rakyat
 ## Struktur dan Kewenangan Lembaga Negara
-### Lembaga Perwakilan Rakyat
+<mark style="background:#40a9ff">LIHAT DI BUKU</mark>
+## TNI dan POLRI
