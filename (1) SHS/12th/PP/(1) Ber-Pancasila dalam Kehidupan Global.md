@@ -33,17 +33,21 @@ Leitstar berarti <mark style="background:#40a9ff">pedoman utama</mark> dlm mengh
 | <center>4</center>    |                                                                                                  |
 | <center>5</center>    | 1. Adil ke semua org<br>2. Perdagangan dan rantai pasok yg adil                                  |
 ## Pancasila dengan Ideologi Lain
+![[(1) Ber-Pancasila dalam Kehidupan Global-1796334327642.png|436]]
 ### Menurut Aspek
-| <center>Aspek</center> | <center>Pancasila</center>                         | <center>Komunisme</center>            | <center>Kapitalisme</center>                |
-| ---------------------- | -------------------------------------------------- | ------------------------------------- | ------------------------------------------- |
-| Pemikiran              | Sila2                                              | Kesetaraan kelas, kepemilikan bersama | Kebebasan individu, kepemilikan pribadi     |
-| Kepemilikan            | Negara, swasta, pribadi                            | Negara atau bersama                   | Individu                                    |
-| Pemerintah             | Mengatur perekonomian <br>demi kesejahteraan       | Sgt mengatur                          | Relatif terbatas $\to$ pasar berperan besar |
-| Tujuan                 | Keadilan sosial, kesejahteraan                     | Masyarakat tanpa kelas sosial         | Keuntungan, kebebasan maks                  |
-| Kelebihan              | Menyeimbangkan kepentingan<br>individu, masyarakat | Mengutamakan pemerataan               | Mendorong persaingan, inovasi               |
-| Kelemahan              | Butuh keseimbangan                                 | Membatasi kebebasan                   | Kesenjangan                                 |
+| <center>Aspek</center> | <center>Pancasila</center>                         | <center>Komunisme</center>            | <center>Kapitalisme</center>            |
+| ---------------------- | -------------------------------------------------- | ------------------------------------- | --------------------------------------- |
+| Pemikiran              | Sila2                                              | Kesetaraan kelas, kepemilikan bersama | Kebebasan individu, kepemilikan pribadi |
+| Kepemilikan            | Negara, swasta, pribadi                            | Negara atau bersama                   | Individu                                |
+| Pemerintah             | Mengatur perekonomian <br>demi kesejahteraan       | Kendali penuh                         | Minim $\to$ pasar berperan besar        |
+| Tujuan                 | Keadilan sosial, kesejahteraan                     | Masyarakat tanpa kelas sosial         | Keuntungan, kebebasan maks              |
+| Kelebihan              | Menyeimbangkan kepentingan<br>individu, masyarakat | Mengutamakan pemerataan               | Mendorong persaingan, inovasi           |
+| Kelemahan              | Butuh keseimbangan                                 | Membatasi kebebasan                   | Kesenjangan                             |
 ### Menurut Bidang
-| <center>Bidang</center> | <center>Pancasila</center>             | <center>Komunisme</center> | <center>Kapitalisme</center>                |
-| ----------------------- | -------------------------------------- | -------------------------- | ------------------------------------------- |
-| Agama                   | Mengakui Ketuhanan, bebas beragama     | Membatasi                  | Bebas, umumnya terpisah dr kegiatan ekonomi |
-| Politik                 | Demokrasi Pancasila, kedaulatan rakyat | Kekuasaan terpusat         | Demokrasi liberal                           |
+| <center>Bidang</center> | <center>Pancasila</center>                                 | <center>Komunisme</center>              | <center>Kapitalisme</center>                |
+| ----------------------- | ---------------------------------------------------------- | --------------------------------------- | ------------------------------------------- |
+| Agama                   | Mengakui Ketuhanan, bebas beragama <br>(28E & 29 UUD 1945) | Membatasi                               | Bebas, umumnya terpisah dr kegiatan ekonomi |
+| Politik                 | Demokrasi Pancasila, kedaulatan rakyat                     | Kekuasaan terpusat                      | Demokrasi liberal (kebebasan individu)      |
+| Ekonomi                 | Asas kekeluargaan, gotong royong                           | Direncanakan, dikendalikan              | Mekanisme pasar, persaingan bebas           |
+| Sosial                  | Gotong royong, keseimbangan hak dan<br>kewajiban           | Kesetaraan kelas sosial                 | Kebebasan, tanggung jawab individu          |
+| Budaya                  | Melestarikan budaya                                        | Budaya diarahkan utk mendukung ideologi | Bebas                                       |

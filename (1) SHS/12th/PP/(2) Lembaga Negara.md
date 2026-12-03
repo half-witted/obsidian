@@ -25,3 +25,4 @@
 | Contoh tugas           | Menjaga perbatasan                                                                 | Mengatur lalu lintas, menjaga keamanan masyarakat                                                                                    |
 | Operasi khusus         | Operasi Militer Selain Perang (OMSP)<br>- Bencana alam<br>- Pencarian, pertolongan | - Preemtif: mencegah gangguan melalui pembinaan<br>- Preventif: mencegah terjadinya gangguan (patroli)<br>- Represif: menindak hukum |
 | Dasar hukum            | UU No. 34 Tahun 2004 tentang TNI                                                   | UU No. 2 Tahun 2002 tentang POLRI                                                                                                    |
+![[(2) Lembaga Negara-1796334615108.png|791]]
