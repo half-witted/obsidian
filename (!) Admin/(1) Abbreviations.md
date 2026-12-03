@@ -43,4 +43,6 @@ abbr:
   - "HPC: High Performace Computing"
   - "CPU: Central Processing Unit"
   - "LIPI: Lembaga Ilmu Pengetahuan Indonesia"
+  - "SDM: Sumber Daya Manusia"
+  - "SDA: Sumber Daya Alam"
 ---
