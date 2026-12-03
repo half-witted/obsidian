@@ -25,6 +25,19 @@
 Hubungan sebab-akibat 2 pernyataan.
 $A\to B$ (Jika A terjadi, maka B terjadi)
 #### Makna
-| <center>Makna</center> | <center>Pengertian</center>     | <center>Penanda</center>                                                                   |
-| ---------------------- | ------------------------------- | ------------------------------------------------------------------------------------------ |
-| *Rules*                | Aturan yg menghubungkan A dgn B | - Jika A terjadi, maka B terjadi.<br>- B terjadi ketika A terjadi.<br>- Kapanpun A terjadi |
+| <center>Makna</center> | <center>Pengertian</center>                                                | <center>Penanda</center>                                                                                                  |
+| ---------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Rules                  | <mark style="background:#9254de">Aturan</mark> yg menghubungkan A dgn B    | - Jika A terjadi, maka B terjadi.<br>- B terjadi ketika A terjadi.<br>- Satu2nya waktu A terjadi adalah ketika B terjadi. |
+| Guarantees             | A <mark style="background:#9254de">menjamin</mark> terjadinya B            | - Terjadinya A akan menyebabkan B.<br>- B merupakan akibat dari A.<br>- A selalu mengarah pada B.                         |
+| Universals             | <mark style="background:#9254de">Semua</mark> kondisi A pasti memenuhi B   | - Semua A adalah B.<br>- B terjadi setiap kali A terjadi.<br>- Gk ada A yg gagal menjadi B.                               |
+| Requirements           | B adalah <mark style="background:#9254de">syarat</mark> agar A dpt terjadi | - A membutuhkan B.<br>- Hanya B yg bisa jd A.<br>- Gk bisa memiliki A kecuali memiliki B.                                 |
+#### Mengubah Kalimat
+1. Tentukan <mark style="background:#9254de">2 kondisi</mark> utama.
+2. Tentukan mana <mark style="background:#9254de">sebab (A), akibat (B).</mark>
+3. Perhatikan <mark style="background:#9254de">kata</mark> kunci.
+4. Ubah jd bentuk <mark style="background:#9254de">"jika ... maka ..."</mark>
+
+| <center>Pola kalimat</center> | <center>Bentuk implikasi</center> | <center>Catatan</center>                                                 |
+| ----------------------------- | --------------------------------- | ------------------------------------------------------------------------ |
+| Bilamana/Apabila A, B         | Jika A, maka B                    | Ganti "bilamana/apabila" dgn "jika", lalu tambahkan "maka" sebelum hasil |
+|                               |                                   |                                                                          |
