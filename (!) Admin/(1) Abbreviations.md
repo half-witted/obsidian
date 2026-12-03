@@ -45,4 +45,7 @@ abbr:
   - "LIPI: Lembaga Ilmu Pengetahuan Indonesia"
   - "SDM: Sumber Daya Manusia"
   - "SDA: Sumber Daya Alam"
+  - "MK: Mahkamah Konstitusi"
+  - "KY: Komisi Yudisial"
+  - "MA: Mahkamah Agung"
 ---
