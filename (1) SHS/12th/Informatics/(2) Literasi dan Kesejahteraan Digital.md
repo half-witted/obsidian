@@ -36,8 +36,11 @@ $A\to B$ (Jika A terjadi, maka B terjadi)
 2. Tentukan mana <mark style="background:#9254de">sebab (A), akibat (B).</mark>
 3. Perhatikan <mark style="background:#9254de">kata</mark> kunci.
 4. Ubah jd bentuk <mark style="background:#9254de">"jika ... maka ..."</mark>
-
-| <center>Pola kalimat</center> | <center>Bentuk implikasi</center> | <center>Catatan</center>                                                 |
-| ----------------------------- | --------------------------------- | ------------------------------------------------------------------------ |
-| Bilamana/Apabila A, B         | Jika A, maka B                    | Ganti "bilamana/apabila" dgn "jika", lalu tambahkan "maka" sebelum hasil |
-|                               |                                   |                                                                          |
+![[(2) Literasi dan Kesejahteraan Digital-1796305997478.png|837]]
+![[(2) Literasi dan Kesejahteraan Digital-1796306005318.png|838]]
+![[(2) Literasi dan Kesejahteraan Digital-1796306022086.png|838]]
+### Kontrapositif
+Diperoleh dgn <mark style="background:#d4b106">membalik</mark> posisi A dan B, <mark style="background:#d4b106">menegasikan</mark> kedua pernyataan.
+$A\to B$ jadi $\neg B \rightarrow \neg A$
+- Punya nilai <mark style="background:#d4b106">kebenaran yg sama</mark> dgn pernyatan awal.
+- Contoh: jika hujan turun $(A)$, maka jalanan basah $(B)\to$ jika jalanan tidak basah $(\neg B)$, maka hujan tidak turun $(\neg A)$
