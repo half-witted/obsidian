@@ -11,10 +11,15 @@
             "id": "ec7ba7f4ea57b8c0",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "(1) SHS/12th/Informatics/(1) Gerbang Logika.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "(1) Gerbang Logika"
             }
           }
         ]
@@ -208,6 +213,9 @@
   },
   "active": "ec7ba7f4ea57b8c0",
   "lastOpenFiles": [
+    "(1) SHS/12th/Informatics/() Informatics.md",
+    "(1) SHS/12th/Informatics/(2) Exams.md",
+    "(1) SHS/12th/Informatics/(1) Gerbang Logika.md",
     "(1) SHS/12th/Physics/() Exercises/(1E) Listrik Statis.md",
     "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
     "(1) SHS/12th/Physics/(1.2) Potensial, Energi, dan Kapasitor.md",
@@ -242,9 +250,6 @@
     "(1) SHS/12th/History/(2) Perjuangan Bersenjata.md",
     "(1) SHS/12th/Adv Math/(1) Vektor.md",
     "(1) SHS/12th/Adv Math/(2) Limit (Lanjutan).md",
-    "(1) SHS/12th/Adv Math/() Adv Math.md",
-    "(1) SHS/12th/PE/() Exercises/(1E) Exams.md",
-    "(2) TKA/Comp Math/(10) Trigonometri.md",
     "(1) SHS/12th/PE/() Exercises/() Attachments/KISI KISI PJOK KELAS XII .pdf",
     "(1) SHS/12th/PE/() Exercises/() Attachments",
     "(1) SHS/12th/PE/() Exercises",
