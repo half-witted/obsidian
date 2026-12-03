@@ -18,6 +18,10 @@
 ## Struktur dan Kewenangan Lembaga Negara
 <mark style="background:#40a9ff">LIHAT DI BUKU</mark>
 ## TNI dan POLRI
-| <center>Aspek</center> | <center>TNI</center> | <center>POLRI</center> |
-| ---------------------- | -------------------- | ---------------------- |
-| Fungsi                 | Alat pertahanan      |                        |
+| <center>Aspek</center> | <center>TNI</center>                                                               | <center>POLRI</center>                                                                                                               |
+| ---------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Fungsi                 | Alat pertahanan                                                                    | Menjaga kedamaian, ketertiban masyarakat                                                                                             |
+| Tugas                  | Menjaga kedaulatan, keutuhan NKRI dr ancaman                                       | Memelihara keamanan dan ketertiban, menegakkan hukum,<br>memberikan perlindungan dan pelayanan                                       |
+| Contoh tugas           | Menjaga perbatasan                                                                 | Mengatur lalu lintas, menjaga keamanan masyarakat                                                                                    |
+| Operasi khusus         | Operasi Militer Selain Perang (OMSP)<br>- Bencana alam<br>- Pencarian, pertolongan | - Preemtif: mencegah gangguan melalui pembinaan<br>- Preventif: mencegah terjadinya gangguan (patroli)<br>- Represif: menindak hukum |
+| Dasar hukum            | UU No. 34 Tahun 2004 tentang TNI                                                   | UU No. 2 Tahun 2002 tentang POLRI                                                                                                    |
