@@ -18,3 +18,6 @@
 ## Struktur dan Kewenangan Lembaga Negara
 <mark style="background:#40a9ff">LIHAT DI BUKU</mark>
 ## TNI dan POLRI
+| <center>Aspek</center> | <center>TNI</center> | <center>POLRI</center> |
+| ---------------------- | -------------------- | ---------------------- |
+| Fungsi                 | Alat pertahanan      |                        |

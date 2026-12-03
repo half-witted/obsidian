@@ -25,3 +25,22 @@ Leitstar berarti <mark style="background:#40a9ff">pedoman utama</mark> dlm mengh
 | Fundamentalisme pasar      | Pasar bebas di mana pemerintah berkontribusi se-minimal mungkin                             | - Positif: mendorong persaingan, inovasi usaha<br>- Negatif: kesenjangan ekonomi                                 |
 | Radikalisme                | Perubahan scr mendasar dgn cara ekstrem                                                     | - Perpecahan masyarakat<br>- Mendorong kekerasan<br>- Mengancam persatuan, keamanan                              |
 | Intoleransi                | Gk menghargai, menerima perbedaan                                                           | - Konflik, diskriminasi<br>- Merusak kerukunan<br>- Menghambat persatuan                                         |
+## Penerapan Pancasila
+| <center>Sila</center> | <center>Penerapan</center>                                                                        |
+| --------------------- | ------------------------------------------------------------------------------------------------- |
+| <center>1</center>    |                                                                                                   |
+| <center>2</center>    | 1. Menolong org yg membutuhkan<br>2. Gk *bully*, diskriminasi<br>3. Menghargai hak, martabat org  |
+| <center>3</center>    | 1. Menghargai perbedaan<br>2. Mengutamakan kepentingan bersama<br>3. Menggunakan bahasa Indonesia |
+| <center>4</center>    |                                                                                                   |
+| <center>5</center>    | 1. Adil ke semua org<br>3. Gotong royong, membantu masyarakat yg membutuhkan                      |
+## Pancasila dengan Ideologi Lain
+| <center>Aspek</center> | <center>Pancasila</center>                         | <center>Komunisme</center>                              | <center>Kapitalisme</center>                |
+| ---------------------- | -------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------- |
+| Pemikiran              | Sila2                                              | Kesetaraan kelas, kepemilikan bersama                   | Kebebasan individu, kepemilikan pribadi     |
+| Kepemilikan            | Negara, swasta, pribadi                            | Negara atau bersama                                     | Individu                                    |
+| Pemerintah             | Mengatur perekonomian <br>demi kesejahteraan       | Sgt mengatur                                            | Relatif terbatas $\to$ pasar berperan besar |
+| Kegiatan<br>ekonomi    | Berdasarkan asas kekeluargaan,<br>gotong royong    | Berdasarkan kepemilikan bersama,<br>perencanaan ekonomi | Berdasarkan persaingan, mekanisme<br>pasar  |
+| Tujuan                 | Keadilan sosial, kesejahteraan                     | Masyarakat tanpa kelas sosial                           | Keuntungan, kebebasan maks                  |
+| Kelebihan              | Menyeimbangkan kepentingan<br>individu, masyarakat | Mengutamakan pemerataan                                 | Mendorong persaingan, inovasi               |
+| Kelemahan              | Butuh keseimbangan                                 | Membatasi kebebasan                                     | Kesenjangan                                 |
+![[(1) Ber-Pancasila dalam Kehidupan Global-1796332881242.png|622]]
