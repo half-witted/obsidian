@@ -11,10 +11,15 @@
             "id": "06ed26c3600271aa",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "(1) SHS/12th/Informatics/(2) Literasi dan Kesejahteraan Digital.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "(2) Literasi dan Kesejahteraan Digital"
             }
           }
         ]
@@ -208,10 +213,11 @@
   },
   "active": "06ed26c3600271aa",
   "lastOpenFiles": [
+    "(1) SHS/12th/Comp Math/(1) Transformasi.md",
+    "(1) SHS/12th/Informatics/(1) Gerbang Logika.md",
     "(1) SHS/12th/Informatics/(2) Literasi dan Kesejahteraan Digital.md",
     "(1) SHS/12th/Informatics/() Attachments/(2) Literasi dan Kesejahteraan Digital-1796299896718.png",
     "(!) Admin/(1) Abbreviations.md",
-    "(1) SHS/12th/Informatics/(1) Gerbang Logika.md",
     "(1) SHS/12th/Informatics/() Exercises/(1E) Gerbang Logika.md",
     "(1) SHS/12th/Informatics/() Attachments/(1) Gerbang Logika-1796292792380.png",
     "(1) SHS/12th/Informatics/() Attachments/(1) Gerbang Logika-1796292769097.png",
