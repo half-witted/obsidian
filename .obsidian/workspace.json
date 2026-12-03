@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "0cc292074d4f1548",
+        "id": "687dc653ceb551fe",
         "type": "tabs",
         "children": [
           {
-            "id": "5ffbac47d8242b33",
+            "id": "ec7ba7f4ea57b8c0",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -206,11 +206,12 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "5ffbac47d8242b33",
+  "active": "ec7ba7f4ea57b8c0",
   "lastOpenFiles": [
+    "(1) SHS/12th/Physics/() Exercises/(1E) Listrik Statis.md",
     "(1) SHS/12th/Physics/(2) Listrik Arus Searah (DC).md",
-    "(1) SHS/12th/Physics/(1.1) Muatan dan Medan Listrik.md",
     "(1) SHS/12th/Physics/(1.2) Potensial, Energi, dan Kapasitor.md",
+    "(1) SHS/12th/Physics/(1.1) Muatan dan Medan Listrik.md",
     "(1) SHS/12th/Physics/() Exercises/(2E) Listrik Arus Searah.md",
     "(1) SHS/12th/Physics/() Attachments/(1.1) Muatan dan Medan Listrik-1796202720691.png",
     "(1) SHS/12th/Arabic/(2) Exams.md",
@@ -244,7 +245,6 @@
     "(1) SHS/12th/Adv Math/() Adv Math.md",
     "(1) SHS/12th/PE/() Exercises/(1E) Exams.md",
     "(2) TKA/Comp Math/(10) Trigonometri.md",
-    "(1) SHS/12th/PE/() Exercises/() Exercises.md",
     "(1) SHS/12th/PE/() Exercises/() Attachments/KISI KISI PJOK KELAS XII .pdf",
     "(1) SHS/12th/PE/() Exercises/() Attachments",
     "(1) SHS/12th/PE/() Exercises",
