@@ -4,4 +4,15 @@
 | <mark style="background:#40a9ff">Konteks</mark> | Lingkungan, situasi         | Lokasi, cuaca, tetangga                                  | Menjawab di mana, kapan, siapa (terlibat/terdampak), mengapa penting |
 | <mark style="background:#40a9ff">Konten</mark>  | Komponen, cara kerja        | Bahan bangunan, *blueprint*                              | Menjawab bagaimana cara kerja, apa komponennya, apa datanya          |
 | <mark style="background:#40a9ff">Konsep</mark>  | Alasan, nilai, dampak       | Mengapa dirancang sedemikian, untuk siapa, apa dampaknya | Membangun empati, melihat tujuan sebenar                             |
-## Sistem Ekonomi Digital
+## Big Data
+- Kumpulan <mark style="background:#40a9ff">data sgt besar</mark> yg <mark style="background:#40a9ff">gk dpt diproses</mark> dgn <mark style="background:#40a9ff">komputer biasa.</mark>
+- Muncul akibat kemajuan teknologi.
+### Karakteristik
+| <center>Karakteristik</center> | <center>Pengertian</center>                                       |
+| ------------------------------ | ----------------------------------------------------------------- |
+| *Volume*                       | Ukuran data yg sgt besar, trs bertambah                           |
+| *Variety*                      | Jenis data bermacam2 (video, teks, foto, etc)                     |
+| *Velocity*                     | Kecepatan data muncul, perlu cpt diolah (saham, cuaca, rute. etc) |
+### Solusi
+- Diolah dgn <mark style="background:#d4b106">HPC</mark> lwt komputasi paralel byk inti CPU.
+- Di Indo, dikelola oleh <mark style="background:#d4b106">LIPI</mark> di Bandung dan Cibinong yg <mark style="background:#d4b106">terbuka gratis utk riset.</mark>

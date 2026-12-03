@@ -40,4 +40,7 @@ abbr:
   - "CORIF: Conseil de Réflexion sur l'Islam en France"
   - "NOI: Nation of Islam"
   - "AFIC: Australian Federation of Islamic Council"
+  - "HPC: High Performace Computing"
+  - "CPU: Central Processing Unit"
+  - "LIPI: Lembaga Ilmu Pengetahuan Indonesia"
 ---
