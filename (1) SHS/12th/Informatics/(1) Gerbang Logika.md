@@ -1,61 +1,14 @@
 ## Jenis
 ### Dasar
-#### AND
-| <center>A</center> | <center>B</center> | <center>OUT</center> |
-| ------------------ | ------------------ | -------------------- |
-| <center>0</center> | <center>0</center> | <center>0</center>   |
-| <center>0</center> | <center>1</center> | <center>0</center>   |
-| <center>1</center> | <center>0</center> | <center>0</center>   |
-| <center>1</center> | <center>1</center> | <center>1</center>   |
-![[Pasted image 20260722210306.png|167]]
-#### OR
-| <center>A</center> | <center>B</center> | <center>OUT</center> |
-| ------------------ | ------------------ | -------------------- |
-| <center>0</center> | <center>0</center> | <center>0</center>   |
-| <center>0</center> | <center>1</center> | <center>1</center>   |
-| <center>1</center> | <center>0</center> | <center>1</center>   |
-| <center>1</center> | <center>1</center> | <center>1</center>   |
-![[Pasted image 20260722210634.png|164]]
-#### NOT
-| <center>A</center> | <center>OUT</center> |
-| ------------------ | -------------------- |
-| <center>0</center> | <center>1</center>   |
-| <center>1</center> | <center>0</center>   |
-![[Pasted image 20260722210754.png|168]]
+| <center>Gerbang</center> | <center>Lambang</center>                  | <center>Output</center>                   |
+| ------------------------ | ----------------------------------------- | ----------------------------------------- |
+| <center>AND</center>     | ![[(1) Gerbang Logika-1796291346495.png]] | ![[(1) Gerbang Logika-1796291357384.png]] |
+| <center>OR</center>      | ![[(1) Gerbang Logika-1796291082010.png]] | ![[(1) Gerbang Logika-1796291106244.png]] |
+| <center>NOT</center>     | ![[(1) Gerbang Logika-1796291164751.png]] | ![[(1) Gerbang Logika-1796291178638.png]] |
 ### Turunan
-#### NAND (NOT AND)
-| <center>A</center> | <center>B</center> | <center>OUT</center> |
-| ------------------ | ------------------ | -------------------- |
-| <center>0</center> | <center>0</center> | <center>1</center>   |
-| <center>0</center> | <center>1</center> | <center>1</center>   |
-| <center>1</center> | <center>0</center> | <center>1</center>   |
-| <center>1</center> | <center>1</center> | <center>0</center>   |
-![[Pasted image 20260722210923.png|167]]
-#### NOR (NOT OR)
-| <center>A</center> | <center>B</center> | <center>OUT</center> |
-| ------------------ | ------------------ | -------------------- |
-| <center>0</center> | <center>0</center> | <center>1</center>   |
-| <center>0</center> | <center>1</center> | <center>0</center>   |
-| <center>1</center> | <center>0</center> | <center>0</center>   |
-| <center>1</center> | <center>1</center> | <center>0</center>   |
-![[Pasted image 20260722211109.png|167]]
-#### XOR (EXCLUSIVE OR)
-| <center>A</center> | <center>B</center> | <center>OUT</center> |
-| ------------------ | ------------------ | -------------------- |
-| <center>0</center> | <center>0</center> | <center>0</center>   |
-| <center>0</center> | <center>1</center> | <center>1</center>   |
-| <center>1</center> | <center>0</center> | <center>1</center>   |
-| <center>1</center> | <center>1</center> | <center>0</center>   |
-![[Pasted image 20260722211212.png|167]]
-#### XNOR (EXLUSIVE NOT OR)
-| <center>A</center> | <center>B</center> | <center>OUT</center> |
-| ------------------ | ------------------ | -------------------- |
-| <center>0</center> | <center>0</center> | <center>1</center>   |
-| <center>0</center> | <center>1</center> | <center>0</center>   |
-| <center>1</center> | <center>0</center> | <center>0</center>   |
-| <center>1</center> | <center>1</center> | <center>1</center>   |
-![[Pasted image 20260722211306.png|164]]
-## Penerapan
-- AND: ATM, login akun (pw dan *username* benar)
-- OR: lampu otomatis, alarm darurat
-- etc
+| <center>Gerbang</center> | <center>Lambang</center>                  | <center>Output</center>                   |
+| ------------------------ | ----------------------------------------- | ----------------------------------------- |
+| <center>NAND</center>    | ![[(1) Gerbang Logika-1796291270275.png]] | ![[(1) Gerbang Logika-1796291402514.png]] |
+| <center>NOR</center>     |                                           |                                           |
+| <center>XOR</center>     |                                           |                                           |
+| <center>XNOR</center>    |                                           |                                           |
