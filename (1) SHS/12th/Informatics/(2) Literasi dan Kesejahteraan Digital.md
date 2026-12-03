@@ -19,3 +19,6 @@
 - Diolah dgn <mark style="background:#d4b106">HPC</mark> lwt komputasi paralel byk inti CPU.
 - Di Indo, dikelola oleh <mark style="background:#d4b106">LIPI</mark> di Bandung dan Cibinong yg <mark style="background:#d4b106">terbuka gratis utk riset.</mark>
 ## Penalaran Umum
+### Pernyataan Implikasi
+- Hubungan sebab-akibat 2 pernyataan.
+- 1 kondisi memicu kondisi lain.
