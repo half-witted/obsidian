@@ -1,10 +1,10 @@
 ## SWOT
-| <center>Unsur</center> | <center>Penjelasan</center> | <center>Asal faktor</center> | <center>Contoh</center>                                                                              |
-| ---------------------- | --------------------------- | ---------------------------- | ---------------------------------------------------------------------------------------------------- |
-| *Strengths*            | Keunggulan, kekuatan        | Internal                     | - Ideologi Pancasila<br>- Letak geografis strategis<br>- Bonus demografi                             |
-| *Weaknesses*           | Kelemahan, kekurangan       | Internal                     | - Kualitas SDM<br>- Pembangunan, kesejahteraan blm merata<br>- Masalah pengelolaan SDA               |
-| *Opportunities*        | Kesempatan                  | Eskternal                    | - Pusat industri halal dunia<br>- Pariwisata internasional<br>- Kerja sama ekonomi, diplomasi global |
-| *Threats*              | Ancaman, hambatan           | Eksternal                    | - Persaingan global di berbagai bidang<br>- Perubahan teknologi yg cepat<br>- Isu global             |
+| <center>Unsur</center> | <center>Penjelasan</center> | <center>Asal faktor</center> | <center>Contoh</center>                                                                                                   |
+| ---------------------- | --------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| *Strengths*            | Keunggulan, kekuatan        | Internal                     | - Ideologi Pancasila<br>- Letak geografis strategis<br>- Bonus demografi<br>- Militer                                     |
+| *Weaknesses*           | Kelemahan, kekurangan       | Internal                     | - Kualitas SDM<br>- Pembangunan, kesejahteraan blm merata<br>- Kesenjangan<br>- Korupsi, pungli                           |
+| *Opportunities*        | Kesempatan                  | Eskternal                    | - Pusat industri halal dunia<br>- Pariwisata internasional<br>- Kerja sama ekonomi, diplomasi global<br>- Investasi asing |
+| *Threats*              | Ancaman, hambatan           | Eksternal                    | - Persaingan global di berbagai bidang<br>- Perubahan teknologi yg cepat<br>- Isu global<br>- Penyeragaman budaya         |
 ### Faktor
 - Internal: berasal dr <mark style="background:#d4b106">dalam</mark> organisasi, relatif <mark style="background:#d4b106">dpt dikendalikan.</mark>
 - Eksternal: berasal dr <mark style="background:#d4b106">luar,</mark> perlu dihadapi atau <mark style="background:#d4b106">disesuaikan.</mark>
@@ -33,13 +33,17 @@ Leitstar berarti <mark style="background:#40a9ff">pedoman utama</mark> dlm mengh
 | <center>4</center>    |                                                                                                  |
 | <center>5</center>    | 1. Adil ke semua org<br>2. Perdagangan dan rantai pasok yg adil                                  |
 ## Pancasila dengan Ideologi Lain
-| <center>Aspek</center> | <center>Pancasila</center>                         | <center>Komunisme</center>                              | <center>Kapitalisme</center>                |
-| ---------------------- | -------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------- |
-| Pemikiran              | Sila2                                              | Kesetaraan kelas, kepemilikan bersama                   | Kebebasan individu, kepemilikan pribadi     |
-| Kepemilikan            | Negara, swasta, pribadi                            | Negara atau bersama                                     | Individu                                    |
-| Pemerintah             | Mengatur perekonomian <br>demi kesejahteraan       | Sgt mengatur                                            | Relatif terbatas $\to$ pasar berperan besar |
-| Kegiatan<br>ekonomi    | Berdasarkan asas kekeluargaan,<br>gotong royong    | Berdasarkan kepemilikan bersama,<br>perencanaan ekonomi | Berdasarkan persaingan, mekanisme<br>pasar  |
-| Tujuan                 | Keadilan sosial, kesejahteraan                     | Masyarakat tanpa kelas sosial                           | Keuntungan, kebebasan maks                  |
-| Kelebihan              | Menyeimbangkan kepentingan<br>individu, masyarakat | Mengutamakan pemerataan                                 | Mendorong persaingan, inovasi               |
-| Kelemahan              | Butuh keseimbangan                                 | Membatasi kebebasan                                     | Kesenjangan                                 |
-![[(1) Ber-Pancasila dalam Kehidupan Global-1796332881242.png|622]]
+### Menurut Aspek
+| <center>Aspek</center> | <center>Pancasila</center>                         | <center>Komunisme</center>            | <center>Kapitalisme</center>                |
+| ---------------------- | -------------------------------------------------- | ------------------------------------- | ------------------------------------------- |
+| Pemikiran              | Sila2                                              | Kesetaraan kelas, kepemilikan bersama | Kebebasan individu, kepemilikan pribadi     |
+| Kepemilikan            | Negara, swasta, pribadi                            | Negara atau bersama                   | Individu                                    |
+| Pemerintah             | Mengatur perekonomian <br>demi kesejahteraan       | Sgt mengatur                          | Relatif terbatas $\to$ pasar berperan besar |
+| Tujuan                 | Keadilan sosial, kesejahteraan                     | Masyarakat tanpa kelas sosial         | Keuntungan, kebebasan maks                  |
+| Kelebihan              | Menyeimbangkan kepentingan<br>individu, masyarakat | Mengutamakan pemerataan               | Mendorong persaingan, inovasi               |
+| Kelemahan              | Butuh keseimbangan                                 | Membatasi kebebasan                   | Kesenjangan                                 |
+### Menurut Bidang
+| <center>Bidang</center> | <center>Pancasila</center>             | <center>Komunisme</center> | <center>Kapitalisme</center>                |
+| ----------------------- | -------------------------------------- | -------------------------- | ------------------------------------------- |
+| Agama                   | Mengakui Ketuhanan, bebas beragama     | Membatasi                  | Bebas, umumnya terpisah dr kegiatan ekonomi |
+| Politik                 | Demokrasi Pancasila, kedaulatan rakyat | Kekuasaan terpusat         | Demokrasi liberal                           |
