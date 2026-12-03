@@ -10,11 +10,13 @@
 - Kumpulan <mark style="background:#40a9ff">data sgt besar</mark> yg <mark style="background:#40a9ff">gk dpt diproses</mark> dgn <mark style="background:#40a9ff">komputer biasa.</mark>
 - Muncul akibat kemajuan teknologi.
 ### Karakteristik
-| <center>Karakteristik</center> | <center>Pengertian</center>                                       |
-| ------------------------------ | ----------------------------------------------------------------- |
-| *Volume*                       | Ukuran data yg sgt besar, trs bertambah                           |
-| *Variety*                      | Jenis data bermacam2 (video, teks, foto, etc)                     |
-| *Velocity*                     | Kecepatan data muncul, perlu cpt diolah (saham, cuaca, rute. etc) |
+| <center>Karakteristik</center> | <center>Pengertian</center>                                                                               |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------- |
+| *Volume*                       | <mark style="background:#d4b106">Ukuran</mark> data yg sgt besar, trs bertambah                           |
+| *Variety*                      | <mark style="background:#d4b106">Jenis</mark> data bermacam2 (video, teks, foto, etc)                     |
+| *Velocity*                     | <mark style="background:#d4b106">Kecepatan</mark> data muncul, perlu cpt diolah (saham, cuaca, rute. etc) |
+| *Veracity*                     | Tingkat <mark style="background:#d4b106">akurasi, keabsahan, kebersihan</mark> data                       |
+| *Value*                        | Nilai <mark style="background:#d4b106">manfaat</mark> nyata stlh digunakan                                |
 ### Solusi
 - Diolah dgn <mark style="background:#d4b106">HPC</mark> lwt komputasi paralel byk inti CPU.
 - Di Indo, dikelola oleh <mark style="background:#d4b106">LIPI</mark> di Bandung dan Cibinong yg <mark style="background:#d4b106">terbuka gratis utk riset.</mark>
