@@ -21,43 +21,13 @@ Berisi $\geq$ 1 predikat, bisa ada subjek atau tk
 - Mengandung <mark style="background:#9254de">urutan logis (SPOK)</mark>
 - Predikat <mark style="background:#9254de">transitif (butuh objek) disertai objek,</mark> predikat <mark style="background:#9254de">intransitif dpt disertai pelengkap</mark>
 #### Bagian
-##### Subjek
-Fungsi pokok, berbuat sesuatu, jadi topik pembicaraan
-###### Ciri-Ciri
-- Jawaban dari apa, siapa
-- Dpt <mark style="background:#fdbfff">didahului bahwa</mark>
-- <mark style="background:#fdbfff">Tk didahului preposisi</mark> (dalam, di, kepada, pada, bagi, untuk, menurut, dari, berdasarkan, tentang)
-- Kata sifat harus didahului 'sang', 'si'
-- Dpt berupa frasa nomina
-##### Predikat
-Membicarakan/menjelaskan subjek
-###### Ciri-Ciri
-- Jawaban dari mengapa, bagaimana
-- <mark style="background:#fdbfff">Gk bisa mendahului subjek</mark>
-- <mark style="background:#fdbfff">Dpt didahului keterangan:</mark> akan, selalu, sedang, hampir, etc
-- Dpt berupa adalah, ialah, yakni, yaitu, merupakan, (setelah kata2 ini, pasti pelengkap)
-- Dpt berupa nomina, adjektiva, verba, bilangan
-##### Objek
-Diperbuat sesuatu oleh subjek
-###### Ciri-Ciri
-- Langsung di <mark style="background:#fdbfff">belakang predikat</mark>
-- <mark style="background:#fdbfff">Tk didahului preposisi</mark> (dalam, di, kepada, pada, bagi, untuk, menurut, dari, berdasarkan, tentang)
-- <mark style="background:#fdbfff">Dpt jadi subjek pada kalimat pasif</mark>
-##### Keterangan
-Memberikan informasi lbh lanjut
-###### Ciri-Ciri
-- Dpt berupa <mark style="background:#fdbfff">frasa, kata, anak kalimat, negasi</mark>
-- Berupa frasa ditandai oleh preposisi
-- Berupa anak kalimat ditandai oleh konjungsi
-- <mark style="background:#fdbfff">Bisa di awal, akhir</mark>
-- <mark style="background:#fdbfff">Meskipun > 1, ttp dihitung 1</mark>
-###### Jenis
-- Waktu: kemarin, setelah, saat, sewaktu
-- Tempat: di, pd, dlm
-- Cara: dengan
-- Alasan: karena, lantaran
-- Tujuan: supaya, agar, utk
-- Syarat: jika, seandainya
+| <center>Bagian</center> | <center>Pengertian</center>                                                                        | <center>Penjelasan</center>                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ----------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Subjek                  | - Fungsi pokok<br>- <mark style="background:#9254de">Berbuat</mark> sesuatu<br>- Topik pembicaraan | Ciri-ciri<br>- Jawaban dr apa, siapa<br>- Dpt <mark style="background:#9254de">didahului bahwa</mark><br>- <mark style="background:#9254de">Gk didahului preposisi</mark> (dlm, di, kpd, pd, bagi, utk, menurut, dr, berdasarkan, ttg)<br>- Dpt berupa frasa nomina                                                                                                                                                                                    |
+| Predikat                | <mark style="background:#9254de">Membicarakan subjek</mark>                                        | Ciri-ciri<br>- Jawaban dr mengapa, bagaimana<br>- <mark style="background:#9254de">Gk mendahului subjek</mark><br>- <mark style="background:#9254de">Dpt didahului keterangan</mark> (akan, selalu, sedang, hampir)<br>- Dpt berupa <mark style="background:#9254de">kopula</mark> (ialah, yakni, yaitu, merupakan, adalah) $\to$ <mark style="background:#9254de">setelah kopula, pelengkap</mark><br>- Dpt berupa nomina, adjektiva, verba, bilangan |
+| Objek                   | <mark style="background:#9254de">Diperbuat</mark> sesuatu oleh objek                               | Ciri-ciri<br>- Lgsg di <mark style="background:#9254de">belakang predikat</mark><br>- <mark style="background:#9254de">Gk didahului preposisi</mark><br>- Dpt jadi <mark style="background:#9254de">subjek pd kalimat pasif</mark>                                                                                                                                                                                                                     |
+| Keterangan              | Memberikan informasi lbh lanjut                                                                    | 1. Ciri-ciri<br>    - Dpt berupa frasa, kata, anak kalimat, negasi<br>	- Berupa frasa ditandai oleh preposisi<br>	- Berupa anak kalimat ditandai oleh konjungsi<br>	- Bisa di awal, akhir<br>2. Jenis<br>    - Waktu: kemarin, setelah, saat<br>	- Tempat: di, pd, dlm<br>	- Cara: dgn<br>	- Alasan: karena, lantaran<br>	- Syarat: jika, seandainya                                                                                                   |
+| Pelengkap               | Keterangan tambahan                                                                                | Ciri-ciri<br>- Melengkapi predikat<br>- Gk dpt jd subjek pd kalimat pasif<br>- Opsiona                                                                                                                                                                                                                                                                                                                                                                 |
 ##### Pelengkap
 Keterangan tambahan
 ###### Ciri-Ciri
