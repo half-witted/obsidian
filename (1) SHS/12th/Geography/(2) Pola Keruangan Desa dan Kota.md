@@ -48,3 +48,4 @@
 | Tyranopolis            | - Kemunduran kota<br>- Punya byk masalah: kemacetan, kriminalitas, etc |
 | Nekropolis             | Kota mati                                                              |
 ### Pola Keruangan
+#### Konsentris (Burgess)
