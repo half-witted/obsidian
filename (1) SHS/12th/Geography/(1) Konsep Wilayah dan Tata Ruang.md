@@ -45,6 +45,7 @@ Mengidentifikasi, <mark style="background:#d4b106">mengelompokkan</mark> wilayah
 | Ketersediaan air       | Teknologi                  |
 | Iklim, cuaca           | Ekonomi                    |
 | SDA                    | Kebijakan                  |
+### ==Pusat Pertumbuhan==
 ### Teori
 #### Kutub Pertumbuhan (Francois Perroux)
 Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu (kutub) dgn aktivitas <mark style="background:#9254de">ekonomi tinggi,</mark> <mark style="background:#9254de">mendorong</mark> perkembangan wilayah <mark style="background:#9254de">sekitar</mark>
