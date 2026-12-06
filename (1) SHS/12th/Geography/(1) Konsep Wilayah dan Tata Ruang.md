@@ -15,28 +15,27 @@
 | Vernakuler               | <mark style="background:#d4b106">Persepsi</mark> masyarakat                                                                                                             | <mark style="background:#d4b106">Berbeda</mark> menurut pandangan masyarakat                                                                                                                                                                                                                                                                                                                                                                                                                                    | - Kota Hujan $\to$ Bogor<br>- Kota Pahlawan $\to$ Surabaya<br>- Kota Pelajar $\to$ Jogja |
 ### Perwilayahan (Regionalisasi)
 Mengidentifikasi, <mark style="background:#d4b106">mengelompokkan</mark> wilayah berdasarkan <mark style="background:#d4b106">persamaan, perbedaan karakteristik</mark>
-#### ==Ciri-Ciri==
-- ==Punya dasar pengelompokkan==
-- ==Menghasilkan wilayah2 dgn karakteristik tertentu==
-- ==Mempermudah pengelolaan, perencanaan pembangunan==
-- ==Batas wilayah dpt berbeda sesuai tujuan pengelompokkan==
+#### Ciri-Ciri
+- Berdasarkan <mark style="background:#9254de">kriteria tertentu</mark>
+- Membagi wilayah jd bagian2
+- Batas wilayah ditentukan berdasarkan tujuan pengelompokkan
 #### Jenis
 | <center>Perwilayahan</center> | <center>Pengertian</center>                                                              |
 | ----------------------------- | ---------------------------------------------------------------------------------------- |
 | Formal                        | Berdasarkan <mark style="background:#9254de">kesamaan</mark> karakteristik               |
 | Fungsional (nodal)            | Berdasarkan <mark style="background:#9254de">hubungan</mark> antartempat, pusat kegiatan |
-#### ==Manfaat==
-- ==Mempermudah perencanaan pembangunan==
-- ==Mengetahui potensi, masalah tiap wilayah==
-- ==Mempermudah pengelolaan sumber daya==
-- ==Mengurangi kesenjangan==
-- ==Membantu menentukan prioritas pembangunan==
+#### Manfaat
+- Mempermudah <mark style="background:#9254de">perencanaan pembangunan</mark>
+- Mengetahui <mark style="background:#9254de">potensi, masalah</mark> tiap wilayah
+- Mempermudah <mark style="background:#9254de">pengelolaan sumber daya</mark>
+- Mengurangi <mark style="background:#9254de">kesenjangan</mark>
+- Membantu menentukan prioritas pembangunan
 ## Pengembangan Wilayah
-### ==Tujuan==
-- ==Kesejahteraan, kualitas hidup==
-- ==Mengurangi kesenjangan==
-- ==Meningkatkan laper, pendapatan==
-- ==Mengembangkan potensi==
+### Tujuan
+- <mark style="background:#d4b106">Kesejahteraan, kualitas</mark> hidup
+- Mengurangi <mark style="background:#d4b106">kesenjangan</mark>
+- Meningkatkan <mark style="background:#d4b106">laper, pendapatan</mark>
+- Mengembangkan <mark style="background:#d4b106">potensi</mark>
 ### Faktor
 | <center>Fisik</center> | <center>Non-fisik</center> |
 | ---------------------- | -------------------------- |
@@ -45,7 +44,13 @@ Mengidentifikasi, <mark style="background:#d4b106">mengelompokkan</mark> wilayah
 | Ketersediaan air       | Teknologi                  |
 | Iklim, cuaca           | Ekonomi                    |
 | SDA                    | Kebijakan                  |
-### ==Pusat Pertumbuhan==
+### Pusat Pertumbuhan
+#### Tujuan
+- Mempercepat pembangunan <mark style="background:#9254de">ekonomi</mark>
+- Mendorong <mark style="background:#9254de">perkembangan wilayah sekitar</mark>
+- Mengurangi <mark style="background:#9254de">kesenjangan</mark>
+- Membuka <mark style="background:#9254de">laper</mark>
+- <mark style="background:#9254de">Memeratakan</mark> pembangunan
 ### Teori
 #### Kutub Pertumbuhan (Francois Perroux)
 Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu (kutub) dgn aktivitas <mark style="background:#9254de">ekonomi tinggi,</mark> <mark style="background:#9254de">mendorong</mark> perkembangan wilayah <mark style="background:#9254de">sekitar</mark>
@@ -118,3 +123,15 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 | Kutub pertumbuhan      | - Pusat kegiatan ekonomi: <mark style="background:#9254de">Kawah Ijen, pantai2 selatan, Pelabuhan Ketapang</mark><br>- Sumber daya: potensi <mark style="background:#9254de">wisata, perkebunan</mark> (kopi, kakao)<br>- Aksesibilitas: <mark style="background:#9254de">Bandara Blimbingsari, Pelabuhan Ketapang</mark><br>- Kondisi geografis: posisi strategis di yg menghubungkan <mark style="background:#9254de">Jawa dgn Bali</mark> |
 | Lokasi optimum         | *Raw-material oriented industry:* sektor pariwisata, perkebunan <mark style="background:#9254de">dekat SDA yg gk bisa dipindah</mark>                                                                                                                                                                                                                                                                                                        |
 | Lokasi sentral         | - *Range:* menghubungkan <mark style="background:#9254de">2 pulau</mark><br>- K4: <mark style="background:#9254de">Jawa-Bali</mark> $\to$ memengaruhi <mark style="background:#9254de">1/2 wilayah</mark> tetangga                                                                                                                                                                                                                           |
+## Rencana Tata Ruang dan Wilayah
+<mark style="background:#40a9ff">Rencana mengatur pemanfaatan ruang</mark> agar terarah, berkelanjutan
+### Tujuan
+- Mengatur penggunaan lahan <mark style="background:#d4b106">sesuai fungsi</mark>
+- Menciptakan tata ruang yg <mark style="background:#d4b106">teratur</mark>
+- Menyeimbangkan pembangunan, <mark style="background:#d4b106">lingkungan</mark>
+- Mengurangi <mark style="background:#d4b106">konflik penggunaan</mark> lahan
+### Manfaat
+- Menjadi <mark style="background:#d4b106">pedoman pembangunan</mark>
+- Mencegah penggunaan lahan yg <mark style="background:#d4b106">gk sesuai</mark>
+- Mempermudah pembangunan
+- Mengurangi <mark style="background:#d4b106">risiko bencana</mark>
