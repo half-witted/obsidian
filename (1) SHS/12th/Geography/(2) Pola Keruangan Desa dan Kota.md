@@ -35,10 +35,10 @@
 ## Kota
 ### Karakteristik
 1. *Mand land ratio* kecil
-2. Strata sosial ekonomi masyarakat heterogen
-3. Corak kehidupan yg materialistis
-4. Hubungan kekerabatan bersifat *gesselschaft* (patembayan kepen)
-5. Aktivitas ekonomi didominasi oleh sektor industri, perdagangan, jasa
+2. Strata sosial ekonomi masyarakat <mark style="background:#d4b106">heterogen</mark>
+3. Corak kehidupan yg <mark style="background:#d4b106">materialistis</mark>
+4. Hubungan kekerabatan bersifat <mark style="background:#d4b106"><em>gesselschaft</em> (patembayan kepentingan bersama)</mark>
+5. Aktivitas ekonomi didominasi oleh sektor <mark style="background:#d4b106">industri, perdagangan, jasa</mark>
 6. Toleransi sosial tinggi
 7. Jarak sosial jauh
 ### Klasifikasi

@@ -40,6 +40,9 @@ Menyampaikan maksud scr tepat, jelas, singkat, mudah dipahami
 | Kecermatan (gk ambigu)     | - ~~Guru baru datang ke sekolah.~~<br>- Guru tersebut baru saja datang ke sekolah.                                                    |
 | Kelogisan                  | - ~~Waktu dan tempat kami persilahkan.~~<br>- Kepada MC, kami persilahkan.                                                            |
 | Kepaduan                   | - ~~Siswa membicarakan tentang masalah lingkungan.~~<br>- Siswa membicarakan masalah lingkungan.                                      |
+### Kata Berpasangan Tetap
+- $\geq2$ kata yg lazim digunakan scr berdampingan 
+- Contoh: suka dan duka, hak dan kewajiban, tua muda, sanak saudara, serta-merta
 ## Inti Kalimat dan Inti dari Kalimat
 |                   | <center>Analisis</center>              | <center>Output</center>                      | <center>Fungsi</center>           |
 | ----------------- | -------------------------------------- | -------------------------------------------- | --------------------------------- |

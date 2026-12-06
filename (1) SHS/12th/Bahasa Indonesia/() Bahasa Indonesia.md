@@ -1,3 +1,6 @@
 - [[(1) SHS/12th/Bahasa Indonesia/() Exercises/() Exercises|() Exercises]]
 - [[(1) Sintaksis]]
 - [[(2) EYD]]
+- [[(3) Konjungsi]]
+- [[(4) Fakta dan Opini]]
+- [[(5) Semantik]]
