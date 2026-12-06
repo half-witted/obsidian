@@ -54,7 +54,7 @@ Perkembangan <mark style="background:#9254de">mengelilingi 1 pusat</mark>
 | ![[(2) Pola Keruangan Desa dan Kota-1796551693512.png\|182]] | ![[(2) Pola Keruangan Desa dan Kota-1796551853461.png]] |
 | ------------------------------------------------------------ | ------------------------------------------------------- |
 
-| <center>No</center> | <center>Pengertian</center>        | <center>Penjelasan</center>                                                                                                                                                                                 |
+| <center>No</center> | <center>Pengertian</center>        | <center>Keterangan</center>                                                                                                                                                                                 |
 | ------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | <center>1</center>  | Inti kota (CBD)                    | - Fasilitas <mark style="background:#9254de">lengkap</mark> (toko, bank, kantor)<br>- Lahan sgt <mark style="background:#9254de">mahal</mark><br>- Kegiatan ekonomi utama                                   |
 | <center>2</center>  | Zona transisi                      | - Mulai mengalami <mark style="background:#9254de">penurunan kualitas</mark><br>- <mark style="background:#9254de">Slum, kejahatan</mark><br>- Industri <mark style="background:#9254de">ringan, tua</mark> |
@@ -80,3 +80,13 @@ Muncul pusat2 kegiatan baru di berbagai lokasi
 | ![[(2) Pola Keruangan Desa dan Kota-1796553721741.png\|177]] | 1: inti kota (CBD)<br>2: perdagangan, manufaktur ringan<br>3: pemukiman kelas rendah<br>4: pemukiman kelas menengah<br>5: pemukiman kelas atas<br>6: kawasan manufaktur berat<br>7: kawasan usaha tepian<br>8: pemukiman sub urban<br>9: industri sub urban  |
 | ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 ## Interaksi Desa-Kota
+### Zona Interaksi
+![[(2) Pola Keruangan Desa dan Kota-1796557529831.png|218]]
+
+| <center>No</center> | <center>Zona</center>  | <center>Keterangan</center> |
+| ------------------- | ---------------------- | --------------------------- |
+| <center>1</center>  | *City*                 | Inti kota                   |
+| <center>2</center>  | *Sub urban (faubourgh* |                             |
+| <center>3</center>  |                        |                             |
+| <center>4</center>  |                        |                             |
+| <center>5</center>  |                        |                             |
