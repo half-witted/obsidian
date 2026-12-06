@@ -1,39 +1,31 @@
 ## Wilayah dan Perwilayahan
-- Area permukaan bumi yg memiliki karakteristik khusus, berbeda dari area lain.
-- Perbedaan dpt berupa fisik, sosial, ekonomi, budaya
+### Konsep
+| <center>Istilah</center> | <center>Pengertian</center>                                                                                                               |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Ruang                    | Tmpt di permukaan bumi yg mencakup <mark style="background:#d4b106">daratan, perairan, udara beserta seluruh aktivitas</mark> di dalamnya |
+| Daerah                   | Bagian permukaan bumi yg punya <mark style="background:#d4b106">batas tertentu</mark>                                                     |
+| Wilayah                  | Bagian permukaan bumi yg punya <mark style="background:#d4b106">karakteristik tertentu shg dpt dibedakan</mark> dgn wilayah lain          |
+| Kawasan                  | <mark style="background:#d4b106">Bagian wilayah</mark> yg punya <mark style="background:#d4b106">fungsi, peruntukan khusus</mark>         |
+| Lingkungan               | Keseluruhan unsur <mark style="background:#d4b106">biotik, abiotik</mark>                                                                 |
 ### Wilayah
-| <center>Jenis</center> | <center>Pengertian</center>                                                                                                                                             | <center>Ciri-ciri</center>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | <center>Contoh</center>                                                            |
-| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| Formal (homogen)       | <mark style="background:#d4b106">Kesamaan</mark> karakter (fisik, sosial, politik, etc)                                                                                 | - Homogen (seragam)<br>- <mark style="background:#d4b106">Statis</mark> (tetap)<br>- Ada wilayah <mark style="background:#d4b106">inti, peralihan</mark>                                                                                                                                                                                                                                                                                                                                                        | - Pegunungan<br>- Pedesaan<br>- Dataran rendah/tinggi<br>- Pertanian               |
-| Nodal (fungsional)     | - Saling <mark style="background:#d4b106">berhubungan, bergantung</mark> dgn adanya pusat<br>- Lbh menekankan <mark style="background:#d4b106">aktivitas manusia</mark> | - Ada <mark style="background:#d4b106">pergerakan</mark> materi (barang/jasa), ide, info, manusia<br>- Ada wilayah <mark style="background:#d4b106">pusat, pemusatan (aglomerasi wilayah)</mark><br>- Ada <mark style="background:#d4b106">rute transportasi</mark> tmpt tukar menukar<br>- <mark style="background:#d4b106">Dinamis</mark> (makin luas)<br>- Heterogen<br>- Ada wilayah <mark style="background:#d4b106">berhierarki</mark><br>- Umumnya di <mark style="background:#d4b106">pusat kota</mark> | - Jabodetabek<br>- Gerbangkertosusila<br>- Surabaya                                |
-| Vernakuler             | <mark style="background:#d4b106">Persepsi</mark> masyarakat                                                                                                             | Berbeda menurut pandangan masyarakat                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | - Kota Hujan $\to$ Bogor<br>- Kota Pahlawan $\to$ Surabaya<br>- Kota Pelajar $\to$ |
-#### Wilayah Perencanaan (Program)
-Perencanaan tata ruang, utk mencapai <mark style="background:#9254de">tujuan pembangunan</mark>
-- <mark style="background:#9254de">Ex:</mark> Kawasan Strategis Nasional (KSN), Kawasan Strategis Pariwisata Nasional (KSPN), IKN
-#### Wilayah Vernacular (Persepsi)
-Berdasarkan <mark style="background:#9254de">persepsi</mark> masyarakat, tk selalu jelas
-- Ex: Bogor $\to$ Kota Hujan, Surabaya $\to$ Kota Pahlawan, Yogyakarta $\to$ Kota Pelajar
+| <center>Wilayah</center> | <center>Pengertian</center>                                                                                                                                             | <center>Ciri-ciri</center>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | <center>Contoh</center>                                                                  |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Formal (homogen)         | <mark style="background:#d4b106">Kesamaan</mark> karakter (fisik, sosial, politik, etc)                                                                                 | - Homogen (seragam)<br>- <mark style="background:#d4b106">Statis</mark> (tetap)<br>- Ada wilayah <mark style="background:#d4b106">inti, peralihan</mark>                                                                                                                                                                                                                                                                                                                                                        | - Pegunungan<br>- Pedesaan<br>- Dataran rendah/tinggi<br>- Pertanian                     |
+| Nodal (fungsional)       | - Saling <mark style="background:#d4b106">berhubungan, bergantung</mark> dgn adanya pusat<br>- Lbh menekankan <mark style="background:#d4b106">aktivitas manusia</mark> | - Ada <mark style="background:#d4b106">pergerakan</mark> materi (barang/jasa), ide, info, manusia<br>- Ada wilayah <mark style="background:#d4b106">pusat, pemusatan (aglomerasi wilayah)</mark><br>- Ada <mark style="background:#d4b106">rute transportasi</mark> tmpt tukar menukar<br>- <mark style="background:#d4b106">Dinamis</mark> (makin luas)<br>- Heterogen<br>- Ada wilayah <mark style="background:#d4b106">berhierarki</mark><br>- Umumnya di <mark style="background:#d4b106">pusat kota</mark> | - Jabodetabek<br>- Gerbangkertosusila<br>- Surabaya                                      |
+| Vernakuler               | <mark style="background:#d4b106">Persepsi</mark> masyarakat                                                                                                             | <mark style="background:#d4b106">Berbeda</mark> menurut pandangan masyarakat                                                                                                                                                                                                                                                                                                                                                                                                                                    | - Kota Hujan $\to$ Bogor<br>- Kota Pahlawan $\to$ Surabaya<br>- Kota Pelajar $\to$ Jogja |
 ### Perwilayahan (Regionalisasi)
-Mengidentifikasi, mengelompokkan wilayah berdasarkan persamaan, perbedaan karakteristik
-#### Perwilayahan Formal (Homogen)
-- Berdasarkan data spasial, statistik
-- Ex: provinsi terpadat spt Jabar, Jatim, Banten
-#### Perwilayahan Nodal (Fungsional)
-- Pusat punya pengaruh pd wilayah sekitar
-- Ex: Surabaya sbg pusat berhubungan dgn Gresik, Bangkalan, Mojokerto, Sidoarjo, Lamongan dlm Gerbangkertosusila
-#### Perwilayahan Perencanaan (Program)
-- Mengacu pd tata ruang, kebijakan pembangunan
-- Ex: pengembangan industri hijau di Kalut
+Mengidentifikasi, <mark style="background:#d4b106">mengelompokkan</mark> wilayah berdasarkan <mark style="background:#d4b106">persamaan, perbedaan karakteristik</mark>
+#### ==Ciri-Ciri==
+- ==Punya dasar pengelompokkan==
+- ==Menghasilkan wilayah2 dgn karakteristik tertentu==
+- ==Mempermudah pengelolaan, perencanaan pembangunan==
+- ==Batas wilayah dpt berbeda sesuai tujuan pengelompokkan==
+#### Jenis
+| <center>Perwilayahan</center> | <center>Pengertian</center>                                                              |
+| ----------------------------- | ---------------------------------------------------------------------------------------- |
+| Formal                        | Berdasarkan <mark style="background:#9254de">kesamaan</mark> karakteristik               |
+| Fungsional (nodal)            | Berdasarkan <mark style="background:#9254de">hubungan</mark> antartempat, pusat kegiatan |
 ## Pengembangan Wilayah
-### Tujuan
-- Pemerataan pertumbuhan
-- Stabilitas ekonomi nasional
-- Efisiensi pertumbuhan
-### Prinsip
-- Mendorong perkembangan wilayah sekitar, gk hanya sendiri
-- Butuh kerjasama multisektor, antarwilayah
-- Bersifat integral (mengintegrasikan daerah2 wilayah)
-- Mekanisme pasar, kondisi ekonomi jadi pertimbangan
 ### Teori
 #### Kutub Pertumbuhan (Francois Perroux)
 Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu (kutub) dgn aktivitas <mark style="background:#9254de">ekonomi tinggi,</mark> <mark style="background:#9254de">mendorong</mark> perkembangan wilayah <mark style="background:#9254de">sekitar</mark>
