@@ -25,7 +25,26 @@ Mengidentifikasi, <mark style="background:#d4b106">mengelompokkan</mark> wilayah
 | ----------------------------- | ---------------------------------------------------------------------------------------- |
 | Formal                        | Berdasarkan <mark style="background:#9254de">kesamaan</mark> karakteristik               |
 | Fungsional (nodal)            | Berdasarkan <mark style="background:#9254de">hubungan</mark> antartempat, pusat kegiatan |
+#### Manfaat
+- Mempermudah perencanaan pembangunan
+- Mengetahui potensi, masalah tiap wilayah
+- Mempermudah pengelolaan sumber daya
+- Mengurangi kesenjangan
+- Membantu menentukan prioritas pembangunan
 ## Pengembangan Wilayah
+### Tujuan
+- Kesejahteraan, kualitas hidup
+- Mengurangi kesenjangan
+- Meningkatkan laper, pendapatan
+- Mengembangkan potensi
+### Faktor
+| <center>Fisik</center> | <center>Non-fisik</center> |
+| ---------------------- | -------------------------- |
+| Kondisi topografi      | Kualitas SDM               |
+| Kesuburan tanah        | Pendidikan                 |
+| Ketersediaan air       | Teknologi                  |
+| Iklim, cuaca           | Ekonomi                    |
+| SDA                    | Kebijakan                  |
 ### Teori
 #### Kutub Pertumbuhan (Francois Perroux)
 Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu (kutub) dgn aktivitas <mark style="background:#9254de">ekonomi tinggi,</mark> <mark style="background:#9254de">mendorong</mark> perkembangan wilayah <mark style="background:#9254de">sekitar</mark>
@@ -75,8 +94,7 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 | K3 (Pasar)            | Pasar barang/jasa      | Dpt memengaruhi 1/3 bagian dr masing2 wilayah tetangga | ![[Pasted image 20260818132000.png\|249]] |
 | K4 (Transportasi)     | Jalur lalu lintas      | 1/2 wilayah tetangga                                   | ![[Pasted image 20260818132020.png\|249]] |
 | K7 (Administrasi)     | Pemerintahan           | Seluruh (1) bagian wilayah tetangga                    | ![[Pasted image 20260818132040.png\|248]] |
-## Additional Infos
-### Pusat Pertumbuhan di Jatim
+## Pusat Pertumbuhan (Jatim)
 #### Surabaya (Pusat)
 ##### Alasan
 - <mark style="background:#affad1">Ibukota</mark> Jatim, kota <mark style="background:#affad1">terbesar kedua</mark> di Indonesia
