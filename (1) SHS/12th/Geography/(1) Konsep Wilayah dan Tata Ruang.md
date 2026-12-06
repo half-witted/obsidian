@@ -25,18 +25,18 @@ Mengidentifikasi, <mark style="background:#d4b106">mengelompokkan</mark> wilayah
 | ----------------------------- | ---------------------------------------------------------------------------------------- |
 | Formal                        | Berdasarkan <mark style="background:#9254de">kesamaan</mark> karakteristik               |
 | Fungsional (nodal)            | Berdasarkan <mark style="background:#9254de">hubungan</mark> antartempat, pusat kegiatan |
-#### Manfaat
-- Mempermudah perencanaan pembangunan
-- Mengetahui potensi, masalah tiap wilayah
-- Mempermudah pengelolaan sumber daya
-- Mengurangi kesenjangan
-- Membantu menentukan prioritas pembangunan
+#### ==Manfaat==
+- ==Mempermudah perencanaan pembangunan==
+- ==Mengetahui potensi, masalah tiap wilayah==
+- ==Mempermudah pengelolaan sumber daya==
+- ==Mengurangi kesenjangan==
+- ==Membantu menentukan prioritas pembangunan==
 ## Pengembangan Wilayah
-### Tujuan
-- Kesejahteraan, kualitas hidup
-- Mengurangi kesenjangan
-- Meningkatkan laper, pendapatan
-- Mengembangkan potensi
+### ==Tujuan==
+- ==Kesejahteraan, kualitas hidup==
+- ==Mengurangi kesenjangan==
+- ==Meningkatkan laper, pendapatan==
+- ==Mengembangkan potensi==
 ### Faktor
 | <center>Fisik</center> | <center>Non-fisik</center> |
 | ---------------------- | -------------------------- |
@@ -71,11 +71,11 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 - <mark style="background:#affad1">Produsen tersebar, konsumen terkonsentrasi</mark>
 ![[Pasted image 20260817221852.png|376]]
 ##### Lokasi Optimum (Alfred Weber)
-| <center>Industri</center> | <center>Lokasi</center>                                                          | <center>Pertimbangan</center>                                                  | <center>Contoh</center>                |
-| ------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | -------------------------------------- |
-| *Raw-Material Oriented*   | Dkt bahan baku (susu segar) $\to$ sekali angkut harus banyak biar murah (klasik) | Bahan baku berat, mdh rusak, sulit/mahal diangkut, butuh pengelolaan segera    | Pengalengan ikan, hasil kebun, tambang |
-| *Market-Oriented*         | Dkt pasar (roti)                                                                 | - Produk mdh rusak, butuh cepet kirim<br>- Konsumen bth cepet *(fast product)* | Mebel, makan minum, pakaian            |
-| *Footloose*               | Seimbang (baju)                                                                  | Keduanya seimbang                                                              | Otomotif, elektronik,                  |
+| <center>Industri</center> | <center>Lokasi</center>                                                                                                  | <center>Pertimbangan</center>                                                  | <center>Contoh</center>                |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | -------------------------------------- |
+| *Raw-Material Oriented*   | <mark style="background:#affad1">Dkt bahan baku</mark> (susu segar) $\to$ sekali angkut harus banyak biar murah (klasik) | Bahan baku berat, mdh rusak, sulit/mahal diangkut, butuh pengelolaan segera    | Pengalengan ikan, hasil kebun, tambang |
+| *Market-Oriented*         | <mark style="background:#affad1">Dkt pasar</mark>                                                                        | - Produk mdh rusak, butuh cepet kirim<br>- Konsumen bth cepet *(fast product)* | Mebel, makan minum, pakaian            |
+| *Footloose*               | <mark style="background:#affad1">Seimbang</mark>                                                                         | Keduanya seimbang                                                              | Otomotif, elektronik,                  |
 - Fokus: <mark style="background:#affad1">lokasi industri</mark>
 - Bertujuan utk <mark style="background:#affad1">meminimalkan biaya</mark>
 - Pertimbangan utama: <mark style="background:#affad1">transportasi, tenaga kerja, aglomerasi (pemusatan)</mark>
@@ -97,35 +97,21 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 ## Pusat Pertumbuhan (Jatim)
 ### Madiun (Calon)
 #### Alasan
-- Menghubungkan <mark style="background:#affad1">Jatim-Jateng</mark>
-- <mark style="background:#affad1">PT INKA: satu2nya pabrik</mark> pembuatan <mark style="background:#affad1">kereta api terbesar di Asia Tenggara</mark>
+- Menghubungkan <mark style="background:#9254de">Jatim-Jateng</mark>
+- <mark style="background:#9254de">PT INKA: satu2nya pabrik</mark> pembuatan kereta api di Indo, terbesar di <mark style="background:#9254de">Asia Tenggara</mark>
 #### Teori
-| <center>Teori</center> | <center>Penjelasan</center>                                                                                                                               |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Kutub pertumbuhan      | 1. Faktor<br>    - Pusat kegiatan ekonomi: PT INKA<br>	- Aksesibilitas: Jatim dgn Jateng<br>	- Kondisi geografis: posisi strategis di jalur rel utama<br> |
-|                        |                                                                                                                                                           |
-
-###### Kutub Pertumbuhan
-- Faktor:
-	- Pusat kegiatan ekonomi: <mark style="background:#fdbfff">PT INKA</mark>
-	- Aksesibilitas: <mark style="background:#fdbfff">Jatim dgn Jateng</mark>
-	- Kondisi geografis: posisi strategis di <mark style="background:#fdbfff">jalur rel utama</mark>
-- Ciri-ciri:
-	- *Interconnected* kegiatan ekonomi: <mark style="background:#fdbfff">industri kereta api dgn industri pendukung</mark> (logam, komponen, etc)
-	- <mark style="background:#fdbfff"><em>Multiplier effect:</em></mark> PT INKA butuh pekerja $\to$ pekerja digaji $\to$ muncul usaha2
-	- Mendorong hinterland
-###### Lokasi Optimum
-<mark style="background:#fdbfff"><em>Footlose industry: lokasi di rel utama</em></mark> $\to$ biaya <mark style="background:#fdbfff">transportasi produk</mark> (kereta api: otomotif) ke seluruh Indo relatif <mark style="background:#fdbfff">seimbang</mark>
-###### Lokasi Sentral
-- <mark style="background:#fdbfff"><em>Range</em> lbh menonjol dr sisi jalur transportasi,</mark> bukan besar population threshold
-- K4: menghubungkan <mark style="background:#fdbfff">Jatim dgn Jateng,</mark> memengaruhi <mark style="background:#fdbfff">1/2 bagian</mark> wilayah tetangga
-#### Banyuwangi (Calon)
-##### Alasan
-- Penghubung <mark style="background:#affad1">Jawa-Bali</mark> melalui Pelabuhan Ketapang
-- <mark style="background:#affad1">Potensi pariwisata</mark> besar (Kawah Ijen, pantai2 selatan)
-- <mark style="background:#affad1">Bandara Blimbingsari</mark>
+| <center>Teori</center> | <center>Penjelasan</center>                                                                                                                                                                                                                                                                                                     |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kutub pertumbuhan      | - Pusat kegiatan ekonomi: <mark style="background:#9254de">PT INKA</mark><br>- Sumber daya: byk yg melintas $\to$ byk yg menetap<br>- Aksesibilitas: menghubungkan <mark style="background:#9254de">Jatim dgn Jateng</mark><br>- Kondisi geografis: posisi strategis di jalur <mark style="background:#9254de">rel utama</mark> |
+| Lokasi optimum         | *Footlose industry:* <mark style="background:#9254de">rel utama</mark> $\to$ biaya <mark style="background:#9254de">transportasi</mark> ke seluruh Indo relatif <mark style="background:#9254de">seimbang</mark>                                                                                                                |
+| Lokasi sentral         | - *Range:* menghubungkan <mark style="background:#9254de">2 kabupaten</mark><br>- K4: jalur <mark style="background:#9254de">rel utama</mark> $\to$ memengaruhi <mark style="background:#9254de">1/2 wilayah</mark> tetangga                                                                                                    |
+### Banyuwangi (Calon)
+#### Alasan
+- Penghubung <mark style="background:#9254de">Jawa-Bali</mark> melalui Pelabuhan Ketapang
+- <mark style="background:#9254de">Potensi pariwisata</mark> besar (Kawah Ijen, pantai2 selatan)
+- <mark style="background:#9254de">Bandara Blimbingsari</mark>
 - Wilayah <mark style="background:#affad1">perkebunan</mark> (kopi, kakao), <mark style="background:#affad1">perikanan</mark>
-##### Teori
+#### Teori
 ###### Kutub Pertumbuhan
 - Faktor:
 	- Pusat kegiatan ekonomi: <mark style="background:#fdbfff">Kawah Ijen, pantai2 selatan, Pelabuhan Ketapang</mark>
