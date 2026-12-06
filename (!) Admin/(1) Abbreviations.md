@@ -48,4 +48,5 @@ abbr:
   - "MK: Mahkamah Konstitusi"
   - "KY: Komisi Yudisial"
   - "MA: Mahkamah Agung"
+  - "INKA: Industri Kereta Api"
 ---

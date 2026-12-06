@@ -64,13 +64,13 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 | *Spread effect*         | Pertumbuhan <mark style="background:#affad1">menyebar</mark> ke wilayah <mark style="background:#affad1">sekitar</mark>                        | Pabrik dibangun $\to$ aksesibilitas diperbaiki hg wilayah sekitar $\to$ usaha2 baru muncul $\to$ wilayah sekitar ikut berkembang    |
 | *Trickling down effect* | <mark style="background:#affad1">Investasi mengalir</mark> ke wilayah <mark style="background:#affad1">lbh rendah</mark>                       | Pusat berkembang $\to$ perusahaan buka cabang di wilayah sekitar $\to$ investasi, laper masuk ke wilayah sekitar                    |
 | *Backwash effect*       | <mark style="background:#affad1">Tenaga kerja, modal tertarik</mark> ke pusat $\to$ <mark style="background:#affad1">sekitar tertinggal</mark> | Pusat berkembang $\to$ orang2 dri wilayah sekitar pindah ke pusat $\to$ modal, tenaga kerja terkumpul $\to$ wilayah asal kehilangan |
-#### Teori Lokasi
-##### Teori Klasik/Sewa Tanah (Von Thunen)
+#### Lokasi
+##### Klasik/Sewa Tanah (Von Thunen)
 - Fokus: <mark style="background:#affad1">lokasi pertanian</mark>
 - Jarak <mark style="background:#affad1">jauh</mark> $\to$ <mark style="background:#affad1">transportasi</mark> lbh <mark style="background:#affad1">tinggi</mark>
 - <mark style="background:#affad1">Produsen tersebar, konsumen terkonsentrasi</mark>
 ![[Pasted image 20260817221852.png|376]]
-##### Teori Lokasi Optimum (Alfred Weber)
+##### Lokasi Optimum (Alfred Weber)
 | <center>Industri</center> | <center>Lokasi</center>                                                          | <center>Pertimbangan</center>                                                  | <center>Contoh</center>                |
 | ------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | -------------------------------------- |
 | *Raw-Material Oriented*   | Dkt bahan baku (susu segar) $\to$ sekali angkut harus banyak biar murah (klasik) | Bahan baku berat, mdh rusak, sulit/mahal diangkut, butuh pengelolaan segera    | Pengalengan ikan, hasil kebun, tambang |
@@ -80,7 +80,7 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 - Bertujuan utk <mark style="background:#affad1">meminimalkan biaya</mark>
 - Pertimbangan utama: <mark style="background:#affad1">transportasi, tenaga kerja, aglomerasi (pemusatan)</mark>
 ![[Pasted image 20260817221912.png|392]]
-##### Teori Lokasi Sentral (Walter Christaller)
+##### Lokasi Sentral (Walter Christaller)
 ![[Pasted image 20260817233248.png|303]]
 - Hierarki dan lokasi pusat pelayanan/kota
 - <mark style="background:#affad1">Tempat sentral:</mark> pusat yg <mark style="background:#affad1">menyediakan barang/jasa</mark> bagi wilayah sekitar
@@ -95,59 +95,16 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 | K4 (Transportasi)     | Jalur lalu lintas      | 1/2 wilayah tetangga                                   | ![[Pasted image 20260818132020.png\|249]] |
 | K7 (Administrasi)     | Pemerintahan           | Seluruh (1) bagian wilayah tetangga                    | ![[Pasted image 20260818132040.png\|248]] |
 ## Pusat Pertumbuhan (Jatim)
-#### Surabaya (Pusat)
-##### Alasan
-- <mark style="background:#affad1">Ibukota</mark> Jatim, kota <mark style="background:#affad1">terbesar kedua</mark> di Indonesia
-- Pelabuhan <mark style="background:#affad1">Tanjung Perak</mark>
-- <mark style="background:#affad1">Pusat</mark> industri besar (SIER), perdagangan, jasa keuangan, pendidikan tinggi (ITS, Unair)
-- <mark style="background:#affad1">Infrastruktur transportasi</mark> lengkap (bandara, pelabuhan, tol, etc)
-##### Teori
-###### Kutub Pertumbuhan
-- Faktor:
-	- Pusat kegiatan ekonomi: <mark style="background:#fdbfff">SIER</mark>
-	- Sumber daya: <mark style="background:#fdbfff">SDM terdidik, modal besar</mark>
-	- Aksesibilitas: <mark style="background:#fdbfff">Tanjung Perak, Juanda, etc</mark>
-	- Kondisi geografis: <mark style="background:#fdbfff">pesisir, jalur strategis nasional</mark>
-- Ciri-ciri:
-	- *Interconnected* kegiatan ekonomi
-	- <mark style="background:#fdbfff"><em>Multiplier effect:</em></mark> pembangunan industri $\to$ butuh pekerja $\to$ dpt gaji $\to$ muncul usaha2 di sekitar
-	- Mendorong hinterland: <mark style="background:#fdbfff">Gerbangkertosusila</mark>
-- Dampak:
-	- *Spread effect:* <mark style="background:#fdbfff">infrastruktur menyebar</mark> ke kota2 satelit
-	- *Trickling down effect:* perusahaan2 buka <mark style="background:#fdbfff">cabang ke sekitar</mark>
-###### Lokasi Optimum
-<mark style="background:#fdbfff"><em>Market-oriented industry:</em> dkt pasar besar, punya pelabuhan</mark> sbg jalur <mark style="background:#fdbfff">distribusi</mark> bahan baku, produk $\to$ <mark style="background:#fdbfff">ekspor-impor minim</mark>
-###### Lokasi Sentral
-- <mark style="background:#fdbfff"><em>Population threshold</em> sgt terpenuhi:</mark> kota terpadat ke-2 di Indo
-- <mark style="background:#fdbfff"><em>Range</em> sgt luas:</mark> mencakup seluruh Jatim
-- K7: <mark style="background:#fdbfff">ibukota,</mark> pengaruh mencakup <mark style="background:#fdbfff">seluruh (1) bagian</mark> wilayah tetangga
-- K3: menyediakan <mark style="background:#fdbfff">barang/jasa terlengkap</mark>
-#### Kediri (Calon)
-##### Alasan
-- Di <mark style="background:#affad1">tengah2 Jatim</mark> $\to$ titik hubung utara (Surabaya), selatan/barat (Tulungagung, Nganjuk, etc)
-- Industri besar <mark style="background:#affad1">(Gudang Garam)</mark> jdi *leading actor* $\to$ <mark style="background:#affad1"><em>multiplier effect</em></mark> ekonomi lokal
-- Pertanian subur (dilalui Brantas)
-##### Teori
-###### Kutub Pertumbuhan
-- Faktor:
-	- Pusat kegiatan ekonomi: <mark style="background:#fdbfff">Gudang Garam</mark>
-	- Sumber daya: <mark style="background:#fdbfff">tembakau, tebu</mark>
-	- Kondisi geografis: dilalui <mark style="background:#fdbfff">Brantas</mark> $\to$ <mark style="background:#fdbfff">tanah subur</mark>
-- Ciri-ciri:
-	- *Interconnected* kegiatan ekonomi: <mark style="background:#fdbfff">industri rokok dgn pertanian tembakau</mark>
-	- <mark style="background:#fdbfff"><em>Multiplier effect:</em></mark> pabrik rokok buka laper $\to$ pekerja digaji $\to$ muncul usaha2
-	- Mendorong hinterland: <mark style="background:#fdbfff">Tulungagung, Nganjuk, Blitar</mark> melalui <mark style="background:#fdbfff"><em>spread effect, trickling down effect</em></mark>
-###### Lokasi Optimum
-<mark style="background:#fdbfff"><em>Raw-material oriented industry:</em> lokasi industri</mark> rokok dkt dgn <mark style="background:#fdbfff">bahan baku</mark> (tembakau) yg <mark style="background:#fdbfff">berat</mark> dan <mark style="background:#fdbfff">perlu cepet diproses</mark>
-###### Lokasi Sentral
-- <mark style="background:#fdbfff"><em>Population threshold</em> terpenuhi</mark> utk <mark style="background:#fdbfff">orde menengah</mark>
-- <mark style="background:#fdbfff">Range luas:</mark> mencakup <mark style="background:#fdbfff">kabupaten2</mark> sekitar <mark style="background:#fdbfff">sebelum penduduk menjangkau Surabaya</mark> (orde lbh tinggi)
-- K3: memengaruhi <mark style="background:#fdbfff">1/3 bagian</mark> wilayah tetangga dlm <mark style="background:#fdbfff">distribusi barang/jasa</mark>
-#### Madiun (Calon)
-##### Alasan
+### Madiun (Calon)
+#### Alasan
 - Menghubungkan <mark style="background:#affad1">Jatim-Jateng</mark>
 - <mark style="background:#affad1">PT INKA: satu2nya pabrik</mark> pembuatan <mark style="background:#affad1">kereta api terbesar di Asia Tenggara</mark>
-##### Teori
+#### Teori
+| <center>Teori</center> | <center>Penjelasan</center>                                                                                                                               |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kutub pertumbuhan      | 1. Faktor<br>    - Pusat kegiatan ekonomi: PT INKA<br>	- Aksesibilitas: Jatim dgn Jateng<br>	- Kondisi geografis: posisi strategis di jalur rel utama<br> |
+|                        |                                                                                                                                                           |
+
 ###### Kutub Pertumbuhan
 - Faktor:
 	- Pusat kegiatan ekonomi: <mark style="background:#fdbfff">PT INKA</mark>
@@ -179,6 +136,6 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 	- *Interconnected* kegiatan ekonomi: <mark style="background:#fdbfff">pariwisata dgn perhotelan</mark>
 ###### Lokasi Optimum
 Raw-material oriented industry: sektor pariwisata, perkebunan dekat SDA (objek wisata, kebun) yg tk bisa dipindah
-###### Teori Lokasi Sentral
+###### Lokasi Sentral
 - <mark style="background:#fdbfff"><em>Range</em> lbh menonjol dr sisi jalur transportasi,</mark> bukan besar population threshold
 - K4: menghubungkan<mark style="background:#fdbfff"> Jawa-Bali,</mark> memengaruhi <mark style="background:#fdbfff">1/2 bagian</mark> wilayah tetangga
