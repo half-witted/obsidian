@@ -39,9 +39,11 @@
 #### Kuantitatif
 ![[(2) Pola Keruangan Desa dan Kota-1796548456523.png|398]]
 #### Kualitatif
-| <center>Tahap</center> | <center>Pengertian</center>                            |
-| ---------------------- | ------------------------------------------------------ |
-| Eopolis                | - Desa yg berkembang<br>- Menunjukkan ciri2 kota       |
-| Polis                  | Kota yg msh memiliki ciri2, sifat agraris              |
-| Metropolis             | Kota besar yg perekonomiannya sdh mengarah ke industri |
-|                        |                                                        |
+| <center>Tahap</center> | <center>Pengertian</center>                                            |
+| ---------------------- | ---------------------------------------------------------------------- |
+| Eopolis                | - Desa yg berkembang<br>- Menunjukkan ciri2 kota                       |
+| Polis                  | Kota yg msh memiliki ciri2, sifat agraris                              |
+| Metropolis             | Kota besar yg perekonomiannya sdh mengarah ke industri                 |
+| Megalopolis            | Gabungan kota2 metropolis $\to$ membentuk jalur perkotaan              |
+| Tyranopolis            | - Kemunduran kota<br>- Punya byk masalah: kemacetan, kriminalitas, etc |
+| Nekropolis             | Kota mati                                                              |
