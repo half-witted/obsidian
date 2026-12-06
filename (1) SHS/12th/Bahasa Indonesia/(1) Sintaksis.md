@@ -27,7 +27,15 @@ Berisi $\geq$ 1 predikat, bisa ada subjek atau tk
 | Objek                   | <mark style="background:#d4b106">Diperbuat</mark> sesuatu oleh objek                               | Ciri-ciri<br>- Lgsg di <mark style="background:#d4b106">belakang predikat</mark><br>- <mark style="background:#d4b106">Gk didahului preposisi</mark><br>- Dpt jadi <mark style="background:#d4b106">subjek pd kalimat pasif</mark>                                                                                                                                                                                                                                                                                                                                                                   |
 | Keterangan              | Memberikan informasi lbh lanjut                                                                    | 1. Ciri-ciri<br>    - Dpt berupa <mark style="background:#d4b106">frasa, kata, anak kalimat, negasi</mark><br>	- Berupa <mark style="background:#d4b106">frasa</mark> ditandai oleh <mark style="background:#d4b106">preposisi</mark><br>	- Berupa <mark style="background:#d4b106">anak kalimat</mark> ditandai oleh <mark style="background:#d4b106">konjungsi</mark><br>	- Bisa di <mark style="background:#d4b106">awal, akhir</mark><br>2. Jenis<br>    - Waktu: kemarin, setelah, saat<br>	- Tempat: di, pd, dlm<br>	- Cara: dgn<br>	- Alasan: karena, lantaran<br>	- Syarat: jika, seandainya |
 | Pelengkap               | Keterangan tambahan                                                                                | Ciri-ciri<br>- Melengkapi predikat<br>- Gk dpt jd subjek pd kalimat pasif<br>- Opsional<br>- <mark style="background:#d4b106">Setelah predikat transitif</mark>                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-## Kalimat 
+## Kalimat Efektif
+Menyampaikan maksud scr tepat, jelas, singkat, mudah dipahami
+### Ciri-Ciri
+| <center>Ciri-ciri</center> | <center>Contoh</center>                                                                       |
+| -------------------------- | --------------------------------------------------------------------------------------------- |
+| Kesepadanan struktur       | - ~~Bagi seluruh siswa harus mengikuti upacara.~~<br>- Seluruh siswa harus mengikuti upacara. |
+| Kehematan kata             | - ~~Para siswa-siswa sedang belajar.~~<br>- Para siswa sedang belajar.                        |
+| Kesejajaran (paralelisme)  | - ~~Kegiatan itu meliputi membaca, menulis, dan perhitu~~                                     |
+
 ## Inti Kalimat dan Inti dari Kalimat
 |                   | <center>Analisis</center>              | <center>Output</center>                      | <center>Fungsi</center>           |
 | ----------------- | -------------------------------------- | -------------------------------------------- | --------------------------------- |
