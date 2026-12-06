@@ -2,6 +2,10 @@
 - Area permukaan bumi yg memiliki karakteristik khusus, berbeda dari area lain.
 - Perbedaan dpt berupa fisik, sosial, ekonomi, budaya
 ### Wilayah
+|     |     |
+| --- | --- |
+|     |     |
+
 #### Wilayah Formal (Homogen)
 - Berdasarkan <mark style="background:#9254de">kesamaan karakteristik</mark> (fisik, sosial, politik, ekonomi, etc)
 - <mark style="background:#9254de">Ex:</mark> pegunungan, pedesaan, dataran rendah/tinggi, pertanian, perkebunan
