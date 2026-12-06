@@ -100,28 +100,20 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 - Menghubungkan <mark style="background:#9254de">Jatim-Jateng</mark>
 - <mark style="background:#9254de">PT INKA: satu2nya pabrik</mark> pembuatan kereta api di Indo, terbesar di <mark style="background:#9254de">Asia Tenggara</mark>
 #### Teori
-| <center>Teori</center> | <center>Penjelasan</center>                                                                                                                                                                                                                                                                                                     |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Kutub pertumbuhan      | - Pusat kegiatan ekonomi: <mark style="background:#9254de">PT INKA</mark><br>- Sumber daya: byk yg melintas $\to$ byk yg menetap<br>- Aksesibilitas: menghubungkan <mark style="background:#9254de">Jatim dgn Jateng</mark><br>- Kondisi geografis: posisi strategis di jalur <mark style="background:#9254de">rel utama</mark> |
-| Lokasi optimum         | *Footlose industry:* <mark style="background:#9254de">rel utama</mark> $\to$ biaya <mark style="background:#9254de">transportasi</mark> ke seluruh Indo relatif <mark style="background:#9254de">seimbang</mark>                                                                                                                |
-| Lokasi sentral         | - *Range:* menghubungkan <mark style="background:#9254de">2 kabupaten</mark><br>- K4: jalur <mark style="background:#9254de">rel utama</mark> $\to$ memengaruhi <mark style="background:#9254de">1/2 wilayah</mark> tetangga                                                                                                    |
+| <center>Teori</center> | <center>Penjelasan</center>                                                                                                                                                                                                                                              |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Kutub pertumbuhan      | - Pusat kegiatan ekonomi: <mark style="background:#9254de">PT INKA</mark><br>- Aksesibilitas: menghubungkan <mark style="background:#9254de">Jatim dgn Jateng</mark><br>- Kondisi geografis: posisi strategis di jalur <mark style="background:#9254de">rel utama</mark> |
+| Lokasi optimum         | *Footlose industry:* <mark style="background:#9254de">rel utama</mark> $\to$ biaya <mark style="background:#9254de">transportasi</mark> ke seluruh Indo relatif <mark style="background:#9254de">seimbang</mark>                                                         |
+| Lokasi sentral         | - *Range:* menghubungkan <mark style="background:#9254de">2 kabupaten</mark><br>- K4: jalur <mark style="background:#9254de">rel utama</mark> $\to$ memengaruhi <mark style="background:#9254de">1/2 wilayah</mark> tetangga                                             |
 ### Banyuwangi (Calon)
 #### Alasan
 - Penghubung <mark style="background:#9254de">Jawa-Bali</mark> melalui Pelabuhan Ketapang
 - <mark style="background:#9254de">Potensi pariwisata</mark> besar (Kawah Ijen, pantai2 selatan)
 - <mark style="background:#9254de">Bandara Blimbingsari</mark>
-- Wilayah <mark style="background:#affad1">perkebunan</mark> (kopi, kakao), <mark style="background:#affad1">perikanan</mark>
+- Wilayah <mark style="background:#9254de">perkebunan</mark> (kopi, kakao), <mark style="background:#9254de">perikanan</mark>
 #### Teori
-###### Kutub Pertumbuhan
-- Faktor:
-	- Pusat kegiatan ekonomi: <mark style="background:#fdbfff">Kawah Ijen, pantai2 selatan, Pelabuhan Ketapang</mark>
-	- Sumber daya: <mark style="background:#fdbfff">potensi wisata, perkebunan kopi/kakao</mark>
-	- Aksesibilitas: <mark style="background:#fdbfff">Bandara Blimbingsari, Pelabuhan Ketapang</mark>
-	- Kondisi Geografis: <mark style="background:#fdbfff">ujung timur Jawa, berbatasan dgn Bali</mark>
-- Ciri-ciri: 
-	- *Interconnected* kegiatan ekonomi: <mark style="background:#fdbfff">pariwisata dgn perhotelan</mark>
-###### Lokasi Optimum
-Raw-material oriented industry: sektor pariwisata, perkebunan dekat SDA (objek wisata, kebun) yg tk bisa dipindah
-###### Lokasi Sentral
-- <mark style="background:#fdbfff"><em>Range</em> lbh menonjol dr sisi jalur transportasi,</mark> bukan besar population threshold
-- K4: menghubungkan<mark style="background:#fdbfff"> Jawa-Bali,</mark> memengaruhi <mark style="background:#fdbfff">1/2 bagian</mark> wilayah tetangga
+| <center>Teori</center> | <center>Penjelasan</center>                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kutub pertumbuhan      | - Pusat kegiatan ekonomi: <mark style="background:#9254de">Kawah Ijen, pantai2 selatan, Pelabuhan Ketapang</mark><br>- Sumber daya: potensi <mark style="background:#9254de">wisata, perkebunan</mark> (kopi, kakao)<br>- Aksesibilitas: <mark style="background:#9254de">Bandara Blimbingsari, Pelabuhan Ketapang</mark><br>- Kondisi geografis: posisi strategis di yg menghubungkan <mark style="background:#9254de">Jawa dgn Bali</mark> |
+| Lokasi optimum         | *Raw-material oriented industry:* sektor pariwisata, perkebunan <mark style="background:#9254de">dekat SDA yg gk bisa dipindah</mark>                                                                                                                                                                                                                                                                                                        |
+| Lokasi sentral         | - *Range:* menghubungkan <mark style="background:#9254de">2 pulau</mark><br>- K4: <mark style="background:#9254de">Jawa-Bali</mark> $\to$ memengaruhi <mark style="background:#9254de">1/2 wilayah</mark> tetangga                                                                                                                                                                                                                           |
