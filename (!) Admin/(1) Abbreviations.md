@@ -49,4 +49,5 @@ abbr:
   - "KY: Komisi Yudisial"
   - "MA: Mahkamah Agung"
   - "INKA: Industri Kereta Api"
+  - "CBD: Center Business Disctrict"
 ---

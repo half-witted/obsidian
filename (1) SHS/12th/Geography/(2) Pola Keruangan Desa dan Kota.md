@@ -49,3 +49,22 @@
 | Nekropolis             | Kota mati                                                              |
 ### Pola Keruangan
 #### Konsentris (Burgess)
+| ![[(2) Pola Keruangan Desa dan Kota-1796551693512.png\|182]] | ![[(2) Pola Keruangan Desa dan Kota-1796551853461.png]] |
+| ------------------------------------------------------------ | ------------------------------------------------------- |
+
+| <center>No</center> | <center>Pengertian</center>        | <center>Penjelasan</center>                                                                                                                                                                                 |
+| ------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| <center>1</center>  | Inti kota (CBD)                    | - Fasilitas <mark style="background:#9254de">lengkap</mark> (toko, bank, kantor)<br>- Lahan sgt <mark style="background:#9254de">mahal</mark><br>- Kegiatan ekonomi utama                                   |
+| <center>2</center>  | Zona transisi                      | - Mulai mengalami <mark style="background:#9254de">penurunan kualitas</mark><br>- <mark style="background:#9254de">Slum, kejahatan</mark><br>- Industri <mark style="background:#9254de">ringan, tua</mark> |
+| <center>3</center>  | Pemukiman kelas rendah/buruh/kerja | Kondisi relatif sederhana                                                                                                                                                                                   |
+| <center>4</center>  | Pemukiman kelas menengah           |                                                                                                                                                                                                             |
+| <center>5</center>  | Pemukiman *elite*                  | Di pinggir karena punya alat <mark style="background:#9254de">transportasi pribadi</mark>                                                                                                                   |
+#### Sektoral (Homer Hoyt)
+| ![[(2) Pola Keruangan Desa dan Kota-1796552143401.png\|203]] | ![[(2) Pola Keruangan Desa dan Kota-1796552168564.png\|328x173]] |
+| ------------------------------------------------------------ | ---------------------------------------------------------------- |
+
+| <center>No</center> | <center>Pengertian</center> | <center>Penjelasan</center> |
+| ------------------- | --------------------------- | --------------------------- |
+| <center>1</center>  |                             |                             |
+| <center>2</center>  |                             |                             |
+|                     |                             |                             |
