@@ -60,6 +60,8 @@
 | <center>4</center>  | Pemukiman kelas menengah           |                                                                                                                                                                                                             |
 | <center>5</center>  | Pemukiman *elite*                  | Di pinggir karena punya alat <mark style="background:#9254de">transportasi pribadi</mark>                                                                                                                   |
 #### Sektoral (Homer Hoyt)
+Berkembang memanjang <mark style="background:#9254de">mengikuti jalur transportasi</mark> (jalan, sungai, rel)
+
 | ![[(2) Pola Keruangan Desa dan Kota-1796552143401.png\|203]] | ![[(2) Pola Keruangan Desa dan Kota-1796552168564.png\|328x173]] |
 | ------------------------------------------------------------ | ---------------------------------------------------------------- |
 
@@ -67,4 +69,6 @@
 | ------------------- | --------------------------- | --------------------------- |
 | <center>1</center>  |                             |                             |
 | <center>2</center>  |                             |                             |
-|                     |                             |                             |
+| <center>3</center>  |                             |                             |
+| <center>4</center>  |                             |                             |
+| <center>5</center>  |                             |                             |
