@@ -20,9 +20,28 @@
 #### Pola
 | <center>Pola</center>    | <center>Ilustrasi</center>                              | <center>Contoh</center> |
 | ------------------------ | ------------------------------------------------------- | ----------------------- |
-| Radial                   | ![[(2) Pola Keruangan Desa dan Kota-1796547985957.png]] |                         |
-| Tersebar                 | ![[(2) Pola Keruangan Desa dan Kota-1796547997539.png]] |                         |
-| Memanjang jalan          | ![[(2) Pola Keruangan Desa dan Kota-1796548004587.png]] |                         |
-| Memanjang sungai         |                                                         |                         |
-| Memanjang pantai         |                                                         |                         |
-| Memanjang pantai dan rel |                                                         |                         |
+| Radial                   | ![[(2) Pola Keruangan Desa dan Kota-1796548030380.png]] |                         |
+| Tersebar                 | ![[(2) Pola Keruangan Desa dan Kota-1796548038772.png]] |                         |
+| Memanjang jalan          | ![[(2) Pola Keruangan Desa dan Kota-1796548047545.png]] |                         |
+| Memanjang sungai         | ![[(2) Pola Keruangan Desa dan Kota-1796548055648.png]] |                         |
+| Memanjang pantai         | ![[(2) Pola Keruangan Desa dan Kota-1796548063692.png]] |                         |
+| Memanjang pantai dan rel | ![[(2) Pola Keruangan Desa dan Kota-1796548071621.png]] |                         |
+## Kota
+### Karakteristik
+1. *Mand land ratio* kecil
+2. Strata sosial ekonomi masyarakat heterogen
+3. Corak kehidupan yg materialistis
+4. Hubungan kekerabatan bersifat *gesselschaft* (patembayan)
+5. Aktivitas ekonomi didominasi oleh sektor industri, perdagangan, jasa
+6. Toleransi sosial tinggi
+7. Jarak sosial jauh
+### Klasifikasi
+#### Kuantitatif
+![[(2) Pola Keruangan Desa dan Kota-1796548456523.png|398]]
+#### Kualitatif
+| <center>Tahap</center> | <center>Pengertian</center>                            |
+| ---------------------- | ------------------------------------------------------ |
+| Eopolis                | - Desa yg berkembang<br>- Menunjukkan ciri2 kota       |
+| Polis                  | Kota yg msh memiliki ciri2, sifat agraris              |
+| Metropolis             | Kota besar yg perekonomiannya sdh mengarah ke industri |
+|                        |                                                        |
