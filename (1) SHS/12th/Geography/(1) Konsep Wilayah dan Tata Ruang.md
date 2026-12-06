@@ -2,28 +2,11 @@
 - Area permukaan bumi yg memiliki karakteristik khusus, berbeda dari area lain.
 - Perbedaan dpt berupa fisik, sosial, ekonomi, budaya
 ### Wilayah
-|     |     |
-| --- | --- |
-|     |     |
-
-#### Wilayah Formal (Homogen)
-- Berdasarkan <mark style="background:#9254de">kesamaan karakteristik</mark> (fisik, sosial, politik, ekonomi, etc)
-- <mark style="background:#9254de">Ex:</mark> pegunungan, pedesaan, dataran rendah/tinggi, pertanian, perkebunan
-##### Ciri-Ciri
-- <mark style="background:#9254de">Homogen</mark> (seragam)
-- <mark style="background:#9254de">Statis</mark> (tetap)
-- Ada wilayah <mark style="background:#9254de">inti, peralihan</mark>
-#### Wilayah Nodal (Fungsional)
-- Saling <mark style="background:#9254de">berhubungan, bergantung</mark> dgn adanya  <mark style="background:#9254de">pusat (lbh menekankan aktivitas manusia)</mark>
-- <mark style="background:#9254de">Ex:</mark> Jabodetabek, Gerbangkertosusila
-##### Ciri-Ciri
-- Ada <mark style="background:#9254de">pergerakan</mark> materi (barang/jasa), ide/informasi, manusia
-- Ada wilayah <mark style="background:#9254de">pusat, pemusatan (aglomerasi wilayah)</mark>
-- Ada <mark style="background:#9254de">rute transportasi</mark> tmpt tukar menukar
-- <mark style="background:#9254de">Dinamis (makin luas)</mark>
-- <mark style="background:#9254de">Heterogen</mark>
-- Ada wilayah <mark style="background:#9254de">berhierarki</mark>
-- Umumnya <mark style="background:#9254de">di pusat kota</mark>
+| <center>Jenis</center> | <center>Pengertian</center>                                                                                                                                             | <center>Ciri-ciri</center>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | <center>Contoh</center>                                              |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| Formal (homogen)       | <mark style="background:#d4b106">Kesamaan</mark> karakter (fisik, sosial, politik, etc)                                                                                 | - Homogen (seragam)<br>- <mark style="background:#d4b106">Statis</mark> (tetap)<br>- Ada wilayah <mark style="background:#d4b106">inti, peralihan</mark>                                                                                                                                                                                                                                                                                                                                                        | - Pegunungan<br>- Pedesaan<br>- Dataran rendah/tinggi<br>- Pertanian |
+| Nodal (fungsional)     | - Saling <mark style="background:#d4b106">berhubungan, bergantung</mark> dgn adanya pusat<br>- Lbh menekankan <mark style="background:#d4b106">aktivitas manusia</mark> | - Ada <mark style="background:#d4b106">pergerakan</mark> materi (barang/jasa), ide, info, manusia<br>- Ada wilayah <mark style="background:#d4b106">pusat, pemusatan (aglomerasi wilayah)</mark><br>- Ada <mark style="background:#d4b106">rute transportasi</mark> tmpt tukar menukar<br>- <mark style="background:#d4b106">Dinamis</mark> (makin luas)<br>- Heterogen<br>- Ada wilayah <mark style="background:#d4b106">berhierarki</mark><br>- Umumnya di <mark style="background:#d4b106">pusat kota</mark> | - Jabodetabek<br>- Gerbangkertosusila                                |
+| Perencanaan (program)  |                                                                                                                                                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |                                                                      |
 #### Wilayah Perencanaan (Program)
 Perencanaan tata ruang, utk mencapai <mark style="background:#9254de">tujuan pembangunan</mark>
 - <mark style="background:#9254de">Ex:</mark> Kawasan Strategis Nasional (KSN), Kawasan Strategis Pariwisata Nasional (KSPN), IKN
