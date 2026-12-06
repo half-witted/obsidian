@@ -65,6 +65,8 @@ Pertumbuhan <mark style="background:#9254de">terpusat</mark> pd lokasi tertentu 
 - Memiliki <mark style="background:#affad1">konsentrasi sumber daya</mark>
 - Mampu <mark style="background:#affad1">mendorong wilayah penyangga</mark>
 ##### Dampak
+![[(1) Konsep Wilayah dan Tata Ruang-1796569041959.png|732]]
+
 | <center>Dampak</center> | <center>Penjelasan</center>                                                                                                                    | <center>Contoh</center>                                                                                                             |
 | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | *Spread effect*         | Pertumbuhan <mark style="background:#affad1">menyebar</mark> ke wilayah <mark style="background:#affad1">sekitar</mark>                        | Pabrik dibangun $\to$ aksesibilitas diperbaiki hg wilayah sekitar $\to$ usaha2 baru muncul $\to$ wilayah sekitar ikut berkembang    |
