@@ -21,8 +21,24 @@
               "icon": "lucide-file",
               "title": "Intensif"
             }
+          },
+          {
+            "id": "67d2b70192fc2e4a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "(1) SHS/12th/Bahasa Indonesia/(3) Konjungsi.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "(3) Konjungsi"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -171,7 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "(6) Quick Notes/Intensif.md",
+                "file": "(1) SHS/12th/Bahasa Indonesia/(3) Konjungsi.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,12 +228,13 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "95493da8baae6204",
+  "active": "67d2b70192fc2e4a",
   "lastOpenFiles": [
+    "(6) Quick Notes/Intensif.md",
+    "(1) SHS/12th/Bahasa Indonesia/(3) Konjungsi.md",
     "(6) Quick Notes/Skip materi TKA.md",
     "(1) SHS/12th/Bahasa Indonesia/(5) Surat Lamaran Kerja.md",
     "(1) SHS/12th/Geography/(2) Pola Keruangan Desa dan Kota.md",
-    "(6) Quick Notes/Intensif.md",
     "(6) Quick Notes/Books.md",
     "(1) SHS/12th/Bahasa Indonesia/(4) Fakta dan Opini.md",
     "(1) SHS/12th/Bahasa Indonesia/() Attachments/(5) Surat Lamaran Kerja-1796571147247.jpg",
@@ -228,7 +245,6 @@
     "(1) SHS/12th/Geography/() Attachments/(1) Konsep Wilayah dan Tata Ruang-1796569041959.png",
     "(6) Quick Notes/BINDO.md",
     "(1) SHS/12th/Bahasa Indonesia/(2) EYD.md",
-    "(1) SHS/12th/Bahasa Indonesia/(3) Konjungsi.md",
     "(1) SHS/12th/Bahasa Indonesia/(4) Morfologi.md",
     "(1) SHS/12th/Geography/() Attachments/(2) Pola Keruangan Desa dan Kota-1796557529831.png",
     "(1) SHS/12th/Geography/() Attachments/(2) Pola Keruangan Desa dan Kota-1796557524453.png",
