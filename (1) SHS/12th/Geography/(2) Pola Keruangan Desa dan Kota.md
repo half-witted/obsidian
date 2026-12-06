@@ -83,10 +83,11 @@ Muncul pusat2 kegiatan baru di berbagai lokasi
 ### Zona Interaksi
 ![[(2) Pola Keruangan Desa dan Kota-1796557529831.png|218]]
 
-| <center>No</center> | <center>Zona</center>  | <center>Keterangan</center> |
-| ------------------- | ---------------------- | --------------------------- |
-| <center>1</center>  | *City*                 | Inti kota                   |
-| <center>2</center>  | *Sub urban (faubourgh* |                             |
-| <center>3</center>  |                        |                             |
-| <center>4</center>  |                        |                             |
-| <center>5</center>  |                        |                             |
+| <center>No</center> | <center>Zona</center>   | <center>Keterangan</center>                                                                                                                                              |
+| ------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| <center>1</center>  | *City*                  | Inti kota                                                                                                                                                                |
+| <center>2</center>  | *Sub urban (faubourgh)* | - Area dkt pusat kota<br>- Mencakup wilayah penglaju *<mark style="background:#d4b106">(commuters)</mark>*                                                               |
+| <center>3</center>  | *Sub urban fringe*      | - Area <mark style="background:#d4b106">melingkari <em>sub urban</em></mark><br>- <mark style="background:#d4b106">Peralihan desa-kota</mark> (tepi subdaerah perkotaan) |
+| <center>4</center>  | *Urban fringe*          | Batas luar kota <mark style="background:#d4b106">berciri mirip kota</mark>                                                                                               |
+| <center>5</center>  | *Rural urban fringe*    | Daerah peralihan kota-desa dgn penggunaan <mark style="background:#d4b106">lahan campuran</mark>                                                                         |
+| <center>6</center>  | *Rural*                 | Daerah <mark style="background:#d4b106">pedesaan</mark> yg didominasi kegiatan <mark style="background:#d4b106">agraris</mark>                                           |
