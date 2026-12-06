@@ -7,7 +7,9 @@ Gabungan $>1$ kata yg membentuk makna baru
 4. Preposisi (depan) $\to$ di (pre) $+$ rumah (n) $=$ di rumah (f. pre)
 5. Numeralia (jumlah) $\to$ dua (num) $+$ burung (n) $=$ dua burung (f. num)
 ## Klausa
-Berisi $\geq$ 1 predikat, bisa ada subjek atau tk
+- Berisi $\geq$ 1 predikat, bisa ada subjek atau tk
+- <mark style="background:#40a9ff">Bawahan: gk dpt berdiri sendiri</mark>
+- <mark style="background:#40a9ff">Utama: bisa</mark>
 ### Ciri-Ciri
 - Min. punya <mark style="background:#d4b106">subjek, predikat</mark>
 - <mark style="background:#d4b106">Tk punya intonasi akhir</mark> (.?!)
