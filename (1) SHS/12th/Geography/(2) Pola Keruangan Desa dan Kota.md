@@ -14,10 +14,6 @@
 6. <mark style="background:#d4b106">Toleransi sosial rendah</mark>
 7. <mark style="background:#d4b106">Jarak sosial dekat</mark>
 ### Klasifikasi
-| <center>Aspek</center> | <center |
-| ---------------------- | ------- |
-|                        |         |
-
 ![[(2) Pola Keruangan Desa dan Kota-1796547679238.png]]
 ### Struktur Tata Ruang
 #### Bentuk
