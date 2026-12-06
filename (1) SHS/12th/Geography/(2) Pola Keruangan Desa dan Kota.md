@@ -47,3 +47,4 @@
 | Megalopolis            | Gabungan kota2 metropolis $\to$ membentuk jalur perkotaan              |
 | Tyranopolis            | - Kemunduran kota<br>- Punya byk masalah: kemacetan, kriminalitas, etc |
 | Nekropolis             | Kota mati                                                              |
+### Pola Keruangan
