@@ -49,6 +49,8 @@
 | Nekropolis             | Kota mati                                                              |
 ### Pola Keruangan
 #### Konsentris (Burgess)
+Perkembangan <mark style="background:#9254de">mengelilingi 1 pusat</mark>
+
 | ![[(2) Pola Keruangan Desa dan Kota-1796551693512.png\|182]] | ![[(2) Pola Keruangan Desa dan Kota-1796551853461.png]] |
 | ------------------------------------------------------------ | ------------------------------------------------------- |
 
@@ -65,10 +67,16 @@ Berkembang memanjang <mark style="background:#9254de">mengikuti jalur transporta
 | ![[(2) Pola Keruangan Desa dan Kota-1796552143401.png\|203]] | ![[(2) Pola Keruangan Desa dan Kota-1796552168564.png\|328x173]] |
 | ------------------------------------------------------------ | ---------------------------------------------------------------- |
 
-| <center>No</center> | <center>Pengertian</center> | <center>Penjelasan</center> |
-| ------------------- | --------------------------- | --------------------------- |
-| <center>1</center>  |                             |                             |
-| <center>2</center>  |                             |                             |
-| <center>3</center>  |                             |                             |
-| <center>4</center>  |                             |                             |
-| <center>5</center>  |                             |                             |
+| <center>No</center> | <center>Pengertian</center>    |
+| ------------------- | ------------------------------ |
+| <center>1</center>  | Inti kota (CBD)                |
+| <center>2</center>  | Perdagangan, manufaktur ringan |
+| <center>3</center>  | Pemukiman kelas rendah         |
+| <center>4</center>  | Pemukiman kelas menengah       |
+| <center>5</center>  | Pemukiman kelas atas           |
+#### Multipusat (Haris, Ullman)
+Muncul pusat2 kegiatan baru di berbagai lokasi
+
+| ![[(2) Pola Keruangan Desa dan Kota-1796553721741.png\|177]] | 1: inti kota (CBD)<br>2: perdagangan, manufaktur ringan<br>3: pemukiman kelas rendah<br>4: pemukiman kelas menengah<br>5: pemukiman kelas atas<br>6: kawasan manufaktur berat<br>7: kawasan usaha tepian<br>8: pemukiman sub urban<br>9: industri sub urban  |
+| ------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+## Interaksi Desa-Kota
