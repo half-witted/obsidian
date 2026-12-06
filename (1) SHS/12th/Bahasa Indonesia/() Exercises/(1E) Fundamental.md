@@ -827,217 +827,217 @@ B, D) ada data
 C) sumber terpercaya ^SQe7jb6o
 
 ## Element Links
-kzw8JQjA: [[(1) Sintaksis#Frasa]]
+kzw8JQjA: [[(1) Sintaksis dan Inti#Frasa]]
 
-lr3eBVlo: [[(1) Sintaksis#Frasa]]
+lr3eBVlo: [[(1) Sintaksis dan Inti#Frasa]]
 
-bkT3y1Sc: [[(1) Sintaksis#Frasa]]
+bkT3y1Sc: [[(1) Sintaksis dan Inti#Frasa]]
 
-HoY6Nqhh: [[(1) Sintaksis#Frasa]]
+HoY6Nqhh: [[(1) Sintaksis dan Inti#Frasa]]
 
-BEJNyLEF: [[(1) Sintaksis#Frasa]]
+BEJNyLEF: [[(1) Sintaksis dan Inti#Frasa]]
 
-SVx9bflV: [[(1) Sintaksis#Ciri-Ciri]]
+SVx9bflV: [[(1) Sintaksis dan Inti#Ciri-Ciri]]
 
-enlhbirE: [[(1) Sintaksis#Ciri-Ciri]]
+enlhbirE: [[(1) Sintaksis dan Inti#Ciri-Ciri]]
 
-1Fgi5qkP: [[(1) Sintaksis#Frasa]]
+1Fgi5qkP: [[(1) Sintaksis dan Inti#Frasa]]
 
-seNv2VR5: [[(1) Sintaksis#Frasa]]
+seNv2VR5: [[(1) Sintaksis dan Inti#Frasa]]
 
-EcqieCBi: [[(1) Sintaksis#Ciri-Ciri]]
+EcqieCBi: [[(1) Sintaksis dan Inti#Ciri-Ciri]]
 
-XknydGDw: [[(1) Sintaksis#Frasa]]
+XknydGDw: [[(1) Sintaksis dan Inti#Frasa]]
 
-atkBkvTP: [[(1) Sintaksis#Frasa]]
+atkBkvTP: [[(1) Sintaksis dan Inti#Frasa]]
 
-HWjWiBXd: [[(1) Sintaksis#Frasa]]
+HWjWiBXd: [[(1) Sintaksis dan Inti#Frasa]]
 
-ewPbVljz: [[(1) Sintaksis#Frasa]]
+ewPbVljz: [[(1) Sintaksis dan Inti#Frasa]]
 
-nq1XUEnr: [[(1) Sintaksis#Ciri-Ciri]]
+nq1XUEnr: [[(1) Sintaksis dan Inti#Ciri-Ciri]]
 
-AexDpZrd: [[(1) Sintaksis#Ciri-Ciri]]
+AexDpZrd: [[(1) Sintaksis dan Inti#Ciri-Ciri]]
 
-9cIqqNbV: [[(1) Sintaksis#Frasa]]
+9cIqqNbV: [[(1) Sintaksis dan Inti#Frasa]]
 
-AyVLs1Pp: [[(1) Sintaksis#Frasa]]
+AyVLs1Pp: [[(1) Sintaksis dan Inti#Frasa]]
 
-oTj4lXnl: [[(1) Sintaksis#Bagian]]
+oTj4lXnl: [[(1) Sintaksis dan Inti#Bagian]]
 
-zwn9BWZd: [[(1) Sintaksis#Bagian]]
+zwn9BWZd: [[(1) Sintaksis dan Inti#Bagian]]
 
-wI1RXmN5: [[(1) Sintaksis#Inti Kalimat dan Inti dari Kalimat]]
+wI1RXmN5: [[(1) Sintaksis dan Inti#Inti Kalimat dan Inti dari Kalimat]]
 
-YXHqNh5u: [[(1) Sintaksis#Bagian]]
+YXHqNh5u: [[(1) Sintaksis dan Inti#Bagian]]
 
-ruWDADop: [[(1) Sintaksis#Bagian]]
+ruWDADop: [[(1) Sintaksis dan Inti#Bagian]]
 
-I7KYdhF2: [[(1) Sintaksis#Ciri-Ciri]]
+I7KYdhF2: [[(1) Sintaksis dan Inti#Ciri-Ciri]]
 
-3HwFqyvK: [[(1) Sintaksis#Ciri-Ciri]]
+3HwFqyvK: [[(1) Sintaksis dan Inti#Ciri-Ciri]]
 
-LVO0Lp5J: [[(1) Sintaksis#Bagian]]
+LVO0Lp5J: [[(1) Sintaksis dan Inti#Bagian]]
 
-EWFZoGb2: [[(1) Sintaksis#Bagian]]
+EWFZoGb2: [[(1) Sintaksis dan Inti#Bagian]]
 
-JOIcFPJS: [[(1) Sintaksis#Frasa]]
+JOIcFPJS: [[(1) Sintaksis dan Inti#Frasa]]
 
-EyaIBtTI: [[(1) Sintaksis#Bagian]]
+EyaIBtTI: [[(1) Sintaksis dan Inti#Bagian]]
 
-hy2Piq0Z: [[(1) Sintaksis#Bagian]]
+hy2Piq0Z: [[(1) Sintaksis dan Inti#Bagian]]
 
-wpXvHSVy: [[(1) Sintaksis#Bagian]]
+wpXvHSVy: [[(1) Sintaksis dan Inti#Bagian]]
 
-oemzVY4x: [[(1) Sintaksis#Frasa]]
+oemzVY4x: [[(1) Sintaksis dan Inti#Frasa]]
 
-cgN1PnCe: [[(1) Sintaksis#Bagian]]
+cgN1PnCe: [[(1) Sintaksis dan Inti#Bagian]]
 
-KEkRCOyx: [[(1) Sintaksis#Inti Kalimat dan Inti dari Kalimat]]
+KEkRCOyx: [[(1) Sintaksis dan Inti#Inti Kalimat dan Inti dari Kalimat]]
 
-MkyX2TLP: [[(1) Sintaksis#Bagian]]
+MkyX2TLP: [[(1) Sintaksis dan Inti#Bagian]]
 
-OFXyQN2j: [[(1) Sintaksis#Bagian]]
+OFXyQN2j: [[(1) Sintaksis dan Inti#Bagian]]
 
-ZvSCTV99: [[(1) Sintaksis#Frasa]]
+ZvSCTV99: [[(1) Sintaksis dan Inti#Frasa]]
 
-HGdzUOXW: [[(1) Sintaksis#Bagian]]
+HGdzUOXW: [[(1) Sintaksis dan Inti#Bagian]]
 
-VVZZtmJF: [[(1) Sintaksis#Bagian]]
+VVZZtmJF: [[(1) Sintaksis dan Inti#Bagian]]
 
-I6LtmlUf: [[(1) Sintaksis#Inti Kalimat dan Inti dari Kalimat]]
+I6LtmlUf: [[(1) Sintaksis dan Inti#Inti Kalimat dan Inti dari Kalimat]]
 
-p7lFSz0N: [[(1) Sintaksis#Frasa]]
+p7lFSz0N: [[(1) Sintaksis dan Inti#Frasa]]
 
-8ePdvDdG: [[(1) Sintaksis#Frasa]]
+8ePdvDdG: [[(1) Sintaksis dan Inti#Frasa]]
 
-clYXyko7: [[(1) Sintaksis#Bagian]]
+clYXyko7: [[(1) Sintaksis dan Inti#Bagian]]
 
-yFCfNMLA: [[(1) Sintaksis#Bagian]]
+yFCfNMLA: [[(1) Sintaksis dan Inti#Bagian]]
 
-ZfH6125b: [[(1) Sintaksis#Bagian]]
+ZfH6125b: [[(1) Sintaksis dan Inti#Bagian]]
 
 jDHrErUV: [[]]
 
-EABdqmwx: [[(1) Sintaksis#Ciri-Ciri]]
+EABdqmwx: [[(1) Sintaksis dan Inti#Ciri-Ciri]]
 
-vZojuIGl: [[(1) Sintaksis#Bagian]]
+vZojuIGl: [[(1) Sintaksis dan Inti#Bagian]]
 
-juBA9kj6: [[(1) Sintaksis#Bagian]]
+juBA9kj6: [[(1) Sintaksis dan Inti#Bagian]]
 
-9bM2ntNq: [[(1) Sintaksis#Frasa]]
+9bM2ntNq: [[(1) Sintaksis dan Inti#Frasa]]
 
-PJfjiY86: [[(1) Sintaksis#Bagian]]
+PJfjiY86: [[(1) Sintaksis dan Inti#Bagian]]
 
-1l42q6CB: [[(1) Sintaksis#Bagian]]
+1l42q6CB: [[(1) Sintaksis dan Inti#Bagian]]
 
-7QSNTbe9: [[(1) Sintaksis#Frasa]]
+7QSNTbe9: [[(1) Sintaksis dan Inti#Frasa]]
 
-ZkqYIeIt: [[(1) Sintaksis#Bagian]]
+ZkqYIeIt: [[(1) Sintaksis dan Inti#Bagian]]
 
-iwgRxAxm: [[(1) Sintaksis#Bagian]]
+iwgRxAxm: [[(1) Sintaksis dan Inti#Bagian]]
 
-OAbXBwIo: [[(1) Sintaksis#Ciri-Ciri]]
+OAbXBwIo: [[(1) Sintaksis dan Inti#Ciri-Ciri]]
 
-Wf0B22K2: [[(1) Sintaksis#Frasa]]
+Wf0B22K2: [[(1) Sintaksis dan Inti#Frasa]]
 
-IBDDuVqz: [[(1) Sintaksis#Bagian]]
+IBDDuVqz: [[(1) Sintaksis dan Inti#Bagian]]
 
-zzGqrUn7: [[(1) Sintaksis#Bagian]]
+zzGqrUn7: [[(1) Sintaksis dan Inti#Bagian]]
 
-5p2buCOB: [[(1) Sintaksis#Inti Kalimat dan Inti dari Kalimat]]
+5p2buCOB: [[(1) Sintaksis dan Inti#Inti Kalimat dan Inti dari Kalimat]]
 
-baq2G1va: [[(1) Sintaksis#Bagian]]
+baq2G1va: [[(1) Sintaksis dan Inti#Bagian]]
 
-aIBJ8HR4: [[(1) Sintaksis#Bagian]]
+aIBJ8HR4: [[(1) Sintaksis dan Inti#Bagian]]
 
-Ba6Ymi9V: [[(1) Sintaksis#Bagian]]
+Ba6Ymi9V: [[(1) Sintaksis dan Inti#Bagian]]
 
-pBIxVsPd: [[(1) Sintaksis#Frasa]]
+pBIxVsPd: [[(1) Sintaksis dan Inti#Frasa]]
 
-aI8nA2He: [[(1) Sintaksis#Bagian]]
+aI8nA2He: [[(1) Sintaksis dan Inti#Bagian]]
 
-FMZxkoFh: [[(1) Sintaksis#Frasa]]
+FMZxkoFh: [[(1) Sintaksis dan Inti#Frasa]]
 
-jMFqmVyX: [[(1) Sintaksis#Kalimat]]
+jMFqmVyX: [[(1) Sintaksis dan Inti#Kalimat]]
 
-URjrnDNW: [[(1) Sintaksis#Kalimat]]
+URjrnDNW: [[(1) Sintaksis dan Inti#Kalimat]]
 
-tTBRizAH: [[(1) Sintaksis#Kalimat]]
+tTBRizAH: [[(1) Sintaksis dan Inti#Kalimat]]
 
-9UEsoqZz: [[(1) Sintaksis#Kalimat]]
+9UEsoqZz: [[(1) Sintaksis dan Inti#Kalimat]]
 
-sRDR9tle: [[(1) Sintaksis#Kalimat]]
+sRDR9tle: [[(1) Sintaksis dan Inti#Kalimat]]
 
-FbUr3fgj: [[(1) Sintaksis#Kalimat]]
+FbUr3fgj: [[(1) Sintaksis dan Inti#Kalimat]]
 
-lPljrDcN: [[(1) Sintaksis#Kalimat]]
+lPljrDcN: [[(1) Sintaksis dan Inti#Kalimat]]
 
-4Gixxop3: [[(1) Sintaksis#Kalimat]]
+4Gixxop3: [[(1) Sintaksis dan Inti#Kalimat]]
 
-4kfzXzZf: [[(1) Sintaksis#Kalimat]]
+4kfzXzZf: [[(1) Sintaksis dan Inti#Kalimat]]
 
-1EujnyEA: [[(1) Sintaksis#Kalimat]]
+1EujnyEA: [[(1) Sintaksis dan Inti#Kalimat]]
 
-K70zPfi1: [[(1) Sintaksis#Kalimat]]
+K70zPfi1: [[(1) Sintaksis dan Inti#Kalimat]]
 
-hvSiy0qk: [[(1) Sintaksis#Kalimat]]
+hvSiy0qk: [[(1) Sintaksis dan Inti#Kalimat]]
 
-jxP7TbKY: [[(1) Sintaksis#Kalimat]]
+jxP7TbKY: [[(1) Sintaksis dan Inti#Kalimat]]
 
-YgIELzjx: [[(1) Sintaksis#Kalimat]]
+YgIELzjx: [[(1) Sintaksis dan Inti#Kalimat]]
 
-7yA46v7W: [[(1) Sintaksis#Kalimat]]
+7yA46v7W: [[(1) Sintaksis dan Inti#Kalimat]]
 
-ZvqRxvuc: [[(1) Sintaksis#Kalimat]]
+ZvqRxvuc: [[(1) Sintaksis dan Inti#Kalimat]]
 
-TCDtVE0Y: [[(1) Sintaksis#Kalimat]]
+TCDtVE0Y: [[(1) Sintaksis dan Inti#Kalimat]]
 
-qZlWPRVb: [[(1) Sintaksis#Kalimat]]
+qZlWPRVb: [[(1) Sintaksis dan Inti#Kalimat]]
 
-pHP3EShA: [[(1) Sintaksis#Kalimat]]
+pHP3EShA: [[(1) Sintaksis dan Inti#Kalimat]]
 
-7ee3K1Em: [[(1) Sintaksis#Kalimat]]
+7ee3K1Em: [[(1) Sintaksis dan Inti#Kalimat]]
 
-ZYSnRAqd: [[(1) Sintaksis#Kalimat]]
+ZYSnRAqd: [[(1) Sintaksis dan Inti#Kalimat]]
 
-RmOwcScL: [[(1) Sintaksis#Kalimat]]
+RmOwcScL: [[(1) Sintaksis dan Inti#Kalimat]]
 
-fEQKas1H: [[(1) Sintaksis#Kalimat]]
+fEQKas1H: [[(1) Sintaksis dan Inti#Kalimat]]
 
-i1PvcNEn: [[(1) Sintaksis#Kalimat]]
+i1PvcNEn: [[(1) Sintaksis dan Inti#Kalimat]]
 
-RZOT58yB: [[(1) Sintaksis#Kalimat]]
+RZOT58yB: [[(1) Sintaksis dan Inti#Kalimat]]
 
-X2fzUtMp: [[(1) Sintaksis#Kalimat]]
+X2fzUtMp: [[(1) Sintaksis dan Inti#Kalimat]]
 
-PZ8RdVWF: [[(1) Sintaksis#Kalimat]]
+PZ8RdVWF: [[(1) Sintaksis dan Inti#Kalimat]]
 
-z6O4qWx4: [[(1) Sintaksis#Kalimat]]
+z6O4qWx4: [[(1) Sintaksis dan Inti#Kalimat]]
 
-VBFhy9SR: [[(1) Sintaksis#Kalimat]]
+VBFhy9SR: [[(1) Sintaksis dan Inti#Kalimat]]
 
-lzRJIJlX: [[(1) Sintaksis#Kalimat]]
+lzRJIJlX: [[(1) Sintaksis dan Inti#Kalimat]]
 
-b4rKy6rS: [[(1) Sintaksis#Fakta]]
+b4rKy6rS: [[(1) Sintaksis dan Inti#Fakta]]
 
-Fmyev0b6: [[(1) Sintaksis#Opini]]
+Fmyev0b6: [[(1) Sintaksis dan Inti#Opini]]
 
-GTGvq3t8: [[(1) Sintaksis#Opini]]
+GTGvq3t8: [[(1) Sintaksis dan Inti#Opini]]
 
-uwjNVKrn: [[(1) Sintaksis#Opini]]
+uwjNVKrn: [[(1) Sintaksis dan Inti#Opini]]
 
-dgdkwkrH: [[(1) Sintaksis#Opini]]
+dgdkwkrH: [[(1) Sintaksis dan Inti#Opini]]
 
-aPgYEbgn: [[(1) Sintaksis#Opini]]
+aPgYEbgn: [[(1) Sintaksis dan Inti#Opini]]
 
-lz4Drwq6: [[(1) Sintaksis#Fakta]]
+lz4Drwq6: [[(1) Sintaksis dan Inti#Fakta]]
 
-ZPSFTdYy: [[(1) Sintaksis#Fakta]]
+ZPSFTdYy: [[(1) Sintaksis dan Inti#Fakta]]
 
-h1mTowG1: [[(1) Sintaksis#Opini]]
+h1mTowG1: [[(1) Sintaksis dan Inti#Opini]]
 
-HKPLEc2e: [[(1) Sintaksis#Fakta]]
+HKPLEc2e: [[(1) Sintaksis dan Inti#Fakta]]
 
 ## Embedded Files
 2a72386c63d8ffb0113d9e2d6af5cd0c784824e0: [[Pasted Image 20260807112558_656.png]]

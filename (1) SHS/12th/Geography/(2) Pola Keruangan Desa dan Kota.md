@@ -1,4 +1,10 @@
 ## Desa
+### Unsur
+| <center>Unsur</center> | <center>Keterangan</center>                    |
+| ---------------------- | ---------------------------------------------- |
+| Daerah (wilayah)       | Luas, lokasi, kesuburan tanah, tata guna lahan |
+| Penduduk               | Jumlah, kepadatan, pertumbuhan, pekerjaan      |
+| Tata kehidupan         | Adat istiadat, norma, pola pergaulan           |
 ### Karakteristik
 1. *Man land ratio* cukup besar
 2. Aktivitas ekonomi didominasi oleh sektor <mark style="background:#d4b106">agraris</mark>
@@ -8,13 +14,17 @@
 6. <mark style="background:#d4b106">Toleransi sosial rendah</mark>
 7. <mark style="background:#d4b106">Jarak sosial dekat</mark>
 ### Klasifikasi
+| <center>Aspek</center> | <center |
+| ---------------------- | ------- |
+|                        |         |
+
 ![[(2) Pola Keruangan Desa dan Kota-1796547679238.png]]
 ### Struktur Tata Ruang
 #### Bentuk
 | <center>Bentuk</center> | <center>Ilustrasi</center>                                   | <center>Contoh</center> |
 | ----------------------- | ------------------------------------------------------------ | ----------------------- |
 | Pantai                  | ![[(2) Pola Keruangan Desa dan Kota-1796547801999.png\|250]] |                         |
-| Memanjang (linier)      | ![[(2) Pola Keruangan Desa dan Kota-1796547822953.png\|250]] |                         |
+| Memanjang (linear)      | ![[(2) Pola Keruangan Desa dan Kota-1796547822953.png\|250]] |                         |
 | Terpusat                | ![[(2) Pola Keruangan Desa dan Kota-1796547862361.png]]      |                         |
 | Mengelilingi fasilitas  | ![[(2) Pola Keruangan Desa dan Kota-1796547891495.png]]      |                         |
 #### Pola
