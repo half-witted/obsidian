@@ -4,22 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "5b0f28252c7b7ec7",
+        "id": "e1fb88e3943b4d67",
         "type": "tabs",
         "children": [
           {
-            "id": "4a561b267bf6eff4",
+            "id": "149dcd5d265c6d68",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "(1) SHS/12th/Geography/(2) Pola Keruangan Desa dan Kota.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "(2) Pola Keruangan Desa dan Kota"
+              "title": "New tab"
             }
           }
         ]
@@ -171,7 +166,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "(1) SHS/12th/Geography/(2) Pola Keruangan Desa dan Kota.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,10 +206,10 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "4a561b267bf6eff4",
+  "active": "149dcd5d265c6d68",
   "lastOpenFiles": [
-    "(1) SHS/12th/Geography/(1) Konsep Wilayah dan Tata Ruang.md",
     "(1) SHS/12th/Geography/(2) Pola Keruangan Desa dan Kota.md",
+    "(1) SHS/12th/Geography/(1) Konsep Wilayah dan Tata Ruang.md",
     "(1) SHS/12th/Bahasa Indonesia/(4) Fakta dan Opini.md",
     "(1) SHS/12th/Bahasa Indonesia/(2) EYD.md",
     "(6) Quick Notes/Intensif.md",
