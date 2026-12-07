@@ -11,10 +11,12 @@
             "id": "c132093c4722c0cc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "excalidraw",
+              "state": {
+                "file": "(6) Quick Notes/Another aftermovie.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Another aftermovie"
             }
           }
         ]
@@ -166,6 +168,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "(6) Quick Notes/Another aftermovie.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -208,6 +211,9 @@
   },
   "active": "c132093c4722c0cc",
   "lastOpenFiles": [
+    "(6) Quick Notes/aftermovie backup.md",
+    "(6) Quick Notes/Another aftermovie.md",
+    "(6) Quick Notes/Aftermovie.md",
     "(1) SHS/12th/Geography/(1) Konsep Wilayah dan Tata Ruang.md",
     "(1) SHS/12th/Geography/(2) Pola Keruangan Desa dan Kota.md",
     "(1) SHS/12th/Bahasa Indonesia/(4) Fakta dan Opini.md",
@@ -241,10 +247,7 @@
     "(1) SHS/12th/Informatics/() Informatics.md",
     "(1) SHS/12th/Informatics/(2.2) Penalaran Umum.md",
     "(1) SHS/12th/PP/(2) Lembaga Negara.md",
-    "(1) SHS/12th/Informatics/() Exercises/(1E) Gerbang Logika.md",
-    "(1) SHS/12th/PP/(1) Ber-Pancasila dalam Kehidupan Global.md",
     "(1) SHS/12th/PP/() Attachments",
-    "(1) SHS/12th/PP/() PP.md",
     "(1) SHS/12th/IE/() Attachments",
     "(1) SHS/12th/PE/() Exercises/() Attachments/KISI KISI PJOK KELAS XII .pdf",
     "(1) SHS/12th/PE/() Exercises/() Attachments",
