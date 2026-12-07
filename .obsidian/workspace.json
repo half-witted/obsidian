@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "7ad4f0b33bda6cc7",
+        "id": "3cafba2274df24c3",
         "type": "tabs",
         "children": [
           {
-            "id": "c132093c4722c0cc",
+            "id": "a234d4c54e1c926e",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "(6) Quick Notes/Another aftermovie.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Another aftermovie"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -168,7 +166,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "(6) Quick Notes/Another aftermovie.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -209,7 +206,7 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "c132093c4722c0cc",
+  "active": "a234d4c54e1c926e",
   "lastOpenFiles": [
     "(6) Quick Notes/aftermovie backup.md",
     "(6) Quick Notes/Another aftermovie.md",
