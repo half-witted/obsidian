@@ -84,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -215,8 +214,8 @@
   },
   "active": "acd57572c3eacff4",
   "lastOpenFiles": [
-    "(6) Quick Notes/aftermovie backup.md",
     "(6) Quick Notes/Another aftermovie.md",
+    "(6) Quick Notes/aftermovie backup.md",
     "(6) Quick Notes/Aftermovie.md",
     "(1) SHS/12th/Geography/(1) Konsep Wilayah dan Tata Ruang.md",
     "(1) SHS/12th/Geography/(2) Pola Keruangan Desa dan Kota.md",
