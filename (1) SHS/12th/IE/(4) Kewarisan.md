@@ -72,9 +72,13 @@ Bbrp ahli waris ttp dpt warisan.
 | Hijab hirman (mutlak)    | - Cucu laki2 terhalang oleh anak laki2<br>- Kakek terhalang oleh ayah<br>- Nenek terhalang oleh ibu<br>- Saudara terhalang oleh ayah atau anak laki2                                                                                                                                                                               |
 | Hijab nuqshan (sebagian) | - Suami: dari $\displaystyle\frac{1}{2}$ jadi $\displaystyle\frac{1}{4}$ karena pewaris punya anak<br>- Istri: dari $\displaystyle \frac{1}{4}$ jadi $\displaystyle \frac{1}{8}$ karena pewaris punya anak<br>- Ibu: dari $\displaystyle \frac{1}{3}$ jadi $\displaystyle \frac{1}{6}$ karena pewaris punya anak atau $>1$ saudara |
 ## Bagian Ahli Waris (Furudul Muqadarah)
-| <center>Ahli waris</center> | <center>Bagian</center> | <center>Kondisi</center>  |
-| --------------------------- | ----------------------- | ------------------------- |
-| Suami                       | - 1/2                   | - Pewaris <u>gk</u> punya |
+| <center>Ahli waris</center> | <center>Bagian</center>            | <center>Kondisi</center>                                                                                                                             |
+| --------------------------- | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Suami                       | - 1/2<br>- 1/4                     | - Pewaris <u>tidak</u> punya anak/cucu<br>- Pewaris <u>punya</u> anak/cu                                                                             |
+| Istri                       | - 1/4<br>- 1/8                     | - Pewaris <u>tidak</u> punya anak/cucu<br>- Pewaris <u>punya</u> anak/c                                                                              |
+| Ibu                         | - 1/3<br>- 1/6                     | - Pewaris <u>tidak</u> punya anak/cucu DAN $\geq$ 2 saudara<br>- Pewaris <u>punya</u> anak/cucu ATAU $\geq$ 2 sau                                    |
+| Ayah                        | - 1/6<br>- 1/6 + sisa<br>- Ashabah | - Pewaris <u>punya</u> anak/cucu laki2<br>- Pewaris <u>cuma punya</u> anak perempuan<br>- Pewaris <u>tidak</u> punya anak                            |
+| Anak perempuan              | - 1/2<br>- 2/3<br>- Ashabah (2 - Pewaris <u>punya</u> 1 DAN <u>tidak punya</u> anak laki2<br>- Pewaris <u>punya</u> $\geq$ 2 DAN <u>tidak punya</u> anak laki2<br>- Pewaris punya  <br>-  |
 
 | <center>Bagian</center>     | <center>Ahli waris dan ketentuannya</center>                                                                                                                                                                       |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
