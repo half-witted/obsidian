@@ -21,7 +21,11 @@ Menjelaskan janji Allah kpd Muhammad bahwa Allah akan mengembalikannya ke tmpt k
 ### Prinsip
 | <center>Prinsip</center> | <center>Pengertian</center> |
 | ------------------------ | --------------------------- |
-|                          |                             |
+| Hifdz al-din             | Menjaga agama               |
+| Hifdz al-nafs            | Menjaga jiwa                |
+| Hifdz al-aql             | Menjaga akal                |
+| Hifdz al-nasl            | Menjaga keturunan           |
+| Hifdz al-mal             | Menjaga harta               |
 ## Moderasi Beragama
 Cara memahami, mengamalkan ajaran <mark style="background:#40a9ff">agama scr adil, seimbang.</mark>
 ### Dalil
