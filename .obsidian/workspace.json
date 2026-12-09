@@ -37,7 +37,8 @@
               "title": "(3.2) Peluang"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -186,7 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "(1) SHS/12th/Comp Math/(3.1) Kombinatorika.md",
+                "file": "(1) SHS/12th/Comp Math/(3.2) Peluang.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -227,10 +228,10 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "3da95bca891d7d24",
+  "active": "3fdddd8aedd07b39",
   "lastOpenFiles": [
-    "(1) SHS/12th/Comp Math/(3.2) Peluang.md",
     "(1) SHS/12th/Comp Math/(3.1) Kombinatorika.md",
+    "(1) SHS/12th/Comp Math/(3.2) Peluang.md",
     "(1) SHS/12th/IE/(6) Cinta Tanah Air dan Moderasi Beragama.md",
     "(1) SHS/12th/IE/(5) Peradaban Islam.md",
     "(1) SHS/12th/IE/(3) Munafik dan Keras Hati.md",
