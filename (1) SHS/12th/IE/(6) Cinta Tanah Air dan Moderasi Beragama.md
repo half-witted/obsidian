@@ -18,6 +18,10 @@ Menjelaskan janji Allah kpd Muhammad bahwa Allah akan mengembalikannya ke tmpt k
 - Rasul menjadi teladan dlm mencintai <mark style="background:#9254de">tmpt tinggal, tanah air</mark>
 - Rasul cinta dgn <mark style="background:#9254de">Makkah</mark> sbg <mark style="background:#9254de">tanah kelahiran</mark>
 - Rasul cinta dgn <mark style="background:#9254de">Madinah</mark> sbg <mark style="background:#9254de">tmpt tinggal</mark>
+### Prinsip
+| <center>Prinsip</center> | <center>Pengertian</center> |
+| ------------------------ | --------------------------- |
+|                          |                             |
 ## Moderasi Beragama
 Cara memahami, mengamalkan ajaran <mark style="background:#40a9ff">agama scr adil, seimbang.</mark>
 ### Dalil
