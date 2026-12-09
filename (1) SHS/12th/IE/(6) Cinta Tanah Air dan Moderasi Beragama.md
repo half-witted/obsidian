@@ -34,11 +34,11 @@ Cara memahami, mengamalkan ajaran <mark style="background:#40a9ff">agama scr adi
 - Umat adil: menegakkan keadilan, kebenaran
 - Umat terbaik: menyeimbangkan dunia, akhirat
 ### Prinsip
-| <center>Prinsip</center>        | <center>Pengertian</center>             |
-| ------------------------------- | --------------------------------------- |
-| Al khayriyah (terbaik/terpilih) | Bawa kedamaian, kelembutan, keteladanan |
-| Al itidal (adil)                | Bersikap lurus, tegas, adil             |
-| At tawazun (seimbang)           | Menjaga keseimbangan berbagai aspek     |
-| At tasamuh (toleran)            | Menghargai perbedaan                    |
-| Al istiqamah (konsisten)        | Konsisten di jalan lurus                |
-| Ra'f al haraj (gk mempersulit)  | Membawa kemudahan, gk mempersulit       |
+| <center>Prinsip</center>                                      | <center>Pengertian</center>             |
+| ------------------------------------------------------------- | --------------------------------------- |
+| Al khayriyah (terbaik/terpilih)                               | Bawa kedamaian, kelembutan, keteladanan |
+| Al itidal (adil)                                              | Bersikap lurus, tegas, adil             |
+| <mark style="background:#d4b106">At tawazun (seimbang)</mark> | Menjaga keseimbangan berbagai aspek     |
+| At tasamuh (toleran)                                          | Menghargai perbedaan                    |
+| Al istiqamah (konsisten)                                      | Konsisten di jalan lurus                |
+| Ra'f al haraj (gk mempersulit)                                | Membawa kemudahan, gk mempersulit       |

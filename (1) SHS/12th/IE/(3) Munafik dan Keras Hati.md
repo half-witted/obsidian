@@ -15,11 +15,11 @@ Kondisi hati yg <mark style="background:#40a9ff">sulit menerima kebenaran, nasih
 - Sulit menerima nasihat
 - Lbh cinta dunia
 ### Kondisi Hati
-| <center>Kondisi</center> | <center>Penjelasan</center>                                                        |
-| ------------------------ | ---------------------------------------------------------------------------------- |
-| *Qalbun salim* (sehat)   | Sehat, bersih, mengetahui kebenaran Allah.                                         |
-| *Mayyitul qalb* (mati)   | Mati, tertutup total dr kebenaran.                                                 |
-| *Maridhul qalb*          | Sakit, memiliki penyakit hati (dengki, takabbur, bangga diri) dan perlu diperbaiki |
+| <center>Kondisi</center>                                               | <center>Penjelasan</center>                                                        |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| <mark style="background:#d4b106"><em>Qalbun salim</em> (sehat)</mark>  | Sehat, bersih, mengetahui kebenaran Allah.                                         |
+| <mark style="background:#d4b106"><em>Mayyitul qalb </em> (mati)</mark> | Mati, tertutup total dr kebenaran.                                                 |
+| <mark style="background:#d4b106"><em>Maridhul qalb</em></mark>         | Sakit, memiliki penyakit hati (dengki, takabbur, bangga diri) dan perlu diperbaiki |
 ### Penyebab
 1. Kemusyrikan (menyekutukan), kekufuran (mengingkari), [[#Munafik (Nifaq)|kemunafikan]] (sebab plg besar)
 2. Melanggar perjanjian dgn Allah

@@ -51,11 +51,11 @@ Terdapat bbrp organisasi: NOI, IMS/FIA, MSA, etc
 - Setelah Mesir dibebaskan, Islam berkembang ke Afrika Utara
 - Negara: Mesir, Libya, Tunisia, Libya, Tunisia, etc
 ### Tokoh-Tokoh
-| <center>Tokoh</center> | <center>Peran</center>                        |
-| ---------------------- | --------------------------------------------- |
-| Umar bin Khattab       | Khalifah pd masa ekspedisi pembebasan Mesir   |
-| Amr bin Ash            | Panglima pemimpin ekspedisi pembebasan Mesir  |
-| Muqauqis               | Gubernur Mesir yg diangkat oleh Kaisar Romawi |
+| <center>Tokoh</center>                              | <center>Peran</center>                        |
+| --------------------------------------------------- | --------------------------------------------- |
+| Umar bin Khattab                                    | Khalifah pd masa ekspedisi pembebasan Mesir   |
+| <mark style="background:#d4b106">Amr bin Ash</mark> | Panglima pemimpin ekspedisi pembebasan Mesir  |
+| Muqauqis                                            | Gubernur Mesir yg diangkat oleh Kaisar Romawi |
 ## Benua Australia dan Pasifik
 - Dibawa oleh imigran Muslim dr Turki, Mesir, TimTeng, Balkan, Pakista, India, Indonesia
 - Pd 1976, dibentuk AFIC yg mengoordinasikan kegiatan dakwah di Australia
