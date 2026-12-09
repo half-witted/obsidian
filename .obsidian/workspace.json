@@ -13,13 +13,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "(1) SHS/12th/Comp Math/(3.2) Peluang.md",
+                "file": "(1) SHS/12th/Comp Math/(3.1) Kombinatorika.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "(3.2) Peluang"
+              "title": "(3.1) Kombinatorika"
             }
           },
           {
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "(1) SHS/12th/Comp Math/(3.2) Peluang.md",
+                "file": "(1) SHS/12th/Comp Math/(3.1) Kombinatorika.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -229,8 +229,8 @@
   },
   "active": "3da95bca891d7d24",
   "lastOpenFiles": [
-    "(1) SHS/12th/Comp Math/(3.1) Kombinatorika.md",
     "(1) SHS/12th/Comp Math/(3.2) Peluang.md",
+    "(1) SHS/12th/Comp Math/(3.1) Kombinatorika.md",
     "(1) SHS/12th/IE/(6) Cinta Tanah Air dan Moderasi Beragama.md",
     "(1) SHS/12th/IE/(5) Peradaban Islam.md",
     "(1) SHS/12th/IE/(3) Munafik dan Keras Hati.md",
