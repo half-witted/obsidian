@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "687f5b8dd53dbb6a",
+        "id": "d5a74e27b9f6767e",
         "type": "tabs",
         "children": [
           {
-            "id": "dece9faa1dfd9452",
+            "id": "eb0b56066b0cf037",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -79,7 +79,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -207,8 +208,10 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "dece9faa1dfd9452",
+  "active": "eb0b56066b0cf037",
   "lastOpenFiles": [
+    "(6) Quick Notes/Another aftermovie.md",
+    "(6) Quick Notes/aftermovie backup.md",
     "(1) SHS/12th/IE/(1) Sabar.md",
     "(1) SHS/12th/IE/(3) Munafik dan Keras Hati.md",
     "(1) SHS/12th/IE/(4) Kewarisan.md",
@@ -220,8 +223,6 @@
     "(1) SHS/12th/Comp Math/(2) Lingkaran.md",
     "(2) TKA/Comp Math/(6.1) Peluang.md",
     "(2) TKA/Comp Math/(6.2) Kombinatorika.md",
-    "(6) Quick Notes/Another aftermovie.md",
-    "(6) Quick Notes/aftermovie backup.md",
     "(6) Quick Notes/Aftermovie.md",
     "(1) SHS/12th/Geography/(1) Konsep Wilayah dan Tata Ruang.md",
     "(1) SHS/12th/Geography/(2) Pola Keruangan Desa dan Kota.md",
