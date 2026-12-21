@@ -4,19 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "d5a74e27b9f6767e",
+        "id": "d05636359b5558d4",
         "type": "tabs",
         "children": [
           {
-            "id": "eb0b56066b0cf037",
+            "id": "c0ade0877076672f",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "(6) Quick Notes/Another aftermovie.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Another aftermovie"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -210,7 +208,7 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "eb0b56066b0cf037",
+  "active": "c0ade0877076672f",
   "lastOpenFiles": [
     "(6) Quick Notes/Another aftermovie.md",
     "(6) Quick Notes/aftermovie backup.md",
