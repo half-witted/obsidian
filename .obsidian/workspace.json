@@ -4,37 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "28b679ed3ff7901a",
+        "id": "11dc6b32727b6e15",
         "type": "tabs",
         "children": [
           {
-            "id": "02c3b6ff5278d337",
+            "id": "e35d61b546366531",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "(6) Quick Notes/Another aftermovie.md"
+                "file": "(3) UTBK/PU/Konjungsi dan Disjungsi.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Another aftermovie"
-            }
-          }
-        ]
-      },
-      {
-        "id": "d05636359b5558d4",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "c0ade0877076672f",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "(6) Quick Notes/movie fr fr.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "movie fr fr"
+              "icon": "lucide-file",
+              "title": "Konjungsi dan Disjungsi"
             }
           }
         ]
@@ -99,8 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -228,10 +212,12 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "c0ade0877076672f",
+  "active": "e35d61b546366531",
   "lastOpenFiles": [
-    "(6) Quick Notes/Another aftermovie.md",
+    "(3) UTBK/PU/() PU.md",
+    "(3) UTBK/PU/Konjungsi dan Disjungsi.md",
     "(6) Quick Notes/movie fr fr.md",
+    "(6) Quick Notes/Another aftermovie.md",
     "(6) Quick Notes/Untitled.md",
     "(6) Quick Notes/aftermovie backup.md",
     "(1) SHS/12th/IE/(1) Sabar.md",
@@ -254,9 +240,7 @@
     "(1) SHS/12th/Bahasa Indonesia/(3) Konjungsi.md",
     "(6) Quick Notes/Skip materi TKA.md",
     "(1) SHS/12th/Bahasa Indonesia/(5) Surat Lamaran Kerja.md",
-    "(6) Quick Notes/Books.md",
     "(1) SHS/12th/Bahasa Indonesia/() Attachments/(5) Surat Lamaran Kerja-1796571147247.jpg",
-    "(1) SHS/12th/Bahasa Indonesia/() Bahasa Indonesia.md",
     "(1) SHS/12th/Geography/() Attachments/(1) Konsep Wilayah dan Tata Ruang-1796569041959.png",
     "(1) SHS/12th/Geography/() Attachments/(2) Pola Keruangan Desa dan Kota-1796557529831.png",
     "(1) SHS/12th/Geography/() Attachments/(2) Pola Keruangan Desa dan Kota-1796557524453.png",
