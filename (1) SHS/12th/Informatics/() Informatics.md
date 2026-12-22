@@ -1,2 +1,4 @@
 - [[(1) SHS/12th/Informatics/() Exercises/() Exercises|() Exercises]]
 - [[(1) Gerbang Logika]]
+- [[(2.1) Literasi dan Kesejahteraan Digital]]
+- [[(2.2) Penalaran Umum]]
