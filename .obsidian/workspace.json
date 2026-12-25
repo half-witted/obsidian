@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a3d48a6149b339c6",
+        "id": "31fee22f974f97b9",
         "type": "tabs",
         "children": [
           {
-            "id": "d132fa4898e73945",
+            "id": "d9d7935f7a94c069",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -207,8 +207,9 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "d132fa4898e73945",
+  "active": "d9d7935f7a94c069",
   "lastOpenFiles": [
+    "(6) Quick Notes/backup lagi.md",
     "(3) UTBK/LBE/(1) Specific Information.md",
     "(1) SHS/12th/Informatics/() Informatics.md",
     "(1) SHS/12th/Comp Math/() Comp Math.md",
@@ -227,7 +228,6 @@
     "(6) Quick Notes/Books.md",
     "(6) Quick Notes/BINDO.md",
     "(6) Quick Notes/Another aftermovie.md",
-    "(6) Quick Notes/Untitled.md",
     "(1) SHS/12th/IE/(1) Sabar.md",
     "(1) SHS/12th/IE/(3) Munafik dan Keras Hati.md",
     "(1) SHS/12th/IE/(4) Kewarisan.md",
