@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "31fee22f974f97b9",
+        "id": "1cd6de3dd64d1deb",
         "type": "tabs",
         "children": [
           {
-            "id": "d9d7935f7a94c069",
+            "id": "2e40da6021057277",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -79,7 +79,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "57be4382a96190d2",
@@ -207,7 +208,7 @@
       "abbreviations-mark:List abbreviations": false
     }
   },
-  "active": "d9d7935f7a94c069",
+  "active": "2e40da6021057277",
   "lastOpenFiles": [
     "(6) Quick Notes/backup lagi.md",
     "(3) UTBK/LBE/(1) Specific Information.md",
